@@ -18,32 +18,51 @@ FormCard.FormCardPage {
     property AbstractAccount account: AccountManager.selectedAccount
     readonly property var config: account.config
 
+    actions: [
+        Kirigami.Action {
+            displayComponent: QQC2.Switch {
+                text: KI18n.i18n("Enabled for this account")
+                checkable: true
+                checked: root.config.enableNotifications
+                onToggled: {
+                    root.config.enableNotifications = checked;
+                    root.saveConfig();
+                }
+            }
+        }
+    ]
+
     function saveConfig(): void {
         config.save();
     }
 
     FormCard.FormCard {
+        id: pushNotificationsCard
+
+        autoSeparators: true
+        visible: root.config.enableNotifications && Controller.pushNotificationsAvailable
+
         Layout.topMargin: Kirigami.Units.largeSpacing * 4
 
         FormCard.FormSwitchDelegate {
-            text: KI18n.i18n("Enable notifications for this account")
-            description: {
-                if (Controller.pushNotificationsAvailable) {
-                    if (root.config.enablePushNotifications) {
-                        return KI18n.i18n("Notifications can appear even when Tokodon isn't running.");
-                    } else {
-                        return KI18n.i18n("Push notifications are available but could not be enabled. Please log out and log back in.");
-                    }
-                } else {
-                    return KI18n.i18n("Notifications will only appear when Tokodon is running.");
-                }
-            }
-            checked: root.config.enableNotifications
+            id: enableBackgroundNotificationsDelegate
+
+            text: i18nc("@option:check", "Send notifications while closed using Push Services")
+            checked: root.config.enablePushNotifications
             onToggled: {
-                root.config.enableNotifications = checked;
+                root.config.enablePushNotifications = checked;
                 root.saveConfig();
-                root.account.updatePushNotifications();
             }
+        }
+
+        FormCard.FormButtonDelegate {
+            id: backgroundNotificationsDelegate
+
+            icon.name: "configure-symbolic"
+            text: i18nc("@action:button", "Configure Push Services…")
+            visible: Controller.inKDESession()
+
+            onClicked: Qt.openUrlExternally("systemsettings:/kcm_push_notifications")
         }
     }
 
@@ -74,6 +93,8 @@ FormCard.FormCardPage {
 
     FormCard.FormCard {
         autoSeparators: true
+        Layout.topMargin: pushNotificationsCard.visible ? 0 : Kirigami.Units.largeSpacing * 4
+
         PolicyCombo {
             text: KI18n.i18nc("@label Notification preferences", "People you don't follow")
             description: KI18n.i18nc("@label Notification preferences", "Until you manually approve them.")
@@ -191,7 +212,7 @@ FormCard.FormCardPage {
 
     FormCard.FormCard {
         autoSeparators: true
-        enabled: root.config.enableNotifications
+        visible: root.config.enableNotifications
 
         EventControl {
             id: mentionsDelegate
