@@ -639,10 +639,7 @@ Kirigami.ScrollablePage {
 
                                 LanguageSelector {
                                     parent: root.QQC2.Overlay.overlay
-                                    onAboutToShow: {
-                                        const sourceIndex = listView.model.sourceModel.indexOfValue(root.backend.language);
-                                        listView.currentIndex = listView.model.mapFromSource(sourceIndex).row;
-                                    }
+                                    currentCode: root.backend.language
                                     onCodeSelected: code => root.backend.language = code
                                     onClosed: {
                                         destroy();

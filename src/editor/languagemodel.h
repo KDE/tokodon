@@ -6,6 +6,11 @@
 #include <QAbstractListModel>
 #include <QQmlEngine>
 
+/**
+ * @brief Model of the languages a post can be written in.
+ *
+ * The user's preferred languages are listed first, followed by the others in alphabetical order of their name.
+ */
 class RawLanguageModel : public QAbstractListModel
 {
     Q_OBJECT
@@ -24,7 +29,11 @@ public:
     Q_INVOKABLE QModelIndex indexOfValue(const QString &code);
 
 private:
-    QList<QLocale::Language> m_languages;
-    QList<QString> m_iso639codes;
-    QList<QString> m_preferredLanguages;
+    struct Language {
+        QString name;
+        QString iso639code;
+        bool preferred = false;
+    };
+
+    QList<Language> m_languages;
 };

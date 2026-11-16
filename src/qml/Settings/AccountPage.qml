@@ -168,10 +168,7 @@ Kirigami.Page {
 
                         LanguageSelector {
                             parent: root.QQC2.Overlay.overlay
-                            onAboutToShow: {
-                                const sourceIndex = listView.model.sourceModel.indexOfValue(root.account.preferences.defaultLanguage);
-                                listView.currentIndex = listView.model.mapFromSource(sourceIndex).row;
-                            }
+                            currentCode: root.account.preferences.defaultLanguage
                             onCodeSelected: code => root.account.preferences.defaultLanguage = code
                             onClosed: destroy()
                         }
