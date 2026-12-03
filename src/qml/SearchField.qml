@@ -6,42 +6,72 @@
 pragma ComponentBehavior: Bound
 
 import QtQuick
-import org.kde.kirigamiaddons.components as KirigamiComponents
+import QtQuick.Controls as Controls
+import org.kde.ki18n
+import org.kde.kirigami as Kirigami
 import org.kde.tokodon
 
 /**
  * SearchField with a Popup to show autocompletion entries or search results
  */
-KirigamiComponents.SearchPopupField {
+Controls.SearchField {
     id: root
 
-    property alias searchModel: searchPopup.model
+    Accessible.name: KI18n.i18nc("@info:label", "Search")
+    Accessible.searchEdit: true
 
-    leftPadding: 0
-    topPadding: 0
-    bottomPadding: 0
-    rightPadding: 0
+    onTextEdited: searchDelay.restart()
 
-    spaceAvailableLeft: false
-    delaySearch: true
+    onTextChanged: if (text.length === 0) {
+        searchDelay.stop();
+        popup?.close();
+    }
 
-    searchField {
-        Keys.onPressed: (event) => {
-            if (event.key == Qt.Key_Enter || event.key == Qt.Key_Return) {
-                root.popup.close()
-                Navigation.searchFor(root.text);
-            }
-            if (text.length === 0) {
-                root.searchModel.clear();
-            }
+    onAccepted: {
+        searchDelay.stop();
+        if (text.trim().length > 0) {
+            Navigation.searchFor(text);
         }
     }
-    onAccepted: searchModel.search(text)
+    onSearchButtonPressed: {
+        popup?.close();
+        accepted();
+    }
 
-    popupContentItem: SearchView {
+    onVisibleChanged: if (!visible) {
+        searchDelay.stop();
+        popup?.close();
+    }
+
+    Timer {
+        id: searchDelay
+        interval: Kirigami.Units.humanMoment
+        onTriggered: if (root.activeFocus && root.text.trim().length > 2) {
+            searchPopup.model.search(root.text);
+            root.popup?.open();
+        }
+    }
+
+    popup.background: Kirigami.ShadowedRectangle {
+        Kirigami.Theme.colorSet: Kirigami.Theme.View
+        Kirigami.Theme.inherit: false
+
+        color: Kirigami.Theme.backgroundColor
+        radius: Kirigami.Units.cornerRadius
+        border.width: 1
+        border.color: Kirigami.ColorUtils.linearInterpolation(color, Kirigami.Theme.textColor, Kirigami.Theme.frameContrast)
+        shadow.size: 8
+        shadow.yOffset: 2
+        shadow.color: Qt.rgba(0, 0, 0, 0.3)
+    }
+
+    popup.contentItem: SearchView {
         id: searchPopup
+        implicitHeight: Kirigami.Units.gridUnit * 20
         text: root.text
-        onItemSelected: root.popup.close()
-        clip: true
+        onItemSelected: {
+            searchDelay.stop();
+            root.popup.close();
+        }
     }
 }

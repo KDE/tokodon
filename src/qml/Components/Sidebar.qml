@@ -101,7 +101,9 @@ Kirigami.OverlayDrawer {
 
             visible: !drawer.shouldCollapse
 
-            contentItem: SearchField {}
+            contentItem: SearchField {
+                enabled: !((drawer.application.configurationView?.configViewItem as Window)?.visible ?? false)
+            }
         }
 
         UserInfo {
