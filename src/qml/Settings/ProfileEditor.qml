@@ -14,7 +14,7 @@ import QtQuick.Dialogs
 import org.kde.kirigamiaddons.formcard as FormCard
 import ".."
 
-ColumnLayout {
+FormCard.FormCardPage {
     id: root
 
     required property AbstractAccount account
@@ -26,7 +26,8 @@ ColumnLayout {
 
     readonly property bool canEditProfile: !AccountManager.accountHasIssue(account)
 
-    spacing: Kirigami.Units.smallSpacing
+    title: KI18n.i18nc("@title:window", "Edit Profile")
+    footer: profileFooter
 
     data: [
         Component {

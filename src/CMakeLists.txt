@@ -284,7 +284,6 @@ qt_target_qml_sources(tokodon_static
         qml/Settings/AccountPage.qml
         qml/Settings/AccountsPage.qml
         qml/Settings/AppearancePage.qml
-        qml/Settings/EditProfilePage.qml
         qml/Settings/ErrorLogPage.qml
         qml/Settings/NetworkProxyPage.qml
         qml/Settings/NotificationsPage.qml

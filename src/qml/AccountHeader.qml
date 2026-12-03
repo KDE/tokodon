@@ -494,7 +494,7 @@ QQC2.Pane {
                             icon.name: "user-group-properties"
                             visible: root.isSelf
                             text: KI18n.i18n("Edit Profile")
-                            onTriggered: pageStack.push(Qt.createComponent("org.kde.tokodon", "EditProfilePage"), {
+                            onTriggered: pageStack.push(Qt.createComponent("org.kde.tokodon", "ProfileEditor"), {
                                 account: AccountManager.selectedAccount
                             }, {
                                 title: KI18n.i18n("Account editor")

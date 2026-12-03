@@ -98,117 +98,97 @@ Kirigami.Page {
         Kirigami.Theme.inherit: false
     }
 
-    StackLayout {
-        anchors.fill: parent
-
+    contentItem: StackLayout {
         currentIndex : root.accountAction.checked ? 1 : 0
 
-        QQC2.ScrollView {
-            clip: true
-            topPadding: 0
-            leftPadding: 0
-            rightPadding: 0
-            bottomPadding: 0
+        ProfileEditor {
+            id: editor
 
-            ProfileEditor {
-                id: editor
-
-                anchors.fill: parent
-                account: root.account
-            }
+            account: root.account
+            footer: null
         }
-        QQC2.ScrollView {
-            clip: true
-            topPadding: 0
-            leftPadding: 0
-            rightPadding: 0
-            bottomPadding: 0
 
-            ColumnLayout {
-                spacing: 0
-                anchors.fill: parent
+        FormCard.FormCardPage {
+            FormCard.FormCard {
+                autoSeparators: true
+                Layout.topMargin: Kirigami.Units.largeSpacing * 4
+                Layout.bottomMargin: Kirigami.Units.largeSpacing * 4
+                Layout.fillWidth: true
 
-                FormCard.FormCard {
-                    autoSeparators: true
-                    Layout.topMargin: Kirigami.Units.largeSpacing * 4
-                    Layout.bottomMargin: Kirigami.Units.largeSpacing * 4
-                    Layout.fillWidth: true
+                enabled: root.canEditProfile
 
-                    enabled: root.canEditProfile
+                FormCard.FormCheckDelegate {
+                    text: KI18n.i18n("Require approval for new followers")
+                    description: KI18n.i18n("By default new followers are automatically accepted. Uncheck if you want to manually approve or deny new ones. You always have the option to force someone to unfollow you.")
+                    checked: root.backend.locked
+                    onCheckedChanged: root.backend.locked = checked
+                }
 
-                    FormCard.FormCheckDelegate {
-                        text: KI18n.i18n("Require approval for new followers")
-                        description: KI18n.i18n("By default new followers are automatically accepted. Uncheck if you want to manually approve or deny new ones. You always have the option to force someone to unfollow you.")
-                        checked: root.backend.locked
-                        onCheckedChanged: root.backend.locked = checked
-                    }
+                FormCard.FormCheckDelegate {
+                    text: KI18n.i18n("Is automated")
+                    description: KI18n.i18n("Whether to publicly mark this account as doing any kind of automated actions.")
+                    checked: root.backend.bot
+                    onCheckedChanged: root.backend.bot = checked
+                }
 
-                    FormCard.FormCheckDelegate {
-                        text: KI18n.i18n("Is automated")
-                        description: KI18n.i18n("Whether to publicly mark this account as doing any kind of automated actions.")
-                        checked: root.backend.bot
-                        onCheckedChanged: root.backend.bot = checked
-                    }
+                FormCard.FormCheckDelegate {
+                    text: KI18n.i18n("Feature profile and posts")
+                    description: KI18n.i18n("Your public profile and posts may be featured to other users.")
+                    checked: root.backend.discoverable
+                    onCheckedChanged: root.backend.discoverable = checked
+                }
 
-                    FormCard.FormCheckDelegate {
-                        text: KI18n.i18n("Feature profile and posts")
-                        description: KI18n.i18n("Your public profile and posts may be featured to other users.")
-                        checked: root.backend.discoverable
-                        onCheckedChanged: root.backend.discoverable = checked
-                    }
+                FormCard.FormSwitchDelegate {
+                    text: KI18n.i18n("Publicly list follows and followers")
+                    description: KI18n.i18n("By default everyone you follow and everyone who follows you is public.")
+                    checked: !root.account.preferences.hideCollections
+                    onToggled: root.account.preferences.hideCollections = !checked
+                }
 
-                    FormCard.FormSwitchDelegate {
-                        text: KI18n.i18n("Publicly list follows and followers")
-                        description: KI18n.i18n("By default everyone you follow and everyone who follows you is public.")
-                        checked: !root.account.preferences.hideCollections
-                        onToggled: root.account.preferences.hideCollections = !checked
-                    }
+                FormCard.FormSwitchDelegate {
+                    text: KI18n.i18nc("@label Account preferences", "Mark uploaded media as sensitive by default")
+                    checked: root.account.preferences.defaultSensitive
+                    onToggled: root.account.preferences.defaultSensitive = checked
+                }
 
-                    FormCard.FormSwitchDelegate {
-                        text: KI18n.i18nc("@label Account preferences", "Mark uploaded media as sensitive by default")
-                        checked: root.account.preferences.defaultSensitive
-                        onToggled: root.account.preferences.defaultSensitive = checked
-                    }
+                FormCard.FormSwitchDelegate {
+                    text: KI18n.i18nc("@label Account preferences", "Include public posts in search results")
+                    checked: root.account.preferences.indexable
+                    onToggled: root.account.preferences.indexable = checked
+                }
 
-                    FormCard.FormSwitchDelegate {
-                        text: KI18n.i18nc("@label Account preferences", "Include public posts in search results")
-                        checked: root.account.preferences.indexable
-                        onToggled: root.account.preferences.indexable = checked
-                    }
+                FormCard.FormButtonDelegate {
+                    text: KI18n.i18nc("@label Account preferences", "Default post language")
+                    description: Qt.locale(root.account.preferences.defaultLanguage).nativeLanguageName
 
-                    FormCard.FormButtonDelegate {
-                        text: KI18n.i18nc("@label Account preferences", "Default post language")
-                        description: Qt.locale(root.account.preferences.defaultLanguage).nativeLanguageName
+                    onClicked: (languageSelect.createObject() as LanguageSelector).open()
 
-                        onClicked: (languageSelect.createObject() as LanguageSelector).open()
+                    Component {
+                        id: languageSelect
 
-                        Component {
-                            id: languageSelect
-
-                            LanguageSelector {
-                                parent: root.QQC2.Overlay.overlay
-                                onAboutToShow: {
-                                    const sourceIndex = listView.model.sourceModel.indexOfValue(root.account.preferences.defaultLanguage);
-                                    listView.currentIndex = listView.model.mapFromSource(sourceIndex).row;
-                                }
-                                onCodeSelected: code => root.account.preferences.defaultLanguage = code
-                                onClosed: destroy()
+                        LanguageSelector {
+                            parent: root.QQC2.Overlay.overlay
+                            onAboutToShow: {
+                                const sourceIndex = listView.model.sourceModel.indexOfValue(root.account.preferences.defaultLanguage);
+                                listView.currentIndex = listView.model.mapFromSource(sourceIndex).row;
                             }
+                            onCodeSelected: code => root.account.preferences.defaultLanguage = code
+                            onClosed: destroy()
                         }
                     }
+                }
 
-                    FormCard.FormComboBoxDelegate {
-                        Layout.fillWidth: true
-                        id: postVisibility
-                        text: KI18n.i18nc("@label Account preferences", "Default post visibility")
-                        model: [
-                            KI18n.i18nc("@item:inlistbox Default post visibility rule", "Public"),
-                            KI18n.i18nc("@item:inlistbox Default post visibility rule", "Unlisted"),
-                            KI18n.i18nc("@item:inlistbox Default post visibility rule", "Private")
-                        ]
-                        Component.onCompleted: currentIndex = root.account.preferences.defaultVisibility
-                        onCurrentValueChanged: root.account.preferences.defaultVisibility = currentIndex
-                    }
+                FormCard.FormComboBoxDelegate {
+                    Layout.fillWidth: true
+                    id: postVisibility
+                    text: KI18n.i18nc("@label Account preferences", "Default post visibility")
+                    model: [
+                        KI18n.i18nc("@item:inlistbox Default post visibility rule", "Public"),
+                        KI18n.i18nc("@item:inlistbox Default post visibility rule", "Unlisted"),
+                        KI18n.i18nc("@item:inlistbox Default post visibility rule", "Private")
+                    ]
+                    Component.onCompleted: currentIndex = root.account.preferences.defaultVisibility
+                    onCurrentValueChanged: root.account.preferences.defaultVisibility = currentIndex
                 }
             }
         }
