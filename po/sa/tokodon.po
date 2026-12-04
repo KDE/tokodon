@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tokodon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-16 01:06+0000\n"
+"POT-Creation-Date: 2026-12-04 01:01+0000\n"
 "PO-Revision-Date: 2025-03-02 14:46+0530\n"
 "Last-Translator: Shreekant Kalwar <skkalwar999@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -619,7 +619,7 @@ msgid_plural "%2 and %1 others"
 msgstr[0] "%2 अपरं च"
 msgstr[1] "%2 तथा %1 अन्ये"
 
-#: editor/languagemodel.cpp:37
+#: editor/languagemodel.cpp:18
 #, kde-format
 msgctxt ""
 "@info:label %1 is the native language name, and %2 is the localized name. "
@@ -1803,17 +1803,24 @@ msgstr ""
 "भवन्तः Tokodon इत्यस्य उपयोगं कर्तुं शक्नुवन्ति तस्मात् पूर्वं किञ्चित् प्रारम्भिकं सेटअप आवश्यकम् "
 "अस्ति ।"
 
-#: qml/LanguageSelector.qml:27
+#: qml/LanguageSelector.qml:46
 #, kde-format
 msgctxt "@title"
 msgid "Select Language"
 msgstr "भाषां चिनोतु"
 
-#: qml/LanguageSelector.qml:52
+#: qml/LanguageSelector.qml:73
 #, kde-format
 msgctxt "@action:button"
 msgid "Close"
 msgstr "पिधानं करोतु"
+
+#: qml/LanguageSelector.qml:82
+#, fuzzy, kde-format
+#| msgid "Search for user…"
+msgctxt "@info:placeholder"
+msgid "Search for a language…"
+msgstr "उपयोक्तृं अन्वेष्टुम्..."
 
 #: qml/ListsPage.qml:26
 #, kde-format
@@ -4668,7 +4675,7 @@ msgctxt "@abel Account preferences"
 msgid "Open In Browser"
 msgstr "ब्राउजर् मध्ये उद्घाटयन्तु"
 
-#: qml/Settings/AccountPage.qml:55 qml/Settings/ProfileEditor.qml:36
+#: qml/Settings/AccountPage.qml:55 qml/Settings/ProfileEditor.qml:37
 #, kde-format
 msgid "Please choose a file"
 msgstr "कृपया सञ्चिकां चिनोतु"
@@ -4689,12 +4696,12 @@ msgstr "रूपरेखा"
 msgid "Account"
 msgstr "वृतांत्तः"
 
-#: qml/Settings/AccountPage.qml:140
+#: qml/Settings/AccountPage.qml:121
 #, kde-format
 msgid "Require approval for new followers"
 msgstr "नूतनानां अनुयायिनां कृते अनुमोदनं आवश्यकम्"
 
-#: qml/Settings/AccountPage.qml:141
+#: qml/Settings/AccountPage.qml:122
 #, kde-format
 msgid ""
 "By default new followers are automatically accepted. Uncheck if you want to "
@@ -4705,77 +4712,77 @@ msgstr ""
 "अनुमोदयितुम् अथवा अङ्गीकुर्वितुं इच्छति तर्हि अचेक् कुर्वन्तु । भवतः सदैव विकल्पः भवति यत् "
 "कस्मैचित् भवतः अनुसरणं न कर्तुं बाध्यं कुर्वन्तु।"
 
-#: qml/Settings/AccountPage.qml:147
+#: qml/Settings/AccountPage.qml:128
 #, kde-format
 msgid "Is automated"
 msgstr "स्वचालितं भवति"
 
-#: qml/Settings/AccountPage.qml:148
+#: qml/Settings/AccountPage.qml:129
 #, kde-format
 msgid ""
 "Whether to publicly mark this account as doing any kind of automated actions."
 msgstr "किं सार्वजनिकरूपेण एतत् खातं किमपि प्रकारस्य स्वचालितं कार्यं कुर्वन् इति चिह्नितव्यम्।"
 
-#: qml/Settings/AccountPage.qml:154
+#: qml/Settings/AccountPage.qml:135
 #, kde-format
 msgid "Feature profile and posts"
 msgstr "फीचर प्रोफाइल तथा पोस्ट्"
 
-#: qml/Settings/AccountPage.qml:155
+#: qml/Settings/AccountPage.qml:136
 #, kde-format
 msgid "Your public profile and posts may be featured to other users."
 msgstr ""
 "भवतः सार्वजनिकप्रोफाइलः, पोस्ट् च अन्येभ्यः उपयोक्तृभ्यः प्रदर्शिताः भवितुम् अर्हन्ति ।"
 
-#: qml/Settings/AccountPage.qml:161
+#: qml/Settings/AccountPage.qml:142
 #, kde-format
 msgid "Publicly list follows and followers"
 msgstr "सार्वजनिकरूपेण अनुसरणं अनुयायिनां च सूचीं कुर्वन्तु"
 
-#: qml/Settings/AccountPage.qml:162
+#: qml/Settings/AccountPage.qml:143
 #, kde-format
 msgid "By default everyone you follow and everyone who follows you is public."
 msgstr ""
 "पूर्वनिर्धारितरूपेण भवन्तः येषां सर्वेषां अनुसरणं कुर्वन्ति, ये च भवतः अनुसरणं कुर्वन्ति ते सर्वे "
 "सार्वजनिकाः सन्ति।"
 
-#: qml/Settings/AccountPage.qml:168
+#: qml/Settings/AccountPage.qml:149
 #, kde-format
 msgctxt "@label Account preferences"
 msgid "Mark uploaded media as sensitive by default"
 msgstr "अपलोड् कृतं माध्यमं पूर्वनिर्धारितरूपेण संवेदनशीलं इति चिह्नितव्यम्"
 
-#: qml/Settings/AccountPage.qml:174
+#: qml/Settings/AccountPage.qml:155
 #, kde-format
 msgctxt "@label Account preferences"
 msgid "Include public posts in search results"
 msgstr ""
 
-#: qml/Settings/AccountPage.qml:180
+#: qml/Settings/AccountPage.qml:161
 #, kde-format
 msgctxt "@label Account preferences"
 msgid "Default post language"
 msgstr "पूर्वनिर्धारित पोस्ट भाषा"
 
-#: qml/Settings/AccountPage.qml:203
+#: qml/Settings/AccountPage.qml:181
 #, kde-format
 msgctxt "@label Account preferences"
 msgid "Default post visibility"
 msgstr "पूर्वनिर्धारित पोस्ट दृश्यता"
 
-#: qml/Settings/AccountPage.qml:205
+#: qml/Settings/AccountPage.qml:183
 #, kde-format
 msgctxt "@item:inlistbox Default post visibility rule"
 msgid "Public"
 msgstr "सार्वजनिक"
 
-#: qml/Settings/AccountPage.qml:206
+#: qml/Settings/AccountPage.qml:184
 #, kde-format
 msgctxt "@item:inlistbox Default post visibility rule"
 msgid "Unlisted"
 msgstr "असूचीकृतम्"
 
-#: qml/Settings/AccountPage.qml:207
+#: qml/Settings/AccountPage.qml:185
 #, kde-format
 msgctxt "@item:inlistbox Default post visibility rule"
 msgid "Private"
@@ -5082,12 +5089,6 @@ msgctxt "@label"
 msgid "Are you sure you want to delete this filter?"
 msgstr "किं भवान् निश्चितः अस्ति यत् भवान् एतां सूचीं विलोपयितुम् इच्छति?"
 
-#: qml/Settings/EditProfilePage.qml:19
-#, kde-format
-msgctxt "@title:window"
-msgid "Edit Profile"
-msgstr "प्रोफाइल सम्पादयतु"
-
 #: qml/Settings/ErrorLogPage.qml:20
 #, kde-format
 msgctxt "@title:window"
@@ -5176,7 +5177,7 @@ msgstr "पोताश्रय"
 msgid "User"
 msgstr "उपयोक्ता"
 
-#: qml/Settings/NetworkProxyPage.qml:139 qml/Settings/ProfileEditor.qml:310
+#: qml/Settings/NetworkProxyPage.qml:139 qml/Settings/ProfileEditor.qml:311
 #, kde-format
 msgid "Apply"
 msgstr "आचरतु"
@@ -5478,60 +5479,66 @@ msgstr "अधिकानि कर्माणि"
 msgid "When you're added to collections or collections were updated."
 msgstr ""
 
-#: qml/Settings/ProfileEditor.qml:66
+#: qml/Settings/ProfileEditor.qml:29
+#, kde-format
+msgctxt "@title:window"
+msgid "Edit Profile"
+msgstr "प्रोफाइल सम्पादयतु"
+
+#: qml/Settings/ProfileEditor.qml:67
 #, kde-format
 msgid "Display Name"
 msgstr "प्रदर्शन नाम"
 
-#: qml/Settings/ProfileEditor.qml:84
+#: qml/Settings/ProfileEditor.qml:85
 #, kde-format
 msgid "Bio"
 msgstr "सः आसीत्"
 
-#: qml/Settings/ProfileEditor.qml:108
+#: qml/Settings/ProfileEditor.qml:109
 #, kde-format
 msgid "Header"
 msgstr "शीर्षकम्"
 
-#: qml/Settings/ProfileEditor.qml:143
+#: qml/Settings/ProfileEditor.qml:144
 #, kde-format
 msgid "PNG, GIF or JPG. At most 2 MB. Will be downscaled to 1500x500px"
 msgstr "PNG, GIF अथवा JPG। अधिकतमं २ एमबी । 1500x500px यावत् न्यूनीकृतं भविष्यति"
 
-#: qml/Settings/ProfileEditor.qml:156 qml/Settings/ProfileEditor.qml:216
+#: qml/Settings/ProfileEditor.qml:157 qml/Settings/ProfileEditor.qml:217
 #, kde-format
 msgid "Delete"
 msgstr "लुप्"
 
-#: qml/Settings/ProfileEditor.qml:169
+#: qml/Settings/ProfileEditor.qml:170
 #, kde-format
 msgid "Avatar"
 msgstr "अवतार"
 
-#: qml/Settings/ProfileEditor.qml:202
+#: qml/Settings/ProfileEditor.qml:203
 #, kde-format
 msgid "PNG, GIF or JPG. At most 2 MB. Will be downscaled to 400x400px"
 msgstr "PNG, GIF अथवा JPG। अधिकतमं २ एमबी । 400x400px यावत् न्यूनीकृतं भविष्यति"
 
-#: qml/Settings/ProfileEditor.qml:231
+#: qml/Settings/ProfileEditor.qml:232
 #, kde-format
 msgctxt "Profile fields"
 msgid "Fields"
 msgstr "क्षेत्राणि"
 
-#: qml/Settings/ProfileEditor.qml:276
+#: qml/Settings/ProfileEditor.qml:277
 #, kde-format
 msgctxt "@action:button"
 msgid "Remove"
 msgstr "निष्कासयतु"
 
-#: qml/Settings/ProfileEditor.qml:287
+#: qml/Settings/ProfileEditor.qml:288
 #, kde-format
 msgctxt "@action:button"
 msgid "Add"
 msgstr "योजयतु"
 
-#: qml/Settings/ProfileEditor.qml:303
+#: qml/Settings/ProfileEditor.qml:304
 #, kde-format
 msgid "Reset"
 msgstr "पुनः सेट् करें"
@@ -6048,7 +6055,7 @@ msgctxt "@info:tooltip"
 msgid "Post language"
 msgstr "पोस्ट भाषा"
 
-#: qml/StatusComposer/StatusComposer.qml:663
+#: qml/StatusComposer/StatusComposer.qml:660
 #, fuzzy, kde-format
 #| msgctxt "@info:tooltip"
 #| msgid "Add emoji"
@@ -6056,32 +6063,32 @@ msgctxt "@action:button"
 msgid "Add Emoji"
 msgstr "इमोजी योजयतु"
 
-#: qml/StatusComposer/StatusComposer.qml:674
+#: qml/StatusComposer/StatusComposer.qml:671
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Add emoji"
 msgstr "इमोजी योजयतु"
 
-#: qml/StatusComposer/StatusComposer.qml:704
+#: qml/StatusComposer/StatusComposer.qml:701
 #, kde-format
 msgctxt "@label Character count in the status composer"
 msgid "<b>%1/%2</b> characters"
 msgstr "<b>%1/%2</b> वर्णाः"
 
-#: qml/StatusComposer/StatusComposer.qml:714
-#: qml/StatusComposer/StatusComposer.qml:793
+#: qml/StatusComposer/StatusComposer.qml:711
+#: qml/StatusComposer/StatusComposer.qml:790
 #, kde-format
 msgctxt "@action:button Schedule something to be posted later"
 msgid "Schedule"
 msgstr "अनुसूचयतु"
 
-#: qml/StatusComposer/StatusComposer.qml:767
+#: qml/StatusComposer/StatusComposer.qml:764
 #, kde-format
 msgctxt "@title"
 msgid "Alt Text Reminder"
 msgstr ""
 
-#: qml/StatusComposer/StatusComposer.qml:771
+#: qml/StatusComposer/StatusComposer.qml:768
 #, kde-format
 msgctxt "@label"
 msgid ""

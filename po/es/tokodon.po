@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tokodon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-16 01:06+0000\n"
+"POT-Creation-Date: 2026-12-04 01:01+0000\n"
 "PO-Revision-Date: 2026-11-07 01:40+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -623,7 +623,7 @@ msgid_plural "%2 and %1 others"
 msgstr[0] "%2 y otro más"
 msgstr[1] "%2 y %1 más"
 
-#: editor/languagemodel.cpp:37
+#: editor/languagemodel.cpp:18
 #, kde-format
 msgctxt ""
 "@info:label %1 is the native language name, and %2 is the localized name. "
@@ -1737,17 +1737,24 @@ msgstr "Bienvenido a Tokodon"
 msgid "Some initial setup is required before you can use Tokodon."
 msgstr "Se necesita cierta configuración inicial antes de poder usar Tokodon."
 
-#: qml/LanguageSelector.qml:27
+#: qml/LanguageSelector.qml:46
 #, kde-format
 msgctxt "@title"
 msgid "Select Language"
 msgstr "Seleccionar idioma"
 
-#: qml/LanguageSelector.qml:52
+#: qml/LanguageSelector.qml:73
 #, kde-format
 msgctxt "@action:button"
 msgid "Close"
 msgstr "Cerrar"
+
+#: qml/LanguageSelector.qml:82
+#, fuzzy, kde-format
+#| msgid "Search for user…"
+msgctxt "@info:placeholder"
+msgid "Search for a language…"
+msgstr "Buscar usuario…"
 
 #: qml/ListsPage.qml:26
 #, kde-format
@@ -4525,7 +4532,7 @@ msgctxt "@abel Account preferences"
 msgid "Open In Browser"
 msgstr "Abrir en el navegador"
 
-#: qml/Settings/AccountPage.qml:55 qml/Settings/ProfileEditor.qml:36
+#: qml/Settings/AccountPage.qml:55 qml/Settings/ProfileEditor.qml:37
 #, kde-format
 msgid "Please choose a file"
 msgstr "Escoja un archivo"
@@ -4546,12 +4553,12 @@ msgstr "Perfil"
 msgid "Account"
 msgstr "Cuenta"
 
-#: qml/Settings/AccountPage.qml:140
+#: qml/Settings/AccountPage.qml:121
 #, kde-format
 msgid "Require approval for new followers"
 msgstr "Solicitar aprobación para nuevos seguidores"
 
-#: qml/Settings/AccountPage.qml:141
+#: qml/Settings/AccountPage.qml:122
 #, kde-format
 msgid ""
 "By default new followers are automatically accepted. Uncheck if you want to "
@@ -4562,12 +4569,12 @@ msgstr ""
 "Desmarque esta opción si quiere aprobar las nuevas peticiones de forma "
 "manual. Siempre tiene la opción de forzar que alguien deje de seguirlo."
 
-#: qml/Settings/AccountPage.qml:147
+#: qml/Settings/AccountPage.qml:128
 #, kde-format
 msgid "Is automated"
 msgstr "Está automatizada"
 
-#: qml/Settings/AccountPage.qml:148
+#: qml/Settings/AccountPage.qml:129
 #, kde-format
 msgid ""
 "Whether to publicly mark this account as doing any kind of automated actions."
@@ -4575,65 +4582,65 @@ msgstr ""
 "Indica si se debe marcar públicamente esta cuenta como realizando cierto "
 "tipo de acciones automatizadas."
 
-#: qml/Settings/AccountPage.qml:154
+#: qml/Settings/AccountPage.qml:135
 #, kde-format
 msgid "Feature profile and posts"
 msgstr "Destacar perfil y publicaciones"
 
-#: qml/Settings/AccountPage.qml:155
+#: qml/Settings/AccountPage.qml:136
 #, kde-format
 msgid "Your public profile and posts may be featured to other users."
 msgstr ""
 "Su perfil público y sus publicaciones pueden ser destacados por otros "
 "usuarios."
 
-#: qml/Settings/AccountPage.qml:161
+#: qml/Settings/AccountPage.qml:142
 #, kde-format
 msgid "Publicly list follows and followers"
 msgstr "Listar públicamente lo que sigue y sus seguidores"
 
-#: qml/Settings/AccountPage.qml:162
+#: qml/Settings/AccountPage.qml:143
 #, kde-format
 msgid "By default everyone you follow and everyone who follows you is public."
 msgstr "De forma predeterminada, todo lo que siga y sus seguidores es público."
 
-#: qml/Settings/AccountPage.qml:168
+#: qml/Settings/AccountPage.qml:149
 #, kde-format
 msgctxt "@label Account preferences"
 msgid "Mark uploaded media as sensitive by default"
 msgstr "Marcar los medios enviados como confidenciales de forma predeterminada"
 
-#: qml/Settings/AccountPage.qml:174
+#: qml/Settings/AccountPage.qml:155
 #, kde-format
 msgctxt "@label Account preferences"
 msgid "Include public posts in search results"
 msgstr "Incluir publicaciones públicas en las búsquedas"
 
-#: qml/Settings/AccountPage.qml:180
+#: qml/Settings/AccountPage.qml:161
 #, kde-format
 msgctxt "@label Account preferences"
 msgid "Default post language"
 msgstr "Idioma predeterminado de las publicaciones"
 
-#: qml/Settings/AccountPage.qml:203
+#: qml/Settings/AccountPage.qml:181
 #, kde-format
 msgctxt "@label Account preferences"
 msgid "Default post visibility"
 msgstr "Visibilidad predeterminada de las publicaciones"
 
-#: qml/Settings/AccountPage.qml:205
+#: qml/Settings/AccountPage.qml:183
 #, kde-format
 msgctxt "@item:inlistbox Default post visibility rule"
 msgid "Public"
 msgstr "Público"
 
-#: qml/Settings/AccountPage.qml:206
+#: qml/Settings/AccountPage.qml:184
 #, kde-format
 msgctxt "@item:inlistbox Default post visibility rule"
 msgid "Unlisted"
 msgstr "Sin listar"
 
-#: qml/Settings/AccountPage.qml:207
+#: qml/Settings/AccountPage.qml:185
 #, kde-format
 msgctxt "@item:inlistbox Default post visibility rule"
 msgid "Private"
@@ -4903,12 +4910,6 @@ msgctxt "@label"
 msgid "Are you sure you want to delete this filter?"
 msgstr "¿Seguro que quiere borrar este filtro?"
 
-#: qml/Settings/EditProfilePage.qml:19
-#, kde-format
-msgctxt "@title:window"
-msgid "Edit Profile"
-msgstr "Editar perfil"
-
 #: qml/Settings/ErrorLogPage.qml:20
 #, kde-format
 msgctxt "@title:window"
@@ -4992,7 +4993,7 @@ msgstr "Puerto"
 msgid "User"
 msgstr "Usuario"
 
-#: qml/Settings/NetworkProxyPage.qml:139 qml/Settings/ProfileEditor.qml:310
+#: qml/Settings/NetworkProxyPage.qml:139 qml/Settings/ProfileEditor.qml:311
 #, kde-format
 msgid "Apply"
 msgstr "Aplicar"
@@ -5295,60 +5296,66 @@ msgstr "Colecciones"
 msgid "When you're added to collections or collections were updated."
 msgstr "Cuando se le añade a una colección o se actualizan las colecciones."
 
-#: qml/Settings/ProfileEditor.qml:66
+#: qml/Settings/ProfileEditor.qml:29
+#, kde-format
+msgctxt "@title:window"
+msgid "Edit Profile"
+msgstr "Editar perfil"
+
+#: qml/Settings/ProfileEditor.qml:67
 #, kde-format
 msgid "Display Name"
 msgstr "Nombre visible"
 
-#: qml/Settings/ProfileEditor.qml:84
+#: qml/Settings/ProfileEditor.qml:85
 #, kde-format
 msgid "Bio"
 msgstr "Bío"
 
-#: qml/Settings/ProfileEditor.qml:108
+#: qml/Settings/ProfileEditor.qml:109
 #, kde-format
 msgid "Header"
 msgstr "Cabecera"
 
-#: qml/Settings/ProfileEditor.qml:143
+#: qml/Settings/ProfileEditor.qml:144
 #, kde-format
 msgid "PNG, GIF or JPG. At most 2 MB. Will be downscaled to 1500x500px"
 msgstr "PNG, GIF o JPG. 2 MB como máximo. Se reducirá a 1500x500 px."
 
-#: qml/Settings/ProfileEditor.qml:156 qml/Settings/ProfileEditor.qml:216
+#: qml/Settings/ProfileEditor.qml:157 qml/Settings/ProfileEditor.qml:217
 #, kde-format
 msgid "Delete"
 msgstr "Borrar"
 
-#: qml/Settings/ProfileEditor.qml:169
+#: qml/Settings/ProfileEditor.qml:170
 #, kde-format
 msgid "Avatar"
 msgstr "Avatar"
 
-#: qml/Settings/ProfileEditor.qml:202
+#: qml/Settings/ProfileEditor.qml:203
 #, kde-format
 msgid "PNG, GIF or JPG. At most 2 MB. Will be downscaled to 400x400px"
 msgstr "PNG, GIF o JPG. 2 MB como máximo. Se reducirá a 400x400 px."
 
-#: qml/Settings/ProfileEditor.qml:231
+#: qml/Settings/ProfileEditor.qml:232
 #, kde-format
 msgctxt "Profile fields"
 msgid "Fields"
 msgstr "Campos"
 
-#: qml/Settings/ProfileEditor.qml:276
+#: qml/Settings/ProfileEditor.qml:277
 #, kde-format
 msgctxt "@action:button"
 msgid "Remove"
 msgstr "Eliminar"
 
-#: qml/Settings/ProfileEditor.qml:287
+#: qml/Settings/ProfileEditor.qml:288
 #, kde-format
 msgctxt "@action:button"
 msgid "Add"
 msgstr "Añadir"
 
-#: qml/Settings/ProfileEditor.qml:303
+#: qml/Settings/ProfileEditor.qml:304
 #, kde-format
 msgid "Reset"
 msgstr "Reiniciar"
@@ -5830,38 +5837,38 @@ msgctxt "@info:tooltip"
 msgid "Post language"
 msgstr "Idioma de la publicación"
 
-#: qml/StatusComposer/StatusComposer.qml:663
+#: qml/StatusComposer/StatusComposer.qml:660
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Emoji"
 msgstr "Añadir emoji"
 
-#: qml/StatusComposer/StatusComposer.qml:674
+#: qml/StatusComposer/StatusComposer.qml:671
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Add emoji"
 msgstr "Añadir emoji"
 
-#: qml/StatusComposer/StatusComposer.qml:704
+#: qml/StatusComposer/StatusComposer.qml:701
 #, kde-format
 msgctxt "@label Character count in the status composer"
 msgid "<b>%1/%2</b> characters"
 msgstr "<b>%1/%2</b> caracteres"
 
-#: qml/StatusComposer/StatusComposer.qml:714
-#: qml/StatusComposer/StatusComposer.qml:793
+#: qml/StatusComposer/StatusComposer.qml:711
+#: qml/StatusComposer/StatusComposer.qml:790
 #, kde-format
 msgctxt "@action:button Schedule something to be posted later"
 msgid "Schedule"
 msgstr "Programar"
 
-#: qml/StatusComposer/StatusComposer.qml:767
+#: qml/StatusComposer/StatusComposer.qml:764
 #, kde-format
 msgctxt "@title"
 msgid "Alt Text Reminder"
 msgstr "Recordatorio de texto alternativo"
 
-#: qml/StatusComposer/StatusComposer.qml:771
+#: qml/StatusComposer/StatusComposer.qml:768
 #, kde-format
 msgctxt "@label"
 msgid ""

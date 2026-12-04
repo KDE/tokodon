@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tokodon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-16 01:06+0000\n"
+"POT-Creation-Date: 2026-12-04 01:01+0000\n"
 "PO-Revision-Date: 2022-04-07 18:19+0200\n"
 "Last-Translator: Roman Paholik <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <kde-sk@linux.sk>\n"
@@ -621,7 +621,7 @@ msgstr[0] "%2 a ešte %1 ďalších"
 msgstr[1] "%2 a ešte jeden"
 msgstr[2] "%2 a ešte %1 ďalší"
 
-#: editor/languagemodel.cpp:37
+#: editor/languagemodel.cpp:18
 #, kde-format
 msgctxt ""
 "@info:label %1 is the native language name, and %2 is the localized name. "
@@ -1735,17 +1735,24 @@ msgstr "Vitajte v Tokodone"
 msgid "Some initial setup is required before you can use Tokodon."
 msgstr "Some initial setup is required before môžete use Tokodon."
 
-#: qml/LanguageSelector.qml:27
+#: qml/LanguageSelector.qml:46
 #, kde-format
 msgctxt "@title"
 msgid "Select Language"
 msgstr "Kontrola pravopisu"
 
-#: qml/LanguageSelector.qml:52
+#: qml/LanguageSelector.qml:73
 #, kde-format
 msgctxt "@action:button"
 msgid "Close"
 msgstr "Zavrieť"
+
+#: qml/LanguageSelector.qml:82
+#, fuzzy, kde-format
+#| msgid "Search for user…"
+msgctxt "@info:placeholder"
+msgid "Search for a language…"
+msgstr "Vyhľadať používateľa…"
 
 #: qml/ListsPage.qml:26
 #, kde-format
@@ -4515,7 +4522,7 @@ msgctxt "@abel Account preferences"
 msgid "Open In Browser"
 msgstr "Otvoriť v prehliadači"
 
-#: qml/Settings/AccountPage.qml:55 qml/Settings/ProfileEditor.qml:36
+#: qml/Settings/AccountPage.qml:55 qml/Settings/ProfileEditor.qml:37
 #, kde-format
 msgid "Please choose a file"
 msgstr "Prosím, vyberte súbor"
@@ -4536,12 +4543,12 @@ msgstr "Profil"
 msgid "Account"
 msgstr "Účet"
 
-#: qml/Settings/AccountPage.qml:140
+#: qml/Settings/AccountPage.qml:121
 #, kde-format
 msgid "Require approval for new followers"
 msgstr "Navštíviť"
 
-#: qml/Settings/AccountPage.qml:141
+#: qml/Settings/AccountPage.qml:122
 #, kde-format
 msgid ""
 "By default new followers are automatically accepted. Uncheck if you want to "
@@ -4552,12 +4559,12 @@ msgstr ""
 "manually approve or deny new ones. You always have the option to force "
 "someone to unfollow you."
 
-#: qml/Settings/AccountPage.qml:147
+#: qml/Settings/AccountPage.qml:128
 #, kde-format
 msgid "Is automated"
 msgstr "Is automated"
 
-#: qml/Settings/AccountPage.qml:148
+#: qml/Settings/AccountPage.qml:129
 #, kde-format
 msgid ""
 "Whether to publicly mark this account as doing any kind of automated actions."
@@ -4565,63 +4572,63 @@ msgstr ""
 "Či sa má tento účet verejne označiť ako vykonávajúci akékoľvek "
 "automatizované akcie."
 
-#: qml/Settings/AccountPage.qml:154
+#: qml/Settings/AccountPage.qml:135
 #, kde-format
 msgid "Feature profile and posts"
 msgstr "Odporučiť profil a príspevky"
 
-#: qml/Settings/AccountPage.qml:155
+#: qml/Settings/AccountPage.qml:136
 #, kde-format
 msgid "Your public profile and posts may be featured to other users."
 msgstr "Váš verejný profil a príspevky môžu byť odporučené iným používateľom."
 
-#: qml/Settings/AccountPage.qml:161
+#: qml/Settings/AccountPage.qml:142
 #, kde-format
 msgid "Publicly list follows and followers"
 msgstr "Verejne zobraziť sledovaných a sledovateľov"
 
-#: qml/Settings/AccountPage.qml:162
+#: qml/Settings/AccountPage.qml:143
 #, kde-format
 msgid "By default everyone you follow and everyone who follows you is public."
 msgstr "Predvolene everyone you follow and everyone who follows you is public."
 
-#: qml/Settings/AccountPage.qml:168
+#: qml/Settings/AccountPage.qml:149
 #, kde-format
 msgctxt "@label Account preferences"
 msgid "Mark uploaded media as sensitive by default"
 msgstr "Mark uploaded media as sensitive predvolene"
 
-#: qml/Settings/AccountPage.qml:174
+#: qml/Settings/AccountPage.qml:155
 #, kde-format
 msgctxt "@label Account preferences"
 msgid "Include public posts in search results"
 msgstr "Zahrnúť verejné príspevky do výsledkov vyhľadávania"
 
-#: qml/Settings/AccountPage.qml:180
+#: qml/Settings/AccountPage.qml:161
 #, kde-format
 msgctxt "@label Account preferences"
 msgid "Default post language"
 msgstr "Default post language"
 
-#: qml/Settings/AccountPage.qml:203
+#: qml/Settings/AccountPage.qml:181
 #, kde-format
 msgctxt "@label Account preferences"
 msgid "Default post visibility"
 msgstr "Default post visibility"
 
-#: qml/Settings/AccountPage.qml:205
+#: qml/Settings/AccountPage.qml:183
 #, kde-format
 msgctxt "@item:inlistbox Default post visibility rule"
 msgid "Public"
 msgstr "Verejné"
 
-#: qml/Settings/AccountPage.qml:206
+#: qml/Settings/AccountPage.qml:184
 #, kde-format
 msgctxt "@item:inlistbox Default post visibility rule"
 msgid "Unlisted"
 msgstr "Neuvedené"
 
-#: qml/Settings/AccountPage.qml:207
+#: qml/Settings/AccountPage.qml:185
 #, kde-format
 msgctxt "@item:inlistbox Default post visibility rule"
 msgid "Private"
@@ -4890,12 +4897,6 @@ msgctxt "@label"
 msgid "Are you sure you want to delete this filter?"
 msgstr "Are you sure chcete to delete this filter?"
 
-#: qml/Settings/EditProfilePage.qml:19
-#, kde-format
-msgctxt "@title:window"
-msgid "Edit Profile"
-msgstr "Edit Profile"
-
 #: qml/Settings/ErrorLogPage.qml:20
 #, kde-format
 msgctxt "@title:window"
@@ -4979,7 +4980,7 @@ msgstr "Port"
 msgid "User"
 msgstr "Užívateľské meno:"
 
-#: qml/Settings/NetworkProxyPage.qml:139 qml/Settings/ProfileEditor.qml:310
+#: qml/Settings/NetworkProxyPage.qml:139 qml/Settings/ProfileEditor.qml:311
 #, kde-format
 msgid "Apply"
 msgstr "Použiť"
@@ -5275,60 +5276,66 @@ msgstr "Zbierky"
 msgid "When you're added to collections or collections were updated."
 msgstr "Keď vás niekto pridá do zbierky alebo sa zbierka aktualizuje."
 
-#: qml/Settings/ProfileEditor.qml:66
+#: qml/Settings/ProfileEditor.qml:29
+#, kde-format
+msgctxt "@title:window"
+msgid "Edit Profile"
+msgstr "Edit Profile"
+
+#: qml/Settings/ProfileEditor.qml:67
 #, kde-format
 msgid "Display Name"
 msgstr "Zobraziť meno"
 
-#: qml/Settings/ProfileEditor.qml:84
+#: qml/Settings/ProfileEditor.qml:85
 #, kde-format
 msgid "Bio"
 msgstr "Bio"
 
-#: qml/Settings/ProfileEditor.qml:108
+#: qml/Settings/ProfileEditor.qml:109
 #, kde-format
 msgid "Header"
 msgstr "Header"
 
-#: qml/Settings/ProfileEditor.qml:143
+#: qml/Settings/ProfileEditor.qml:144
 #, kde-format
 msgid "PNG, GIF or JPG. At most 2 MB. Will be downscaled to 1500x500px"
 msgstr "PNG, GIF or JPG. Najviac 2 MB. Will be downscaled to 1500x500px"
 
-#: qml/Settings/ProfileEditor.qml:156 qml/Settings/ProfileEditor.qml:216
+#: qml/Settings/ProfileEditor.qml:157 qml/Settings/ProfileEditor.qml:217
 #, kde-format
 msgid "Delete"
 msgstr "Vymazať"
 
-#: qml/Settings/ProfileEditor.qml:169
+#: qml/Settings/ProfileEditor.qml:170
 #, kde-format
 msgid "Avatar"
 msgstr "Avatar"
 
-#: qml/Settings/ProfileEditor.qml:202
+#: qml/Settings/ProfileEditor.qml:203
 #, kde-format
 msgid "PNG, GIF or JPG. At most 2 MB. Will be downscaled to 400x400px"
 msgstr "PNG, GIF or JPG. Najviac 2 MB. Will be downscaled to 400x400px"
 
-#: qml/Settings/ProfileEditor.qml:231
+#: qml/Settings/ProfileEditor.qml:232
 #, kde-format
 msgctxt "Profile fields"
 msgid "Fields"
 msgstr "Fields"
 
-#: qml/Settings/ProfileEditor.qml:276
+#: qml/Settings/ProfileEditor.qml:277
 #, kde-format
 msgctxt "@action:button"
 msgid "Remove"
 msgstr "Odstrániť"
 
-#: qml/Settings/ProfileEditor.qml:287
+#: qml/Settings/ProfileEditor.qml:288
 #, kde-format
 msgctxt "@action:button"
 msgid "Add"
 msgstr "Pridať"
 
-#: qml/Settings/ProfileEditor.qml:303
+#: qml/Settings/ProfileEditor.qml:304
 #, kde-format
 msgid "Reset"
 msgstr "Obnoviť"
@@ -5808,38 +5815,38 @@ msgctxt "@info:tooltip"
 msgid "Post language"
 msgstr "Kontrola pravopisu"
 
-#: qml/StatusComposer/StatusComposer.qml:663
+#: qml/StatusComposer/StatusComposer.qml:660
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Emoji"
 msgstr "Voľba"
 
-#: qml/StatusComposer/StatusComposer.qml:674
+#: qml/StatusComposer/StatusComposer.qml:671
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Add emoji"
 msgstr "Voľba"
 
-#: qml/StatusComposer/StatusComposer.qml:704
+#: qml/StatusComposer/StatusComposer.qml:701
 #, kde-format
 msgctxt "@label Character count in the status composer"
 msgid "<b>%1/%2</b> characters"
 msgstr "<b>%1/%2</b> characters"
 
-#: qml/StatusComposer/StatusComposer.qml:714
-#: qml/StatusComposer/StatusComposer.qml:793
+#: qml/StatusComposer/StatusComposer.qml:711
+#: qml/StatusComposer/StatusComposer.qml:790
 #, kde-format
 msgctxt "@action:button Schedule something to be posted later"
 msgid "Schedule"
 msgstr "Účty"
 
-#: qml/StatusComposer/StatusComposer.qml:767
+#: qml/StatusComposer/StatusComposer.qml:764
 #, kde-format
 msgctxt "@title"
 msgid "Alt Text Reminder"
 msgstr "Alt Text Reminder"
 
-#: qml/StatusComposer/StatusComposer.qml:771
+#: qml/StatusComposer/StatusComposer.qml:768
 #, kde-format
 msgctxt "@label"
 msgid ""
