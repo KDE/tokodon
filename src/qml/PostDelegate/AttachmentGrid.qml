@@ -75,11 +75,12 @@ Item {
         userSensitivityChanged(true);
     }
 
-    function openAttachmentMenu(attachment: Attachment): void {
+    function openAttachmentMenu(attachment: Attachment, item: Item, position: point): void {
+        const overlay = root.QQC2.Overlay.overlay;
         imageMenu.active = true;
         const menu = imageMenu.item as AttachmentMenu;
         menu.attachment = attachment;
-        menu.popup(QQC2.ApplicationWindow.window);
+        menu.popup(overlay, item.mapToItem(overlay, position));
     }
 
     function isSpecialAttachment(count: int, index: int): bool {
@@ -141,9 +142,9 @@ Item {
                             }
                         }
 
-                        onContextMenuRequested: {
+                        onContextMenuRequested: position => {
                             if (!root.isSensitive && img.status === Image.Ready) {
-                                root.openAttachmentMenu(modelData);
+                                root.openAttachmentMenu(modelData, imgContainer, position);
                             }
                         }
 
@@ -234,9 +235,9 @@ Item {
                             }
                         }
 
-                        onContextMenuRequested: {
+                        onContextMenuRequested: position => {
                             if (!root.isSensitive && !gif.loading) {
-                                root.openAttachmentMenu(modelData);
+                                root.openAttachmentMenu(modelData, gif, position);
                             }
                         }
 
@@ -302,9 +303,9 @@ Item {
                             }
                         }
 
-                        onContextMenuRequested: {
+                        onContextMenuRequested: position => {
                             if (!root.isSensitive && !video.loading) {
-                                root.openAttachmentMenu(modelData);
+                                root.openAttachmentMenu(modelData, video, position);
                             }
                         }
 
@@ -352,9 +353,9 @@ Item {
                             }
                         }
 
-                        onContextMenuRequested: {
+                        onContextMenuRequested: position => {
                             if (!root.isSensitive && !audio.loading) {
-                                root.openAttachmentMenu(modelData);
+                                root.openAttachmentMenu(modelData, audio, position);
                             }
                         }
 
