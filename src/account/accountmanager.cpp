@@ -637,15 +637,9 @@ void AccountManager::requestSystemAccount(QWindow *context)
     };
 
     if (KWindowSystem::isPlatformWayland()) {
-        KWaylandExtras::exportWindow(context);
-        connect(
-            KWaylandExtras::self(),
-            &KWaylandExtras::windowExported,
-            this,
-            [&request](QWindow * /*window*/, const QString &handle) {
-                request(handle);
-            },
-            Qt::SingleShotConnection);
+        KWaylandExtras::exportToplevel(context).then(this, [&request](const QString &handle) {
+            request(handle);
+        });
     } else if (KWindowSystem::isPlatformX11()) {
         request(QString::number(context->winId()));
     }
