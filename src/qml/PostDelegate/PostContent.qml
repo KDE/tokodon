@@ -46,37 +46,30 @@ QQC2.Label {
 
     // For desktop
     TapHandler {
-        acceptedButtons: Qt.RightButton | Qt.LeftButton
+        acceptedButtons: Qt.LeftButton
         exclusiveSignals: TapHandler.SingleTap | TapHandler.DoubleTap
         acceptedDevices: PointerDevice.Mouse | PointerDevice.TouchPad | PointerDevice.Stylus
 
-        onSingleTapped: (eventPoint, button) => {
+        onSingleTapped: eventPoint => {
             const point = root.mapFromGlobal(eventPoint.globalPosition.x, eventPoint.globalPosition.y);
             const foundLink = root.linkAt(point.x, point.y);
-            if (!foundLink) {
-                return;
+            if (foundLink && root.shouldOpenAnyLinks) {
+                MainWindow.instance.navigateLink(foundLink, root.shouldOpenInternalLinks);
             }
-
-            if (button === Qt.LeftButton) {
-                if (root.shouldOpenAnyLinks) {
-                    MainWindow.instance.navigateLink(foundLink, root.shouldOpenInternalLinks)
-                }
-                return;
-            }
-
-            // Don't allow opening the menu for internal links, it doesn't make any sense as the user can't do anthing with it.
-            const internalLink = foundLink.startsWith('hashtag:/') || foundLink.startsWith('account:/');
-            if (button === Qt.RightButton && internalLink) {
-                return;
-            }
-
-            const linkMenuComponent = Qt.createComponent("org.kde.tokodon", "LinkMenu");
-            const linkMenu = linkMenuComponent.createObject(root.QQC2.Overlay.overlay, {
-                url: foundLink,
-            });
-
-            (linkMenu as LinkMenu)?.popup(root.QQC2.ApplicationWindow.window);
         }
+    }
+
+    QQC2.ContextMenu.onRequested: position => {
+        const foundLink = root.linkAt(position.x, position.y);
+        // Don't open the menu for internal links because its actions don't apply to them.
+        if (!foundLink || foundLink.startsWith("hashtag:/") || foundLink.startsWith("account:/")) {
+            return;
+        }
+
+        const overlay = root.QQC2.Overlay.overlay;
+        const linkMenuComponent = Qt.createComponent("org.kde.tokodon", "LinkMenu");
+        const linkMenu = linkMenuComponent.createObject(overlay, {url: foundLink}) as LinkMenu;
+        linkMenu?.popup(overlay, root.mapToItem(overlay, position));
     }
 
     // For mobile

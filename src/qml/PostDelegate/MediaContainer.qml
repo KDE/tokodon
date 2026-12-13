@@ -22,7 +22,7 @@ Rectangle {
     property bool showVideoChip: false
 
     signal clicked()
-    signal contextMenuRequested()
+    signal contextMenuRequested(point position)
 
     Keys.onSpacePressed: event => clicked()
 
@@ -38,18 +38,13 @@ Rectangle {
         onTapped: root.clicked()
     }
 
-    TapHandler {
-        acceptedButtons: Qt.RightButton
-        acceptedDevices: PointerDevice.Mouse | PointerDevice.Stylus | PointerDevice.TouchPad
-        exclusiveSignals: TapHandler.SingleTap | TapHandler.DoubleTap
-        onTapped: root.contextMenuRequested()
-    }
+    QQC2.ContextMenu.onRequested: position => root.contextMenuRequested(position)
 
     TapHandler {
         acceptedButtons: Qt.LeftButton
         acceptedDevices: PointerDevice.TouchScreen
         exclusiveSignals: TapHandler.SingleTap | TapHandler.DoubleTap
-        onLongPressed: root.contextMenuRequested()
+        onLongPressed: root.contextMenuRequested(point.position)
     }
 
     RowLayout {
