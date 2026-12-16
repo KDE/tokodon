@@ -1,9 +1,10 @@
 {
     "id": "org.kde.tokodon",
-    "branch": "master",
     "runtime": "org.kde.Platform",
     "runtime-version": "6.11",
     "sdk": "org.kde.Sdk",
+    "base": "io.qt.qtwebengine.BaseApp",
+    "base-version": "6.11",
     "command": "tokodon",
     "tags": [
         "nightly"
@@ -25,18 +26,26 @@
         "--talk-name=org.kde.kwalletd6",
         "--talk-name=org.kde.KOnlineAccounts"
     ],
+    "cleanup": [
+        "/include",
+        "/lib/cmake",
+        "/lib/pkgconfig",
+        "/mkspecs",
+        "/share/doc"
+    ],
+    "cleanup-commands": [
+        "/app/cleanup-BaseApp.sh"
+    ],
+    "build-options": {
+        "env": {
+            "CMAKE_BUILD_TYPE": "RelWithDebInfo"
+        }
+    },
     "modules": [
-        {
-            "name": "icon",
-            "buildsystem": "simple",
-            "build-commands": [
-                "mkdir -p /app/share/icons/hicolor/32x32/apps/",
-                "install -D /usr/share/icons/breeze/mimetypes/64/none.svg /app/share/icons/hicolor/32x32/apps/org.kde.tokodon.svg"
-            ]
-        },
         {
             "name": "qtkeychain",
             "buildsystem": "cmake-ninja",
+            "builddir": true,
             "sources": [
                 {
                     "type": "archive",
@@ -53,32 +62,7 @@
             "config-opts": [
                 "-DBUILD_TRANSLATIONS=NO",
                 "-DBUILD_WITH_QT6=ON",
-                "-DCMAKE_INSTALL_LIBDIR=/app/lib",
-                "-DENABLE_TESTING=OFF",
-                "-DLIB_INSTALL_DIR=/app/lib"
-            ]
-        },
-        {
-            "name": "QtWebView",
-            "buildsystem": "cmake-ninja",
-            "config-opts": [
-                "-DENABLE_TESTING=OFF"
-            ],
-            "sources": [
-                {
-                    "type": "archive",
-                    "url": "https://download.qt.io/official_releases/qt/6.11/6.11.2/submodules/qtwebview-everywhere-src-6.11.2.tar.xz",
-                    "sha256": "7e21e109ee89dadeef2d3edd786bcb9d64a5562ea546f89dcc79b3f52f881f4c",
-                    "x-checker-data": {
-                        "type": "anitya",
-                        "project-id": 7927,
-                        "stable-only": true,
-                        "versions": {
-                            "<": "6.12"
-                        },
-                        "url-template": "https://download.qt.io/official_releases/qt/${major}.${minor}/$version/submodules/qtwebview-everywhere-src-$version.tar.xz"
-                    }
-                }
+                "-DBUILD_TESTING=OFF"
             ]
         },
         {
@@ -86,7 +70,7 @@
             "buildsystem": "cmake-ninja",
             "builddir": true,
             "config-opts": [
-                "-DENABLE_TESTING=OFF",
+                "-DBUILD_TESTING=OFF",
                 "-DKUNIFIEDPUSH_CLIENT_ONLY=ON"
             ],
             "sources": [
@@ -99,6 +83,7 @@
         {
             "name": "tokodon",
             "buildsystem": "cmake-ninja",
+            "builddir": true,
             "sources": [
                 {
                     "type": "dir",
@@ -106,10 +91,8 @@
                 }
             ],
             "config-opts": [
-                "-DCMAKE_BUILD_TYPE=RelWithDebInfo",
-                "-DENABLE_TESTING=OFF",
-                "-DTOKODON_FLATPAK=ON",
-                "-DUSE_QTMULTIMEDIA=ON"
+                "-DBUILD_TESTING=OFF",
+                "-DTOKODON_FLATPAK=ON"
             ]
         }
     ]
