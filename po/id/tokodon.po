@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tokodon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:01+0000\n"
+"POT-Creation-Date: 2026-12-19 01:00+0000\n"
 "PO-Revision-Date: 2023-03-03 10:32+0700\n"
 "Last-Translator: Linerly <linerly@protonmail.com>\n"
 "Language-Team: Indonesian <kde-i18n-doc@kde.org>\n"
@@ -939,22 +939,20 @@ msgid "Account editor"
 msgstr "Penyunting akun"
 
 #: qml/AccountHeader.qml:511
-#, fuzzy, kde-format
-#| msgid "Favourites"
-msgctxt "@action:inmenu View this account's favorited posts"
-msgid "Favorites"
-msgstr "Favorit"
+#, kde-format
+msgctxt "@action:inmenu View this account's liked posts"
+msgid "Likes"
+msgstr ""
 
 #: qml/AccountHeader.qml:516
-#, fuzzy, kde-format
-#| msgid "Favourites"
-msgid "No Favorites"
-msgstr "Favorit"
+#, kde-format
+msgid "No Likes"
+msgstr ""
 
 #: qml/AccountHeader.qml:517
 #, kde-format
 msgid ""
-"Posts that you favorite will show up here. If you appreciate someone's post, "
+"Posts that you like will show up here. If you appreciate someone's post, "
 "favorite it!"
 msgstr ""
 
@@ -2172,7 +2170,7 @@ msgstr ""
 #, fuzzy, kde-format
 #| msgid "Favourites"
 msgctxt "@title"
-msgid "Favorite As…"
+msgid "Like As…"
 msgstr "Favorit"
 
 #: qml/Main.qml:162
@@ -3759,11 +3757,10 @@ msgid "Boosts"
 msgstr ""
 
 #: qml/NotificationPage.qml:122
-#, fuzzy, kde-format
-#| msgid "Favourites"
-msgctxt "Show only favorites"
-msgid "Favorites"
-msgstr "Favorit"
+#, kde-format
+msgctxt "Show only likes"
+msgid "Likes"
+msgstr ""
 
 #: qml/NotificationPage.qml:131
 #, fuzzy, kde-format
@@ -4273,23 +4270,20 @@ msgid "Boost"
 msgstr "Sembunyikan pembagian dari %1"
 
 #: qml/PostDelegate/PostDelegate.qml:511
-#, fuzzy, kde-format
-#| msgid "Favourites"
-msgctxt "Favorite a post"
-msgid "Favorite"
-msgstr "Favorit"
+#, kde-format
+msgctxt "Like a post"
+msgid "Like"
+msgstr ""
 
 #: qml/PostDelegate/PostDelegate.qml:514
-#, fuzzy, kde-format
-#| msgid "Favourites"
-msgid "Favorited"
-msgstr "Favorit"
+#, kde-format
+msgid "Liked"
+msgstr ""
 
 #: qml/PostDelegate/PostDelegate.qml:514
-#, fuzzy, kde-format
-#| msgid "Favourites"
-msgid "Favorite"
-msgstr "Favorit"
+#, kde-format
+msgid "Like"
+msgstr ""
 
 #: qml/PostDelegate/PostDelegate.qml:533
 #, kde-format
@@ -4389,7 +4383,7 @@ msgstr ""
 #, fuzzy, kde-format
 #| msgid "Favourites"
 msgctxt "@action:inmenu"
-msgid "Favorite as…"
+msgid "Like as…"
 msgstr "Favorit"
 
 #: qml/PostDelegate/PostMenu.qml:115
@@ -5386,14 +5380,13 @@ msgid "When an account who requires manual approval wants to follow you."
 msgstr ""
 
 #: qml/Settings/NotificationsPage.qml:277
-#, fuzzy, kde-format
-#| msgid "Favourites"
-msgid "Favorites"
-msgstr "Favorit"
+#, kde-format
+msgid "Likes"
+msgstr ""
 
 #: qml/Settings/NotificationsPage.qml:278
 #, kde-format
-msgid "When a post you made was favorited by another user."
+msgid "When a post you made was liked by another user."
 msgstr ""
 
 #: qml/Settings/NotificationsPage.qml:290
@@ -6479,6 +6472,44 @@ msgid "1 year ago"
 msgid_plural "%1 years ago"
 msgstr[0] ""
 msgstr[1] ""
+
+#, fuzzy
+#~| msgid "Favourites"
+#~ msgctxt "@action:inmenu View this account's favorited posts"
+#~ msgid "Favorites"
+#~ msgstr "Favorit"
+
+#, fuzzy
+#~| msgid "Favourites"
+#~ msgid "No Favorites"
+#~ msgstr "Favorit"
+
+#, fuzzy
+#~| msgid "Favourites"
+#~ msgctxt "Show only favorites"
+#~ msgid "Favorites"
+#~ msgstr "Favorit"
+
+#, fuzzy
+#~| msgid "Favourites"
+#~ msgctxt "Favorite a post"
+#~ msgid "Favorite"
+#~ msgstr "Favorit"
+
+#, fuzzy
+#~| msgid "Favourites"
+#~ msgid "Favorited"
+#~ msgstr "Favorit"
+
+#, fuzzy
+#~| msgid "Favourites"
+#~ msgid "Favorite"
+#~ msgstr "Favorit"
+
+#, fuzzy
+#~| msgid "Favourites"
+#~ msgid "Favorites"
+#~ msgstr "Favorit"
 
 #, fuzzy
 #~| msgid "Local"

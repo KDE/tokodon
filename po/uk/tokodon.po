@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tokodon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:01+0000\n"
+"POT-Creation-Date: 2026-12-19 01:00+0000\n"
 "PO-Revision-Date: 2026-12-04 08:29+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -904,20 +904,26 @@ msgid "Account editor"
 msgstr "Редактор облікових записів"
 
 #: qml/AccountHeader.qml:511
-#, kde-format
-msgctxt "@action:inmenu View this account's favorited posts"
-msgid "Favorites"
-msgstr "Улюблене"
+#, fuzzy, kde-format
+#| msgctxt "Like a post"
+#| msgid "Like"
+msgctxt "@action:inmenu View this account's liked posts"
+msgid "Likes"
+msgstr "Подобається"
 
 #: qml/AccountHeader.qml:516
-#, kde-format
-msgid "No Favorites"
-msgstr "Немає улюблених"
+#, fuzzy, kde-format
+#| msgid "No Lists"
+msgid "No Likes"
+msgstr "Немає списків"
 
 #: qml/AccountHeader.qml:517
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "Posts that you favorite will show up here. If you appreciate someone's "
+#| "post, favorite it!"
 msgid ""
-"Posts that you favorite will show up here. If you appreciate someone's post, "
+"Posts that you like will show up here. If you appreciate someone's post, "
 "favorite it!"
 msgstr ""
 "Тут буде показано дописи, які ви позначили як улюблені. Якщо вам подобається "
@@ -2106,10 +2112,12 @@ msgid "Reply As…"
 msgstr "Відповісти як…"
 
 #: qml/Main.qml:160
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title"
+#| msgid "Open As…"
 msgctxt "@title"
-msgid "Favorite As…"
-msgstr "Додати до улюбленого як…"
+msgid "Like As…"
+msgstr "Відкрити як…"
 
 #: qml/Main.qml:162
 #, kde-format
@@ -3643,10 +3651,12 @@ msgid "Boosts"
 msgstr "Підсилення"
 
 #: qml/NotificationPage.qml:122
-#, kde-format
-msgctxt "Show only favorites"
-msgid "Favorites"
-msgstr "Улюблене"
+#, fuzzy, kde-format
+#| msgctxt "Like a post"
+#| msgid "Like"
+msgctxt "Show only likes"
+msgid "Likes"
+msgstr "Подобається"
 
 #: qml/NotificationPage.qml:131
 #, kde-format
@@ -4142,19 +4152,23 @@ msgstr "Підсилення"
 
 #: qml/PostDelegate/PostDelegate.qml:511
 #, kde-format
-msgctxt "Favorite a post"
-msgid "Favorite"
-msgstr "Улюблене"
+msgctxt "Like a post"
+msgid "Like"
+msgstr "Подобається"
 
 #: qml/PostDelegate/PostDelegate.qml:514
-#, kde-format
-msgid "Favorited"
-msgstr "Додано до улюблених"
+#, fuzzy, kde-format
+#| msgctxt "Like a post"
+#| msgid "Like"
+msgid "Liked"
+msgstr "Подобається"
 
 #: qml/PostDelegate/PostDelegate.qml:514
-#, kde-format
-msgid "Favorite"
-msgstr "Улюблене"
+#, fuzzy, kde-format
+#| msgctxt "Like a post"
+#| msgid "Like"
+msgid "Like"
+msgstr "Подобається"
 
 #: qml/PostDelegate/PostDelegate.qml:533
 #, kde-format
@@ -4250,10 +4264,12 @@ msgid "Reply as…"
 msgstr "Відповісти як…"
 
 #: qml/PostDelegate/PostMenu.qml:107
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "Open as…"
 msgctxt "@action:inmenu"
-msgid "Favorite as…"
-msgstr "Додати до улюбленого як…"
+msgid "Like as…"
+msgstr "Відкрити як…"
 
 #: qml/PostDelegate/PostMenu.qml:115
 #, kde-format
@@ -5227,13 +5243,16 @@ msgstr ""
 "Коли обліковий запис, який потребує схвалення вручну, хоче стежити за вами."
 
 #: qml/Settings/NotificationsPage.qml:277
-#, kde-format
-msgid "Favorites"
-msgstr "Улюблене"
+#, fuzzy, kde-format
+#| msgctxt "Like a post"
+#| msgid "Like"
+msgid "Likes"
+msgstr "Подобається"
 
 #: qml/Settings/NotificationsPage.qml:278
-#, kde-format
-msgid "When a post you made was favorited by another user."
+#, fuzzy, kde-format
+#| msgid "When a post you made was favorited by another user."
+msgid "When a post you made was liked by another user."
 msgstr "Коли допис, який ви створили, було уподобано іншим користувачем."
 
 #: qml/Settings/NotificationsPage.qml:290
@@ -6288,6 +6307,38 @@ msgstr[1] "%1 роки тому"
 msgstr[2] "%1 років тому"
 msgstr[3] "1 рік тому"
 
+#~ msgctxt "@action:inmenu View this account's favorited posts"
+#~ msgid "Favorites"
+#~ msgstr "Улюблене"
+
+#~ msgid "No Favorites"
+#~ msgstr "Немає улюблених"
+
+#~ msgctxt "@title"
+#~ msgid "Favorite As…"
+#~ msgstr "Додати до улюбленого як…"
+
+#~ msgctxt "Show only favorites"
+#~ msgid "Favorites"
+#~ msgstr "Улюблене"
+
+#~ msgctxt "Favorite a post"
+#~ msgid "Favorite"
+#~ msgstr "Улюблене"
+
+#~ msgid "Favorited"
+#~ msgstr "Додано до улюблених"
+
+#~ msgid "Favorite"
+#~ msgstr "Улюблене"
+
+#~ msgctxt "@action:inmenu"
+#~ msgid "Favorite as…"
+#~ msgstr "Додати до улюбленого як…"
+
+#~ msgid "Favorites"
+#~ msgstr "Улюблене"
+
 #~ msgctxt "@item:inmenu Profile Post Filter"
 #~ msgid "Posts"
 #~ msgstr "Дописи"
@@ -6911,10 +6962,6 @@ msgstr[3] "1 рік тому"
 #~ msgctxt "More than one reply"
 #~ msgid "1+"
 #~ msgstr "1+"
-
-#~ msgctxt "Like a post"
-#~ msgid "Like"
-#~ msgstr "Подобається"
 
 #~ msgid "Toot"
 #~ msgstr "Тут"

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tokodon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:01+0000\n"
+"POT-Creation-Date: 2026-12-19 01:00+0000\n"
 "PO-Revision-Date: 2026-11-24 23:38+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -896,20 +896,25 @@ msgstr "Tilimuokkain"
 
 #: qml/AccountHeader.qml:511
 #, fuzzy, kde-format
-#| msgid "Favorites"
-msgctxt "@action:inmenu View this account's favorited posts"
-msgid "Favorites"
-msgstr "Suosikit"
+#| msgctxt "Like a post"
+#| msgid "Like"
+msgctxt "@action:inmenu View this account's liked posts"
+msgid "Likes"
+msgstr "Tykkää"
 
 #: qml/AccountHeader.qml:516
-#, kde-format
-msgid "No Favorites"
-msgstr "Ei suosikkeja"
+#, fuzzy, kde-format
+#| msgid "No Lists"
+msgid "No Likes"
+msgstr "Ei listoja"
 
 #: qml/AccountHeader.qml:517
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "Posts that you favorite will show up here. If you appreciate someone's "
+#| "post, favorite it!"
 msgid ""
-"Posts that you favorite will show up here. If you appreciate someone's post, "
+"Posts that you like will show up here. If you appreciate someone's post, "
 "favorite it!"
 msgstr ""
 "Suosikiksi merkitsemäsi julkaisut näkyvät tässä. Jos arvostat jonkun "
@@ -2085,10 +2090,12 @@ msgid "Reply As…"
 msgstr "Vastaa nimellä…"
 
 #: qml/Main.qml:160
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title"
+#| msgid "Open As…"
 msgctxt "@title"
-msgid "Favorite As…"
-msgstr "Tee suosikki nimellä…"
+msgid "Like As…"
+msgstr "Avaa nimellä…"
 
 #: qml/Main.qml:162
 #, kde-format
@@ -3619,10 +3626,12 @@ msgid "Boosts"
 msgstr "Tehostukset"
 
 #: qml/NotificationPage.qml:122
-#, kde-format
-msgctxt "Show only favorites"
-msgid "Favorites"
-msgstr "Suosikit"
+#, fuzzy, kde-format
+#| msgctxt "Like a post"
+#| msgid "Like"
+msgctxt "Show only likes"
+msgid "Likes"
+msgstr "Tykkää"
 
 #: qml/NotificationPage.qml:131
 #, kde-format
@@ -4113,19 +4122,23 @@ msgstr "Tehosta"
 
 #: qml/PostDelegate/PostDelegate.qml:511
 #, kde-format
-msgctxt "Favorite a post"
-msgid "Favorite"
-msgstr "Suosikki"
+msgctxt "Like a post"
+msgid "Like"
+msgstr "Tykkää"
 
 #: qml/PostDelegate/PostDelegate.qml:514
-#, kde-format
-msgid "Favorited"
-msgstr "Merkitty suosikiksi"
+#, fuzzy, kde-format
+#| msgctxt "Like a post"
+#| msgid "Like"
+msgid "Liked"
+msgstr "Tykkää"
 
 #: qml/PostDelegate/PostDelegate.qml:514
-#, kde-format
-msgid "Favorite"
-msgstr "Suosikki"
+#, fuzzy, kde-format
+#| msgctxt "Like a post"
+#| msgid "Like"
+msgid "Like"
+msgstr "Tykkää"
 
 #: qml/PostDelegate/PostDelegate.qml:533
 #, kde-format
@@ -4221,10 +4234,12 @@ msgid "Reply as…"
 msgstr "Vastaa nimellä…"
 
 #: qml/PostDelegate/PostMenu.qml:107
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "Open as…"
 msgctxt "@action:inmenu"
-msgid "Favorite as…"
-msgstr "Tee suosikki nimellä…"
+msgid "Like as…"
+msgstr "Avaa nimellä…"
 
 #: qml/PostDelegate/PostMenu.qml:115
 #, kde-format
@@ -5193,13 +5208,16 @@ msgid "When an account who requires manual approval wants to follow you."
 msgstr "Kun hyväksyntää vaativa tili haluaa seurata sinua."
 
 #: qml/Settings/NotificationsPage.qml:277
-#, kde-format
-msgid "Favorites"
-msgstr "Suosikit"
+#, fuzzy, kde-format
+#| msgctxt "Like a post"
+#| msgid "Like"
+msgid "Likes"
+msgstr "Tykkää"
 
 #: qml/Settings/NotificationsPage.qml:278
-#, kde-format
-msgid "When a post you made was favorited by another user."
+#, fuzzy, kde-format
+#| msgid "When a post you made was favorited by another user."
+msgid "When a post you made was liked by another user."
 msgstr "Kun toinen käyttäjä merkitsee julkaisusi suosikiksi."
 
 #: qml/Settings/NotificationsPage.qml:290
@@ -6244,6 +6262,40 @@ msgid_plural "%1 years ago"
 msgstr[0] "1 vuosi sitten"
 msgstr[1] "%1 vuotta sitten"
 
+#, fuzzy
+#~| msgid "Favorites"
+#~ msgctxt "@action:inmenu View this account's favorited posts"
+#~ msgid "Favorites"
+#~ msgstr "Suosikit"
+
+#~ msgid "No Favorites"
+#~ msgstr "Ei suosikkeja"
+
+#~ msgctxt "@title"
+#~ msgid "Favorite As…"
+#~ msgstr "Tee suosikki nimellä…"
+
+#~ msgctxt "Show only favorites"
+#~ msgid "Favorites"
+#~ msgstr "Suosikit"
+
+#~ msgctxt "Favorite a post"
+#~ msgid "Favorite"
+#~ msgstr "Suosikki"
+
+#~ msgid "Favorited"
+#~ msgstr "Merkitty suosikiksi"
+
+#~ msgid "Favorite"
+#~ msgstr "Suosikki"
+
+#~ msgctxt "@action:inmenu"
+#~ msgid "Favorite as…"
+#~ msgstr "Tee suosikki nimellä…"
+
+#~ msgid "Favorites"
+#~ msgstr "Suosikit"
+
 #~ msgctxt "@item:inmenu Profile Post Filter"
 #~ msgid "Posts"
 #~ msgstr "Julkaisut"
@@ -6847,10 +6899,6 @@ msgstr[1] "%1 vuotta sitten"
 #~ msgctxt "More than one reply"
 #~ msgid "1+"
 #~ msgstr "1+"
-
-#~ msgctxt "Like a post"
-#~ msgid "Like"
-#~ msgstr "Tykkää"
 
 #~ msgid "Toot"
 #~ msgstr "Julkaise"

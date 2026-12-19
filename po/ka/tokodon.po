@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tokodon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:01+0000\n"
+"POT-Creation-Date: 2026-12-19 01:00+0000\n"
 "PO-Revision-Date: 2026-12-05 05:54+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -897,20 +897,26 @@ msgid "Account editor"
 msgstr "ანგარიშების რედაქტორი"
 
 #: qml/AccountHeader.qml:511
-#, kde-format
-msgctxt "@action:inmenu View this account's favorited posts"
-msgid "Favorites"
-msgstr "რჩეულები"
+#, fuzzy, kde-format
+#| msgctxt "Like a post"
+#| msgid "Like"
+msgctxt "@action:inmenu View this account's liked posts"
+msgid "Likes"
+msgstr "მომწონს"
 
 #: qml/AccountHeader.qml:516
-#, kde-format
-msgid "No Favorites"
-msgstr "რჩეულების გარეშე"
+#, fuzzy, kde-format
+#| msgid "No Lists"
+msgid "No Likes"
+msgstr "სიების გარეშე"
 
 #: qml/AccountHeader.qml:517
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "Posts that you favorite will show up here. If you appreciate someone's "
+#| "post, favorite it!"
 msgid ""
-"Posts that you favorite will show up here. If you appreciate someone's post, "
+"Posts that you like will show up here. If you appreciate someone's post, "
 "favorite it!"
 msgstr ""
 "პოსტები, რომლებსაც რჩეულებში ჩაამატებთ, აქ გამოჩნდება. თუ აფასებთ ვინმეს "
@@ -2082,10 +2088,12 @@ msgid "Reply As…"
 msgstr "პასუხი, როგორც…"
 
 #: qml/Main.qml:160
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title"
+#| msgid "Open As…"
 msgctxt "@title"
-msgid "Favorite As…"
-msgstr "რჩეულებში ჩამატება, როგორც…"
+msgid "Like As…"
+msgstr "გახსნა, როგორც…"
 
 #: qml/Main.qml:162
 #, kde-format
@@ -3615,10 +3623,12 @@ msgid "Boosts"
 msgstr "გაძლიერება"
 
 #: qml/NotificationPage.qml:122
-#, kde-format
-msgctxt "Show only favorites"
-msgid "Favorites"
-msgstr "რჩეულები"
+#, fuzzy, kde-format
+#| msgctxt "Like a post"
+#| msgid "Like"
+msgctxt "Show only likes"
+msgid "Likes"
+msgstr "მომწონს"
 
 #: qml/NotificationPage.qml:131
 #, kde-format
@@ -4108,19 +4118,23 @@ msgstr "აწევა"
 
 #: qml/PostDelegate/PostDelegate.qml:511
 #, kde-format
-msgctxt "Favorite a post"
-msgid "Favorite"
-msgstr "რჩეული"
+msgctxt "Like a post"
+msgid "Like"
+msgstr "მომწონს"
 
 #: qml/PostDelegate/PostDelegate.qml:514
-#, kde-format
-msgid "Favorited"
-msgstr "რჩეულებში"
+#, fuzzy, kde-format
+#| msgctxt "Like a post"
+#| msgid "Like"
+msgid "Liked"
+msgstr "მომწონს"
 
 #: qml/PostDelegate/PostDelegate.qml:514
-#, kde-format
-msgid "Favorite"
-msgstr "რჩეული"
+#, fuzzy, kde-format
+#| msgctxt "Like a post"
+#| msgid "Like"
+msgid "Like"
+msgstr "მომწონს"
 
 #: qml/PostDelegate/PostDelegate.qml:533
 #, kde-format
@@ -4216,10 +4230,12 @@ msgid "Reply as…"
 msgstr "პასუხი, როგორც…"
 
 #: qml/PostDelegate/PostMenu.qml:107
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "Open as…"
 msgctxt "@action:inmenu"
-msgid "Favorite as…"
-msgstr "რჩეულებში ჩამატება, როგორც…"
+msgid "Like as…"
+msgstr "გახსნა, როგორც…"
 
 #: qml/PostDelegate/PostMenu.qml:115
 #, kde-format
@@ -5187,13 +5203,16 @@ msgid "When an account who requires manual approval wants to follow you."
 msgstr "როცა ანგარიში, რომელიც ხელით დადასტურებას ითხოვს, უნდა, გამოგყვეთ."
 
 #: qml/Settings/NotificationsPage.qml:277
-#, kde-format
-msgid "Favorites"
-msgstr "რჩეულები"
+#, fuzzy, kde-format
+#| msgctxt "Like a post"
+#| msgid "Like"
+msgid "Likes"
+msgstr "მომწონს"
 
 #: qml/Settings/NotificationsPage.qml:278
-#, kde-format
-msgid "When a post you made was favorited by another user."
+#, fuzzy, kde-format
+#| msgid "When a post you made was favorited by another user."
+msgid "When a post you made was liked by another user."
 msgstr "როცა თქვენი პოსტი სხვა მომხმარებელმა რჩეულებში ჩაიმატა."
 
 #: qml/Settings/NotificationsPage.qml:290
@@ -6235,6 +6254,38 @@ msgid_plural "%1 years ago"
 msgstr[0] "1 წლის წინ"
 msgstr[1] "%1 წლის წინ"
 
+#~ msgctxt "@action:inmenu View this account's favorited posts"
+#~ msgid "Favorites"
+#~ msgstr "რჩეულები"
+
+#~ msgid "No Favorites"
+#~ msgstr "რჩეულების გარეშე"
+
+#~ msgctxt "@title"
+#~ msgid "Favorite As…"
+#~ msgstr "რჩეულებში ჩამატება, როგორც…"
+
+#~ msgctxt "Show only favorites"
+#~ msgid "Favorites"
+#~ msgstr "რჩეულები"
+
+#~ msgctxt "Favorite a post"
+#~ msgid "Favorite"
+#~ msgstr "რჩეული"
+
+#~ msgid "Favorited"
+#~ msgstr "რჩეულებში"
+
+#~ msgid "Favorite"
+#~ msgstr "რჩეული"
+
+#~ msgctxt "@action:inmenu"
+#~ msgid "Favorite as…"
+#~ msgstr "რჩეულებში ჩამატება, როგორც…"
+
+#~ msgid "Favorites"
+#~ msgstr "რჩეულები"
+
 #~ msgctxt "@item:inmenu Profile Post Filter"
 #~ msgid "Posts"
 #~ msgstr "პოსტები"
@@ -6843,10 +6894,6 @@ msgstr[1] "%1 წლის წინ"
 #~ msgctxt "More than one reply"
 #~ msgid "1+"
 #~ msgstr "1+"
-
-#~ msgctxt "Like a post"
-#~ msgid "Like"
-#~ msgstr "მომწონს"
 
 #~ msgid "Toot"
 #~ msgstr "ტუტი"

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tokodon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:01+0000\n"
+"POT-Creation-Date: 2026-12-19 01:00+0000\n"
 "PO-Revision-Date: 2026-12-08 23:52+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -886,19 +886,23 @@ msgstr "帳號編輯器"
 
 #: qml/AccountHeader.qml:511
 #, kde-format
-msgctxt "@action:inmenu View this account's favorited posts"
-msgid "Favorites"
-msgstr "最愛"
+msgctxt "@action:inmenu View this account's liked posts"
+msgid "Likes"
+msgstr ""
 
 #: qml/AccountHeader.qml:516
-#, kde-format
-msgid "No Favorites"
-msgstr "沒有最愛"
+#, fuzzy, kde-format
+#| msgid "No Lists"
+msgid "No Likes"
+msgstr "沒有列表"
 
 #: qml/AccountHeader.qml:517
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "Posts that you favorite will show up here. If you appreciate someone's "
+#| "post, favorite it!"
 msgid ""
-"Posts that you favorite will show up here. If you appreciate someone's post, "
+"Posts that you like will show up here. If you appreciate someone's post, "
 "favorite it!"
 msgstr "您加入最愛的嘟文會出現在此。如果您喜歡某個嘟文，就將它加入最愛吧！"
 
@@ -2046,10 +2050,12 @@ msgid "Reply As…"
 msgstr "以身份回覆…"
 
 #: qml/Main.qml:160
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title"
+#| msgid "Open As…"
 msgctxt "@title"
-msgid "Favorite As…"
-msgstr "以身份加入最愛…"
+msgid "Like As…"
+msgstr "以身份開啟…"
 
 #: qml/Main.qml:162
 #, kde-format
@@ -3570,9 +3576,9 @@ msgstr "轉嘟"
 
 #: qml/NotificationPage.qml:122
 #, kde-format
-msgctxt "Show only favorites"
-msgid "Favorites"
-msgstr "最愛"
+msgctxt "Show only likes"
+msgid "Likes"
+msgstr ""
 
 #: qml/NotificationPage.qml:131
 #, kde-format
@@ -4052,19 +4058,19 @@ msgstr "轉嘟"
 
 #: qml/PostDelegate/PostDelegate.qml:511
 #, kde-format
-msgctxt "Favorite a post"
-msgid "Favorite"
-msgstr "最愛"
+msgctxt "Like a post"
+msgid "Like"
+msgstr ""
 
 #: qml/PostDelegate/PostDelegate.qml:514
 #, kde-format
-msgid "Favorited"
-msgstr "已加入最愛"
+msgid "Liked"
+msgstr ""
 
 #: qml/PostDelegate/PostDelegate.qml:514
 #, kde-format
-msgid "Favorite"
-msgstr "最愛"
+msgid "Like"
+msgstr ""
 
 #: qml/PostDelegate/PostDelegate.qml:533
 #, kde-format
@@ -4159,10 +4165,12 @@ msgid "Reply as…"
 msgstr "以身份回覆…"
 
 #: qml/PostDelegate/PostMenu.qml:107
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "Open as…"
 msgctxt "@action:inmenu"
-msgid "Favorite as…"
-msgstr "以身份加入最愛…"
+msgid "Like as…"
+msgstr "以身份開啟…"
 
 #: qml/PostDelegate/PostMenu.qml:115
 #, kde-format
@@ -5115,12 +5123,13 @@ msgstr "需要手動准許才能跟隨您的帳號希望跟隨您而發出跟隨
 
 #: qml/Settings/NotificationsPage.qml:277
 #, kde-format
-msgid "Favorites"
-msgstr "最愛"
+msgid "Likes"
+msgstr ""
 
 #: qml/Settings/NotificationsPage.qml:278
-#, kde-format
-msgid "When a post you made was favorited by another user."
+#, fuzzy, kde-format
+#| msgid "When a post you made was favorited by another user."
+msgid "When a post you made was liked by another user."
 msgstr "當您所發出的嘟文被另一名使用者加入最愛的時候。"
 
 #: qml/Settings/NotificationsPage.qml:290
@@ -6158,6 +6167,38 @@ msgstr[0] "%1 個月前"
 msgid "1 year ago"
 msgid_plural "%1 years ago"
 msgstr[0] "%1 年前"
+
+#~ msgctxt "@action:inmenu View this account's favorited posts"
+#~ msgid "Favorites"
+#~ msgstr "最愛"
+
+#~ msgid "No Favorites"
+#~ msgstr "沒有最愛"
+
+#~ msgctxt "@title"
+#~ msgid "Favorite As…"
+#~ msgstr "以身份加入最愛…"
+
+#~ msgctxt "Show only favorites"
+#~ msgid "Favorites"
+#~ msgstr "最愛"
+
+#~ msgctxt "Favorite a post"
+#~ msgid "Favorite"
+#~ msgstr "最愛"
+
+#~ msgid "Favorited"
+#~ msgstr "已加入最愛"
+
+#~ msgid "Favorite"
+#~ msgstr "最愛"
+
+#~ msgctxt "@action:inmenu"
+#~ msgid "Favorite as…"
+#~ msgstr "以身份加入最愛…"
+
+#~ msgid "Favorites"
+#~ msgstr "最愛"
 
 #~ msgctxt "@item:inmenu Profile Post Filter"
 #~ msgid "Posts"

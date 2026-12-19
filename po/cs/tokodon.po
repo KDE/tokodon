@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tokodon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:01+0000\n"
+"POT-Creation-Date: 2026-12-19 01:00+0000\n"
 "PO-Revision-Date: 2026-12-06 23:22+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
@@ -904,19 +904,23 @@ msgstr "Editor účtů"
 
 #: qml/AccountHeader.qml:511
 #, kde-format
-msgctxt "@action:inmenu View this account's favorited posts"
-msgid "Favorites"
-msgstr "Oblíbené"
+msgctxt "@action:inmenu View this account's liked posts"
+msgid "Likes"
+msgstr ""
 
 #: qml/AccountHeader.qml:516
-#, kde-format
-msgid "No Favorites"
-msgstr "Žádní oblíbení"
+#, fuzzy, kde-format
+#| msgid "No Lists"
+msgid "No Likes"
+msgstr "Žádný seznam"
 
 #: qml/AccountHeader.qml:517
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "Posts that you favorite will show up here. If you appreciate someone's "
+#| "post, favorite it!"
 msgid ""
-"Posts that you favorite will show up here. If you appreciate someone's post, "
+"Posts that you like will show up here. If you appreciate someone's post, "
 "favorite it!"
 msgstr ""
 "Zde se budou zobrazovat příspěvky, které jste si přidali do oblíbených. "
@@ -2094,10 +2098,12 @@ msgid "Reply As…"
 msgstr "Odpovědět jako…"
 
 #: qml/Main.qml:160
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title"
+#| msgid "Open As…"
 msgctxt "@title"
-msgid "Favorite As…"
-msgstr "Do oblíbených…"
+msgid "Like As…"
+msgstr "Otevřít jako…"
 
 #: qml/Main.qml:162
 #, kde-format
@@ -3633,9 +3639,9 @@ msgstr "Boosty"
 
 #: qml/NotificationPage.qml:122
 #, kde-format
-msgctxt "Show only favorites"
-msgid "Favorites"
-msgstr "Oblíbené"
+msgctxt "Show only likes"
+msgid "Likes"
+msgstr ""
 
 #: qml/NotificationPage.qml:131
 #, kde-format
@@ -4127,19 +4133,19 @@ msgstr "Boostnout"
 
 #: qml/PostDelegate/PostDelegate.qml:511
 #, kde-format
-msgctxt "Favorite a post"
-msgid "Favorite"
-msgstr "Oblíbené"
+msgctxt "Like a post"
+msgid "Like"
+msgstr ""
 
 #: qml/PostDelegate/PostDelegate.qml:514
 #, kde-format
-msgid "Favorited"
-msgstr "Oblíbené"
+msgid "Liked"
+msgstr ""
 
 #: qml/PostDelegate/PostDelegate.qml:514
 #, kde-format
-msgid "Favorite"
-msgstr "Oblíbené"
+msgid "Like"
+msgstr ""
 
 #: qml/PostDelegate/PostDelegate.qml:533
 #, kde-format
@@ -4235,10 +4241,12 @@ msgid "Reply as…"
 msgstr "Odpovědět jako…"
 
 #: qml/PostDelegate/PostMenu.qml:107
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "Open as…"
 msgctxt "@action:inmenu"
-msgid "Favorite as…"
-msgstr "Do oblíbených…"
+msgid "Like as…"
+msgstr "Otevřít jako…"
 
 #: qml/PostDelegate/PostMenu.qml:115
 #, kde-format
@@ -5210,12 +5218,13 @@ msgstr "Když vás chce sledovat účet, který vyžaduje ruční schválení."
 
 #: qml/Settings/NotificationsPage.qml:277
 #, kde-format
-msgid "Favorites"
-msgstr "Oblíbené"
+msgid "Likes"
+msgstr ""
 
 #: qml/Settings/NotificationsPage.qml:278
-#, kde-format
-msgid "When a post you made was favorited by another user."
+#, fuzzy, kde-format
+#| msgid "When a post you made was favorited by another user."
+msgid "When a post you made was liked by another user."
 msgstr "Když si jiný uživatel přidal váš příspěvek do oblíbených."
 
 #: qml/Settings/NotificationsPage.qml:290
@@ -6264,6 +6273,38 @@ msgid_plural "%1 years ago"
 msgstr[0] "Před 1 rokem"
 msgstr[1] "Před %1 lety"
 msgstr[2] "Před %1 lety"
+
+#~ msgctxt "@action:inmenu View this account's favorited posts"
+#~ msgid "Favorites"
+#~ msgstr "Oblíbené"
+
+#~ msgid "No Favorites"
+#~ msgstr "Žádní oblíbení"
+
+#~ msgctxt "@title"
+#~ msgid "Favorite As…"
+#~ msgstr "Do oblíbených…"
+
+#~ msgctxt "Show only favorites"
+#~ msgid "Favorites"
+#~ msgstr "Oblíbené"
+
+#~ msgctxt "Favorite a post"
+#~ msgid "Favorite"
+#~ msgstr "Oblíbené"
+
+#~ msgid "Favorited"
+#~ msgstr "Oblíbené"
+
+#~ msgid "Favorite"
+#~ msgstr "Oblíbené"
+
+#~ msgctxt "@action:inmenu"
+#~ msgid "Favorite as…"
+#~ msgstr "Do oblíbených…"
+
+#~ msgid "Favorites"
+#~ msgstr "Oblíbené"
 
 #~ msgctxt "@item:inmenu Profile Post Filter"
 #~ msgid "Posts"

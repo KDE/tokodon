@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tokodon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:01+0000\n"
+"POT-Creation-Date: 2026-12-19 01:00+0000\n"
 "PO-Revision-Date: 2026-07-05 16:08+0200\n"
 "Last-Translator: Karl Ove Hufthammer <karl@huftis.org>\n"
 "Language-Team: Norwegian Nynorsk <l10n-no@nuug.no>\n"
@@ -898,21 +898,21 @@ msgid "Account editor"
 msgstr "Kontoredigering"
 
 #: qml/AccountHeader.qml:511
-#, fuzzy, kde-format
-#| msgid "Favorites"
-msgctxt "@action:inmenu View this account's favorited posts"
-msgid "Favorites"
-msgstr "Favorittar"
+#, kde-format
+msgctxt "@action:inmenu View this account's liked posts"
+msgid "Likes"
+msgstr ""
 
 #: qml/AccountHeader.qml:516
-#, kde-format
-msgid "No Favorites"
-msgstr "Ingen favorittar"
+#, fuzzy, kde-format
+#| msgid "No Lists"
+msgid "No Likes"
+msgstr "Ingen lister"
 
 #: qml/AccountHeader.qml:517
 #, kde-format
 msgid ""
-"Posts that you favorite will show up here. If you appreciate someone's post, "
+"Posts that you like will show up here. If you appreciate someone's post, "
 "favorite it!"
 msgstr ""
 
@@ -2130,10 +2130,12 @@ msgid "Reply As…"
 msgstr "Svar som …"
 
 #: qml/Main.qml:160
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title"
+#| msgid "Open As…"
 msgctxt "@title"
-msgid "Favorite As…"
-msgstr "Merk som favoritt som …"
+msgid "Like As…"
+msgstr "Opna som …"
 
 #: qml/Main.qml:162
 #, kde-format
@@ -3694,12 +3696,11 @@ msgctxt "Show only boosts"
 msgid "Boosts"
 msgstr "Fram­hevingar"
 
-# Uelegant orddeling, men må til (kan bli delt over to linjer når kategorien er valt og teksten vert halvfeit).
 #: qml/NotificationPage.qml:122
 #, kde-format
-msgctxt "Show only favorites"
-msgid "Favorites"
-msgstr "Favo­rittar"
+msgctxt "Show only likes"
+msgid "Likes"
+msgstr ""
 
 # Teksten må vera veldig kort (vert vist under kategorien «Varslingar» i sidestolpen).
 #: qml/NotificationPage.qml:131
@@ -4198,19 +4199,19 @@ msgstr "Framhev"
 
 #: qml/PostDelegate/PostDelegate.qml:511
 #, kde-format
-msgctxt "Favorite a post"
-msgid "Favorite"
-msgstr "Merk som favoritt"
+msgctxt "Like a post"
+msgid "Like"
+msgstr ""
 
 #: qml/PostDelegate/PostDelegate.qml:514
 #, kde-format
-msgid "Favorited"
-msgstr "Merkt som favoritt"
+msgid "Liked"
+msgstr ""
 
 #: qml/PostDelegate/PostDelegate.qml:514
 #, kde-format
-msgid "Favorite"
-msgstr "Favoritt"
+msgid "Like"
+msgstr ""
 
 #: qml/PostDelegate/PostDelegate.qml:533
 #, kde-format
@@ -4308,10 +4309,12 @@ msgid "Reply as…"
 msgstr "Svar som …"
 
 #: qml/PostDelegate/PostMenu.qml:107
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "Open as…"
 msgctxt "@action:inmenu"
-msgid "Favorite as…"
-msgstr "Merk som favoritt som …"
+msgid "Like as…"
+msgstr "Opna som …"
 
 #: qml/PostDelegate/PostMenu.qml:115
 #, kde-format
@@ -5287,12 +5290,12 @@ msgstr ""
 
 #: qml/Settings/NotificationsPage.qml:277
 #, kde-format
-msgid "Favorites"
-msgstr "Favorittar"
+msgid "Likes"
+msgstr ""
 
 #: qml/Settings/NotificationsPage.qml:278
 #, kde-format
-msgid "When a post you made was favorited by another user."
+msgid "When a post you made was liked by another user."
 msgstr ""
 
 #: qml/Settings/NotificationsPage.qml:290
@@ -6356,3 +6359,38 @@ msgid "1 year ago"
 msgid_plural "%1 years ago"
 msgstr[0] "Eitt år sidan"
 msgstr[1] "%1 år sidan"
+
+#, fuzzy
+#~| msgid "Favorites"
+#~ msgctxt "@action:inmenu View this account's favorited posts"
+#~ msgid "Favorites"
+#~ msgstr "Favorittar"
+
+#~ msgid "No Favorites"
+#~ msgstr "Ingen favorittar"
+
+#~ msgctxt "@title"
+#~ msgid "Favorite As…"
+#~ msgstr "Merk som favoritt som …"
+
+# Uelegant orddeling, men må til (kan bli delt over to linjer når kategorien er valt og teksten vert halvfeit).
+#~ msgctxt "Show only favorites"
+#~ msgid "Favorites"
+#~ msgstr "Favo­rittar"
+
+#~ msgctxt "Favorite a post"
+#~ msgid "Favorite"
+#~ msgstr "Merk som favoritt"
+
+#~ msgid "Favorited"
+#~ msgstr "Merkt som favoritt"
+
+#~ msgid "Favorite"
+#~ msgstr "Favoritt"
+
+#~ msgctxt "@action:inmenu"
+#~ msgid "Favorite as…"
+#~ msgstr "Merk som favoritt som …"
+
+#~ msgid "Favorites"
+#~ msgstr "Favorittar"

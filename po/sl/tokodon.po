@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tokodon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:01+0000\n"
+"POT-Creation-Date: 2026-12-19 01:00+0000\n"
 "PO-Revision-Date: 2026-12-04 09:43+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -905,20 +905,26 @@ msgid "Account editor"
 msgstr "Urejevalnik računa"
 
 #: qml/AccountHeader.qml:511
-#, kde-format
-msgctxt "@action:inmenu View this account's favorited posts"
-msgid "Favorites"
-msgstr "Priljubljene"
+#, fuzzy, kde-format
+#| msgctxt "Like a post"
+#| msgid "Like"
+msgctxt "@action:inmenu View this account's liked posts"
+msgid "Likes"
+msgstr "Podobno"
 
 #: qml/AccountHeader.qml:516
-#, kde-format
-msgid "No Favorites"
-msgstr "Ni priljubljenih"
+#, fuzzy, kde-format
+#| msgid "No Lists"
+msgid "No Likes"
+msgstr "Ni seznamov"
 
 #: qml/AccountHeader.qml:517
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "Posts that you favorite will show up here. If you appreciate someone's "
+#| "post, favorite it!"
 msgid ""
-"Posts that you favorite will show up here. If you appreciate someone's post, "
+"Posts that you like will show up here. If you appreciate someone's post, "
 "favorite it!"
 msgstr ""
 "Objave, ki jih imate med priljubljenimi, bodo prikazane tukaj. Če cenite "
@@ -2100,10 +2106,12 @@ msgid "Reply As…"
 msgstr "Odgovori kot…"
 
 #: qml/Main.qml:160
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title"
+#| msgid "Open As…"
 msgctxt "@title"
-msgid "Favorite As…"
-msgstr "Vzljubi kot…"
+msgid "Like As…"
+msgstr "Odpri kot…"
 
 #: qml/Main.qml:162
 #, kde-format
@@ -3632,10 +3640,12 @@ msgid "Boosts"
 msgstr "Izpostavitve"
 
 #: qml/NotificationPage.qml:122
-#, kde-format
-msgctxt "Show only favorites"
-msgid "Favorites"
-msgstr "Priljubljeni"
+#, fuzzy, kde-format
+#| msgctxt "Like a post"
+#| msgid "Like"
+msgctxt "Show only likes"
+msgid "Likes"
+msgstr "Podobno"
 
 #: qml/NotificationPage.qml:131
 #, kde-format
@@ -4131,19 +4141,23 @@ msgstr "Izpostavi"
 
 #: qml/PostDelegate/PostDelegate.qml:511
 #, kde-format
-msgctxt "Favorite a post"
-msgid "Favorite"
-msgstr "Vzljubi"
+msgctxt "Like a post"
+msgid "Like"
+msgstr "Podobno"
 
 #: qml/PostDelegate/PostDelegate.qml:514
-#, kde-format
-msgid "Favorited"
-msgstr "Vzljubljeno"
+#, fuzzy, kde-format
+#| msgctxt "Like a post"
+#| msgid "Like"
+msgid "Liked"
+msgstr "Podobno"
 
 #: qml/PostDelegate/PostDelegate.qml:514
-#, kde-format
-msgid "Favorite"
-msgstr "Priljubljen"
+#, fuzzy, kde-format
+#| msgctxt "Like a post"
+#| msgid "Like"
+msgid "Like"
+msgstr "Podobno"
 
 #: qml/PostDelegate/PostDelegate.qml:533
 #, kde-format
@@ -4239,10 +4253,12 @@ msgid "Reply as…"
 msgstr "Odgovori kot …"
 
 #: qml/PostDelegate/PostMenu.qml:107
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "Open as…"
 msgctxt "@action:inmenu"
-msgid "Favorite as…"
-msgstr "Vzljubi kot …"
+msgid "Like as…"
+msgstr "Odpri kot …"
 
 #: qml/PostDelegate/PostMenu.qml:115
 #, kde-format
@@ -5205,13 +5221,16 @@ msgid "When an account who requires manual approval wants to follow you."
 msgstr "Kadar vam želi slediti račun, ki zahteva ročno odobritev."
 
 #: qml/Settings/NotificationsPage.qml:277
-#, kde-format
-msgid "Favorites"
-msgstr "Vzljubitve"
+#, fuzzy, kde-format
+#| msgctxt "Like a post"
+#| msgid "Like"
+msgid "Likes"
+msgstr "Podobno"
 
 #: qml/Settings/NotificationsPage.qml:278
-#, kde-format
-msgid "When a post you made was favorited by another user."
+#, fuzzy, kde-format
+#| msgid "When a post you made was favorited by another user."
+msgid "When a post you made was liked by another user."
 msgstr "Ko je vašo objavo drug uporabnik označil kot priljubljeno."
 
 #: qml/Settings/NotificationsPage.qml:290
@@ -6257,6 +6276,38 @@ msgstr[1] "pred %1 letom"
 msgstr[2] "pred %1 letoma"
 msgstr[3] "pred %1 leti"
 
+#~ msgctxt "@action:inmenu View this account's favorited posts"
+#~ msgid "Favorites"
+#~ msgstr "Priljubljene"
+
+#~ msgid "No Favorites"
+#~ msgstr "Ni priljubljenih"
+
+#~ msgctxt "@title"
+#~ msgid "Favorite As…"
+#~ msgstr "Vzljubi kot…"
+
+#~ msgctxt "Show only favorites"
+#~ msgid "Favorites"
+#~ msgstr "Priljubljeni"
+
+#~ msgctxt "Favorite a post"
+#~ msgid "Favorite"
+#~ msgstr "Vzljubi"
+
+#~ msgid "Favorited"
+#~ msgstr "Vzljubljeno"
+
+#~ msgid "Favorite"
+#~ msgstr "Priljubljen"
+
+#~ msgctxt "@action:inmenu"
+#~ msgid "Favorite as…"
+#~ msgstr "Vzljubi kot …"
+
+#~ msgid "Favorites"
+#~ msgstr "Vzljubitve"
+
 #~ msgctxt "@item:inmenu Profile Post Filter"
 #~ msgid "Posts"
 #~ msgstr "Objave"
@@ -6878,10 +6929,6 @@ msgstr[3] "pred %1 leti"
 #~ msgctxt "More than one reply"
 #~ msgid "1+"
 #~ msgstr "1+"
-
-#~ msgctxt "Like a post"
-#~ msgid "Like"
-#~ msgstr "Podobno"
 
 #~ msgid "Toot"
 #~ msgstr "Trobljenje"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tokodon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:01+0000\n"
+"POT-Creation-Date: 2026-12-19 01:00+0000\n"
 "PO-Revision-Date: 2025-03-01 17:55+0100\n"
 "Last-Translator: Oliver Kellogg <olivermkellogg@gmail.com>\n"
 "Language-Team: Esperanto <kde-i18n-eo@kde.org>\n"
@@ -894,21 +894,21 @@ msgid "Account editor"
 msgstr "Kontoredaktilo"
 
 #: qml/AccountHeader.qml:511
-#, fuzzy, kde-format
-#| msgid "Favorites"
-msgctxt "@action:inmenu View this account's favorited posts"
-msgid "Favorites"
-msgstr "Ŝatatoj"
+#, kde-format
+msgctxt "@action:inmenu View this account's liked posts"
+msgid "Likes"
+msgstr ""
 
 #: qml/AccountHeader.qml:516
-#, kde-format
-msgid "No Favorites"
-msgstr "Neniuj Favoritoj"
+#, fuzzy, kde-format
+#| msgid "No Lists"
+msgid "No Likes"
+msgstr "Neniuj Listoj"
 
 #: qml/AccountHeader.qml:517
 #, kde-format
 msgid ""
-"Posts that you favorite will show up here. If you appreciate someone's post, "
+"Posts that you like will show up here. If you appreciate someone's post, "
 "favorite it!"
 msgstr ""
 
@@ -2122,10 +2122,12 @@ msgid "Reply As…"
 msgstr "Respondi Kiel…"
 
 #: qml/Main.qml:160
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title"
+#| msgid "Open As…"
 msgctxt "@title"
-msgid "Favorite As…"
-msgstr "Ŝatatigi Kiel…"
+msgid "Like As…"
+msgstr "Malfermi Kiel…"
 
 #: qml/Main.qml:162
 #, kde-format
@@ -3679,9 +3681,9 @@ msgstr "Plikonatigoj"
 
 #: qml/NotificationPage.qml:122
 #, kde-format
-msgctxt "Show only favorites"
-msgid "Favorites"
-msgstr "Plej ŝatataj"
+msgctxt "Show only likes"
+msgid "Likes"
+msgstr ""
 
 #: qml/NotificationPage.qml:131
 #, kde-format
@@ -4177,19 +4179,19 @@ msgstr "Plikonatigi"
 
 #: qml/PostDelegate/PostDelegate.qml:511
 #, kde-format
-msgctxt "Favorite a post"
-msgid "Favorite"
-msgstr "Igi Ŝatata"
+msgctxt "Like a post"
+msgid "Like"
+msgstr ""
 
 #: qml/PostDelegate/PostDelegate.qml:514
 #, kde-format
-msgid "Favorited"
-msgstr "Favoritita"
+msgid "Liked"
+msgstr ""
 
 #: qml/PostDelegate/PostDelegate.qml:514
 #, kde-format
-msgid "Favorite"
-msgstr "Igi Ŝatata"
+msgid "Like"
+msgstr ""
 
 #: qml/PostDelegate/PostDelegate.qml:533
 #, kde-format
@@ -4287,10 +4289,12 @@ msgid "Reply as…"
 msgstr "Respondi kiel…"
 
 #: qml/PostDelegate/PostMenu.qml:107
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "Open as…"
 msgctxt "@action:inmenu"
-msgid "Favorite as…"
-msgstr "Ŝatatigi kiel…"
+msgid "Like as…"
+msgstr "Malfermi kiel…"
 
 #: qml/PostDelegate/PostMenu.qml:115
 #, kde-format
@@ -5271,12 +5275,12 @@ msgstr ""
 
 #: qml/Settings/NotificationsPage.qml:277
 #, kde-format
-msgid "Favorites"
-msgstr "Ŝatatoj"
+msgid "Likes"
+msgstr ""
 
 #: qml/Settings/NotificationsPage.qml:278
 #, kde-format
-msgid "When a post you made was favorited by another user."
+msgid "When a post you made was liked by another user."
 msgstr ""
 
 #: qml/Settings/NotificationsPage.qml:290
@@ -6355,6 +6359,40 @@ msgid "1 year ago"
 msgid_plural "%1 years ago"
 msgstr[0] "Antaŭ unu jaro"
 msgstr[1] "Antaŭ %1 jaroj"
+
+#, fuzzy
+#~| msgid "Favorites"
+#~ msgctxt "@action:inmenu View this account's favorited posts"
+#~ msgid "Favorites"
+#~ msgstr "Ŝatatoj"
+
+#~ msgid "No Favorites"
+#~ msgstr "Neniuj Favoritoj"
+
+#~ msgctxt "@title"
+#~ msgid "Favorite As…"
+#~ msgstr "Ŝatatigi Kiel…"
+
+#~ msgctxt "Show only favorites"
+#~ msgid "Favorites"
+#~ msgstr "Plej ŝatataj"
+
+#~ msgctxt "Favorite a post"
+#~ msgid "Favorite"
+#~ msgstr "Igi Ŝatata"
+
+#~ msgid "Favorited"
+#~ msgstr "Favoritita"
+
+#~ msgid "Favorite"
+#~ msgstr "Igi Ŝatata"
+
+#~ msgctxt "@action:inmenu"
+#~ msgid "Favorite as…"
+#~ msgstr "Ŝatatigi kiel…"
+
+#~ msgid "Favorites"
+#~ msgstr "Ŝatatoj"
 
 #~ msgctxt "@item:inmenu Profile Post Filter"
 #~ msgid "Posts"

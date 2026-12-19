@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tokodon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:01+0000\n"
+"POT-Creation-Date: 2026-12-19 01:00+0000\n"
 "PO-Revision-Date: 2026-12-15 09:22+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
@@ -894,19 +894,23 @@ msgstr "עורך חשבונות"
 
 #: qml/AccountHeader.qml:511
 #, kde-format
-msgctxt "@action:inmenu View this account's favorited posts"
-msgid "Favorites"
-msgstr "מועדפים"
+msgctxt "@action:inmenu View this account's liked posts"
+msgid "Likes"
+msgstr ""
 
 #: qml/AccountHeader.qml:516
-#, kde-format
-msgid "No Favorites"
-msgstr "אין מועדפים"
+#, fuzzy, kde-format
+#| msgid "No Lists"
+msgid "No Likes"
+msgstr "אין רשימות"
 
 #: qml/AccountHeader.qml:517
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "Posts that you favorite will show up here. If you appreciate someone's "
+#| "post, favorite it!"
 msgid ""
-"Posts that you favorite will show up here. If you appreciate someone's post, "
+"Posts that you like will show up here. If you appreciate someone's post, "
 "favorite it!"
 msgstr ""
 "רשומות שהוספת למועדפים תופענה כאן. אם רשומה כלשהי נושאת חן בעיניך כדאי "
@@ -2074,10 +2078,12 @@ msgid "Reply As…"
 msgstr "תגובה בתור…"
 
 #: qml/Main.qml:160
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title"
+#| msgid "Open As…"
 msgctxt "@title"
-msgid "Favorite As…"
-msgstr "הוספה למועדפים בתור…"
+msgid "Like As…"
+msgstr "פתיחה בתור…"
 
 #: qml/Main.qml:162
 #, kde-format
@@ -3600,9 +3606,9 @@ msgstr "עידודים"
 
 #: qml/NotificationPage.qml:122
 #, kde-format
-msgctxt "Show only favorites"
-msgid "Favorites"
-msgstr "מועדפים"
+msgctxt "Show only likes"
+msgid "Likes"
+msgstr ""
 
 #: qml/NotificationPage.qml:131
 #, kde-format
@@ -4094,19 +4100,19 @@ msgstr "עידוד"
 
 #: qml/PostDelegate/PostDelegate.qml:511
 #, kde-format
-msgctxt "Favorite a post"
-msgid "Favorite"
-msgstr "הוספה למועדפים"
+msgctxt "Like a post"
+msgid "Like"
+msgstr ""
 
 #: qml/PostDelegate/PostDelegate.qml:514
 #, kde-format
-msgid "Favorited"
-msgstr "נוסף למועדפים"
+msgid "Liked"
+msgstr ""
 
 #: qml/PostDelegate/PostDelegate.qml:514
 #, kde-format
-msgid "Favorite"
-msgstr "הוספה למועדפים"
+msgid "Like"
+msgstr ""
 
 #: qml/PostDelegate/PostDelegate.qml:533
 #, kde-format
@@ -4202,10 +4208,12 @@ msgid "Reply as…"
 msgstr "תגובה בתור…"
 
 #: qml/PostDelegate/PostMenu.qml:107
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "Open as…"
 msgctxt "@action:inmenu"
-msgid "Favorite as…"
-msgstr "הוספה למועדפים בתור…"
+msgid "Like as…"
+msgstr "פתיחה בתור…"
 
 #: qml/PostDelegate/PostMenu.qml:115
 #, kde-format
@@ -5168,12 +5176,13 @@ msgstr "כאשר חשבון שדורש אישור ידני רוצה לעקוב �
 
 #: qml/Settings/NotificationsPage.qml:277
 #, kde-format
-msgid "Favorites"
-msgstr "מועדפים"
+msgid "Likes"
+msgstr ""
 
 #: qml/Settings/NotificationsPage.qml:278
-#, kde-format
-msgid "When a post you made was favorited by another user."
+#, fuzzy, kde-format
+#| msgid "When a post you made was favorited by another user."
+msgid "When a post you made was liked by another user."
 msgstr "כשרשומה שיצרת נוספה למועדפים של מישהו או מישהי."
 
 #: qml/Settings/NotificationsPage.qml:290
@@ -6217,6 +6226,38 @@ msgstr[0] "לפני שנה"
 msgstr[1] "לפני שנתיים"
 msgstr[2] "לפני %1 שנה"
 msgstr[3] "לפני %1 שנים"
+
+#~ msgctxt "@action:inmenu View this account's favorited posts"
+#~ msgid "Favorites"
+#~ msgstr "מועדפים"
+
+#~ msgid "No Favorites"
+#~ msgstr "אין מועדפים"
+
+#~ msgctxt "@title"
+#~ msgid "Favorite As…"
+#~ msgstr "הוספה למועדפים בתור…"
+
+#~ msgctxt "Show only favorites"
+#~ msgid "Favorites"
+#~ msgstr "מועדפים"
+
+#~ msgctxt "Favorite a post"
+#~ msgid "Favorite"
+#~ msgstr "הוספה למועדפים"
+
+#~ msgid "Favorited"
+#~ msgstr "נוסף למועדפים"
+
+#~ msgid "Favorite"
+#~ msgstr "הוספה למועדפים"
+
+#~ msgctxt "@action:inmenu"
+#~ msgid "Favorite as…"
+#~ msgstr "הוספה למועדפים בתור…"
+
+#~ msgid "Favorites"
+#~ msgstr "מועדפים"
 
 #~ msgctxt "@item:inmenu Profile Post Filter"
 #~ msgid "Posts"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tokodon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:01+0000\n"
+"POT-Creation-Date: 2026-12-19 01:00+0000\n"
 "PO-Revision-Date: 2026-01-14 19:44+0200\n"
 "Last-Translator: Besnik Bleta <besnik@programeshqip.org>\n"
 "Language-Team: Albanian <kde-i18n-sq@kde.org>\n"
@@ -906,21 +906,24 @@ msgid "Account editor"
 msgstr "Përpunues llogarish"
 
 #: qml/AccountHeader.qml:511
-#, fuzzy, kde-format
-#| msgid "Favorites"
-msgctxt "@action:inmenu View this account's favorited posts"
-msgid "Favorites"
-msgstr "Të parapëlqyer"
+#, kde-format
+msgctxt "@action:inmenu View this account's liked posts"
+msgid "Likes"
+msgstr ""
 
 #: qml/AccountHeader.qml:516
-#, kde-format
-msgid "No Favorites"
-msgstr "Pa të Parapëlqyer"
+#, fuzzy, kde-format
+#| msgid "No Lists"
+msgid "No Likes"
+msgstr "S’ka Lista"
 
 #: qml/AccountHeader.qml:517
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "Posts that you favorite will show up here. If you appreciate someone's "
+#| "post, favorite it!"
 msgid ""
-"Posts that you favorite will show up here. If you appreciate someone's post, "
+"Posts that you like will show up here. If you appreciate someone's post, "
 "favorite it!"
 msgstr ""
 "Postimet të cilëve u vini shenjë si të parapëlqyer, do të shfaqen këtu. Nëse "
@@ -2155,10 +2158,12 @@ msgid "Reply As…"
 msgstr "Përgjigjuni Si…"
 
 #: qml/Main.qml:160
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title"
+#| msgid "Open As…"
 msgctxt "@title"
-msgid "Favorite As…"
-msgstr "I Vini Shenjë Si të Parapëlqyer Si…"
+msgid "Like As…"
+msgstr "Hapeni Si…"
 
 #: qml/Main.qml:162
 #, kde-format
@@ -3715,9 +3720,9 @@ msgstr "Përforcime"
 
 #: qml/NotificationPage.qml:122
 #, kde-format
-msgctxt "Show only favorites"
-msgid "Favorites"
-msgstr "Të parapëlqyer"
+msgctxt "Show only likes"
+msgid "Likes"
+msgstr ""
 
 #: qml/NotificationPage.qml:131
 #, kde-format
@@ -4218,19 +4223,19 @@ msgstr "Përforcojeni"
 
 #: qml/PostDelegate/PostDelegate.qml:511
 #, kde-format
-msgctxt "Favorite a post"
-msgid "Favorite"
-msgstr "I vini shenjë si të parapëlqyer"
+msgctxt "Like a post"
+msgid "Like"
+msgstr ""
 
 #: qml/PostDelegate/PostDelegate.qml:514
 #, kde-format
-msgid "Favorited"
-msgstr "U vu si i parapëlqyer"
+msgid "Liked"
+msgstr ""
 
 #: qml/PostDelegate/PostDelegate.qml:514
 #, kde-format
-msgid "Favorite"
-msgstr "Vëreni si të parapëlqyer"
+msgid "Like"
+msgstr ""
 
 #: qml/PostDelegate/PostDelegate.qml:533
 #, kde-format
@@ -4326,10 +4331,12 @@ msgid "Reply as…"
 msgstr "Përgjigjuni si…"
 
 #: qml/PostDelegate/PostMenu.qml:107
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "Open as…"
 msgctxt "@action:inmenu"
-msgid "Favorite as…"
-msgstr "I vini shenjë si të parapëlqyer si…"
+msgid "Like as…"
+msgstr "Hapeni si…"
 
 #: qml/PostDelegate/PostMenu.qml:115
 #, kde-format
@@ -5314,12 +5321,13 @@ msgstr ""
 
 #: qml/Settings/NotificationsPage.qml:277
 #, kde-format
-msgid "Favorites"
-msgstr "Të parapëlqyer"
+msgid "Likes"
+msgstr ""
 
 #: qml/Settings/NotificationsPage.qml:278
-#, kde-format
-msgid "When a post you made was favorited by another user."
+#, fuzzy, kde-format
+#| msgid "When a post you made was favorited by another user."
+msgid "When a post you made was liked by another user."
 msgstr ""
 "Kur një postim që bëtë është vënë si i parapëlqyer nga një tjetër përdorues."
 
@@ -6372,6 +6380,40 @@ msgid "1 year ago"
 msgid_plural "%1 years ago"
 msgstr[0] "1 vit më parë"
 msgstr[1] "%1 vjet më parë"
+
+#, fuzzy
+#~| msgid "Favorites"
+#~ msgctxt "@action:inmenu View this account's favorited posts"
+#~ msgid "Favorites"
+#~ msgstr "Të parapëlqyer"
+
+#~ msgid "No Favorites"
+#~ msgstr "Pa të Parapëlqyer"
+
+#~ msgctxt "@title"
+#~ msgid "Favorite As…"
+#~ msgstr "I Vini Shenjë Si të Parapëlqyer Si…"
+
+#~ msgctxt "Show only favorites"
+#~ msgid "Favorites"
+#~ msgstr "Të parapëlqyer"
+
+#~ msgctxt "Favorite a post"
+#~ msgid "Favorite"
+#~ msgstr "I vini shenjë si të parapëlqyer"
+
+#~ msgid "Favorited"
+#~ msgstr "U vu si i parapëlqyer"
+
+#~ msgid "Favorite"
+#~ msgstr "Vëreni si të parapëlqyer"
+
+#~ msgctxt "@action:inmenu"
+#~ msgid "Favorite as…"
+#~ msgstr "I vini shenjë si të parapëlqyer si…"
+
+#~ msgid "Favorites"
+#~ msgstr "Të parapëlqyer"
 
 #~ msgctxt "@item:inmenu Profile Post Filter"
 #~ msgid "Posts"

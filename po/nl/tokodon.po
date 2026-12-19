@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tokodon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:01+0000\n"
+"POT-Creation-Date: 2026-12-19 01:00+0000\n"
 "PO-Revision-Date: 2026-12-05 15:36+0100\n"
 "Last-Translator: freek <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
@@ -902,20 +902,26 @@ msgid "Account editor"
 msgstr "Accountbewerker"
 
 #: qml/AccountHeader.qml:511
-#, kde-format
-msgctxt "@action:inmenu View this account's favorited posts"
-msgid "Favorites"
-msgstr "Favorieten"
+#, fuzzy, kde-format
+#| msgctxt "Like a post"
+#| msgid "Like"
+msgctxt "@action:inmenu View this account's liked posts"
+msgid "Likes"
+msgstr "Is OK"
 
 #: qml/AccountHeader.qml:516
-#, kde-format
-msgid "No Favorites"
-msgstr "Geen favorieten"
+#, fuzzy, kde-format
+#| msgid "No Lists"
+msgid "No Likes"
+msgstr "Geen lijsten"
 
 #: qml/AccountHeader.qml:517
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "Posts that you favorite will show up here. If you appreciate someone's "
+#| "post, favorite it!"
 msgid ""
-"Posts that you favorite will show up here. If you appreciate someone's post, "
+"Posts that you like will show up here. If you appreciate someone's post, "
 "favorite it!"
 msgstr ""
 "Posts die u markeert als favoriet zullen hier verschijnen. Als u iemands "
@@ -2091,10 +2097,12 @@ msgid "Reply As…"
 msgstr "Beantwoorden als…"
 
 #: qml/Main.qml:160
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title"
+#| msgid "Open As…"
 msgctxt "@title"
-msgid "Favorite As…"
-msgstr "Favoriet als…"
+msgid "Like As…"
+msgstr "Openen als…"
 
 #: qml/Main.qml:162
 #, kde-format
@@ -3625,10 +3633,12 @@ msgid "Boosts"
 msgstr "Oppeppers"
 
 #: qml/NotificationPage.qml:122
-#, kde-format
-msgctxt "Show only favorites"
-msgid "Favorites"
-msgstr "Favorieten"
+#, fuzzy, kde-format
+#| msgctxt "Like a post"
+#| msgid "Like"
+msgctxt "Show only likes"
+msgid "Likes"
+msgstr "Is OK"
 
 #: qml/NotificationPage.qml:131
 #, kde-format
@@ -4118,19 +4128,23 @@ msgstr "Oppepper"
 
 #: qml/PostDelegate/PostDelegate.qml:511
 #, kde-format
-msgctxt "Favorite a post"
-msgid "Favorite"
-msgstr "Favoriet"
+msgctxt "Like a post"
+msgid "Like"
+msgstr "Is OK"
 
 #: qml/PostDelegate/PostDelegate.qml:514
-#, kde-format
-msgid "Favorited"
-msgstr "Als favoriet gemarkeerd"
+#, fuzzy, kde-format
+#| msgctxt "Like a post"
+#| msgid "Like"
+msgid "Liked"
+msgstr "Is OK"
 
 #: qml/PostDelegate/PostDelegate.qml:514
-#, kde-format
-msgid "Favorite"
-msgstr "Favoriet"
+#, fuzzy, kde-format
+#| msgctxt "Like a post"
+#| msgid "Like"
+msgid "Like"
+msgstr "Is OK"
 
 #: qml/PostDelegate/PostDelegate.qml:533
 #, kde-format
@@ -4226,10 +4240,12 @@ msgid "Reply as…"
 msgstr "Beantwoorden als…"
 
 #: qml/PostDelegate/PostMenu.qml:107
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "Open as…"
 msgctxt "@action:inmenu"
-msgid "Favorite as…"
-msgstr "Favoriet als…"
+msgid "Like as…"
+msgstr "Openen als…"
 
 #: qml/PostDelegate/PostMenu.qml:115
 #, kde-format
@@ -5200,13 +5216,16 @@ msgid "When an account who requires manual approval wants to follow you."
 msgstr "Wanneer een account die handmatige toestemming vereist u wilt volgen."
 
 #: qml/Settings/NotificationsPage.qml:277
-#, kde-format
-msgid "Favorites"
-msgstr "Favorieten"
+#, fuzzy, kde-format
+#| msgctxt "Like a post"
+#| msgid "Like"
+msgid "Likes"
+msgstr "Is OK"
 
 #: qml/Settings/NotificationsPage.qml:278
-#, kde-format
-msgid "When a post you made was favorited by another user."
+#, fuzzy, kde-format
+#| msgid "When a post you made was favorited by another user."
+msgid "When a post you made was liked by another user."
 msgstr ""
 "Wanneer een post die u maakte werd aanbevolen door een andere gebruiker."
 
@@ -6253,6 +6272,38 @@ msgid_plural "%1 years ago"
 msgstr[0] "1 jaar geleden"
 msgstr[1] "%1 jaren geleden"
 
+#~ msgctxt "@action:inmenu View this account's favorited posts"
+#~ msgid "Favorites"
+#~ msgstr "Favorieten"
+
+#~ msgid "No Favorites"
+#~ msgstr "Geen favorieten"
+
+#~ msgctxt "@title"
+#~ msgid "Favorite As…"
+#~ msgstr "Favoriet als…"
+
+#~ msgctxt "Show only favorites"
+#~ msgid "Favorites"
+#~ msgstr "Favorieten"
+
+#~ msgctxt "Favorite a post"
+#~ msgid "Favorite"
+#~ msgstr "Favoriet"
+
+#~ msgid "Favorited"
+#~ msgstr "Als favoriet gemarkeerd"
+
+#~ msgid "Favorite"
+#~ msgstr "Favoriet"
+
+#~ msgctxt "@action:inmenu"
+#~ msgid "Favorite as…"
+#~ msgstr "Favoriet als…"
+
+#~ msgid "Favorites"
+#~ msgstr "Favorieten"
+
 #~ msgctxt "@item:inmenu Profile Post Filter"
 #~ msgid "Posts"
 #~ msgstr "Berichten"
@@ -6871,10 +6922,6 @@ msgstr[1] "%1 jaren geleden"
 #~ msgctxt "More than one reply"
 #~ msgid "1+"
 #~ msgstr "1+"
-
-#~ msgctxt "Like a post"
-#~ msgid "Like"
-#~ msgstr "Is OK"
 
 #~ msgid "Toot"
 #~ msgstr "Toot"

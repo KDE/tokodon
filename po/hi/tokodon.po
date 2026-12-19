@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tokodon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:01+0000\n"
+"POT-Creation-Date: 2026-12-19 01:00+0000\n"
 "PO-Revision-Date: 2024-12-15 19:31+0530\n"
 "Last-Translator: kali <skkalwar999@gmail.com>\n"
 "Language-Team: Hindi <kde-i18n-doc@kde.org>\n"
@@ -911,21 +911,24 @@ msgid "Account editor"
 msgstr "खाता संपादक"
 
 #: qml/AccountHeader.qml:511
-#, fuzzy, kde-format
-#| msgid "Favorites"
-msgctxt "@action:inmenu View this account's favorited posts"
-msgid "Favorites"
-msgstr "पसंदीदा"
+#, kde-format
+msgctxt "@action:inmenu View this account's liked posts"
+msgid "Likes"
+msgstr ""
 
 #: qml/AccountHeader.qml:516
-#, kde-format
-msgid "No Favorites"
-msgstr "कोई पसंदीदा नहीं"
+#, fuzzy, kde-format
+#| msgid "No Lists"
+msgid "No Likes"
+msgstr "कोई सूची नहीं"
 
 #: qml/AccountHeader.qml:517
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "Posts that you favorite will show up here. If you appreciate someone's "
+#| "post, favorite it!"
 msgid ""
-"Posts that you favorite will show up here. If you appreciate someone's post, "
+"Posts that you like will show up here. If you appreciate someone's post, "
 "favorite it!"
 msgstr ""
 "आपके द्वारा पसंद की गई पोस्ट यहाँ दिखाई देंगी। अगर आपको किसी की पोस्ट पसंद आती है, तो "
@@ -2170,10 +2173,12 @@ msgid "Reply As…"
 msgstr "उत्तर दें…"
 
 #: qml/Main.qml:160
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title"
+#| msgid "Open As…"
 msgctxt "@title"
-msgid "Favorite As…"
-msgstr "पसंदीदा के रूप में…"
+msgid "Like As…"
+msgstr "इस प्रकार खोलें…"
 
 #: qml/Main.qml:162
 #, kde-format
@@ -3738,9 +3743,9 @@ msgstr "बूस्ट"
 
 #: qml/NotificationPage.qml:122
 #, kde-format
-msgctxt "Show only favorites"
-msgid "Favorites"
-msgstr "पसंदीदा"
+msgctxt "Show only likes"
+msgid "Likes"
+msgstr ""
 
 #: qml/NotificationPage.qml:131
 #, kde-format
@@ -4257,19 +4262,19 @@ msgstr "बढ़ाना"
 
 #: qml/PostDelegate/PostDelegate.qml:511
 #, kde-format
-msgctxt "Favorite a post"
-msgid "Favorite"
-msgstr "पसंदीदा"
+msgctxt "Like a post"
+msgid "Like"
+msgstr ""
 
 #: qml/PostDelegate/PostDelegate.qml:514
 #, kde-format
-msgid "Favorited"
-msgstr "पसंदीदा"
+msgid "Liked"
+msgstr ""
 
 #: qml/PostDelegate/PostDelegate.qml:514
 #, kde-format
-msgid "Favorite"
-msgstr "पसंदीदा"
+msgid "Like"
+msgstr ""
 
 #: qml/PostDelegate/PostDelegate.qml:533
 #, kde-format
@@ -4367,10 +4372,12 @@ msgid "Reply as…"
 msgstr "उत्तर दें…"
 
 #: qml/PostDelegate/PostMenu.qml:107
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "Open as…"
 msgctxt "@action:inmenu"
-msgid "Favorite as…"
-msgstr "पसंदीदा के रूप में…"
+msgid "Like as…"
+msgstr "इस प्रकार खोलें…"
 
 #: qml/PostDelegate/PostMenu.qml:115
 #, kde-format
@@ -5411,12 +5418,13 @@ msgstr ""
 
 #: qml/Settings/NotificationsPage.qml:277
 #, kde-format
-msgid "Favorites"
-msgstr "पसंदीदा"
+msgid "Likes"
+msgstr ""
 
 #: qml/Settings/NotificationsPage.qml:278
-#, kde-format
-msgid "When a post you made was favorited by another user."
+#, fuzzy, kde-format
+#| msgid "When a post you made was favorited by another user."
+msgid "When a post you made was liked by another user."
 msgstr "जब आपके द्वारा बनाई गई पोस्ट को किसी अन्य उपयोगकर्ता द्वारा पसंद किया गया हो।"
 
 #: qml/Settings/NotificationsPage.qml:290
@@ -6522,6 +6530,40 @@ msgid "1 year ago"
 msgid_plural "%1 years ago"
 msgstr[0] "%1 साल पहले"
 msgstr[1] "%1 साल पहले"
+
+#, fuzzy
+#~| msgid "Favorites"
+#~ msgctxt "@action:inmenu View this account's favorited posts"
+#~ msgid "Favorites"
+#~ msgstr "पसंदीदा"
+
+#~ msgid "No Favorites"
+#~ msgstr "कोई पसंदीदा नहीं"
+
+#~ msgctxt "@title"
+#~ msgid "Favorite As…"
+#~ msgstr "पसंदीदा के रूप में…"
+
+#~ msgctxt "Show only favorites"
+#~ msgid "Favorites"
+#~ msgstr "पसंदीदा"
+
+#~ msgctxt "Favorite a post"
+#~ msgid "Favorite"
+#~ msgstr "पसंदीदा"
+
+#~ msgid "Favorited"
+#~ msgstr "पसंदीदा"
+
+#~ msgid "Favorite"
+#~ msgstr "पसंदीदा"
+
+#~ msgctxt "@action:inmenu"
+#~ msgid "Favorite as…"
+#~ msgstr "पसंदीदा के रूप में…"
+
+#~ msgid "Favorites"
+#~ msgstr "पसंदीदा"
 
 #~ msgctxt "@item:inmenu Profile Post Filter"
 #~ msgid "Posts"

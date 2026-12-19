@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tokodon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:01+0000\n"
+"POT-Creation-Date: 2026-12-19 01:00+0000\n"
 "PO-Revision-Date: 2025-03-02 14:46+0530\n"
 "Last-Translator: Shreekant Kalwar <skkalwar999@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -906,21 +906,24 @@ msgid "Account editor"
 msgstr "खाता सम्पादक"
 
 #: qml/AccountHeader.qml:511
-#, fuzzy, kde-format
-#| msgid "Favorites"
-msgctxt "@action:inmenu View this account's favorited posts"
-msgid "Favorites"
-msgstr "प्रियाः"
+#, kde-format
+msgctxt "@action:inmenu View this account's liked posts"
+msgid "Likes"
+msgstr ""
 
 #: qml/AccountHeader.qml:516
-#, kde-format
-msgid "No Favorites"
-msgstr "न प्रियाः"
+#, fuzzy, kde-format
+#| msgid "No Lists"
+msgid "No Likes"
+msgstr "No Lists इति"
 
 #: qml/AccountHeader.qml:517
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "Posts that you favorite will show up here. If you appreciate someone's "
+#| "post, favorite it!"
 msgid ""
-"Posts that you favorite will show up here. If you appreciate someone's post, "
+"Posts that you like will show up here. If you appreciate someone's post, "
 "favorite it!"
 msgstr ""
 "भवतः प्रियाः पोस्ट् अत्र दर्शयिष्यन्ति। यदि भवान् कस्यचित् पोस्ट् प्रशंसति तर्हि तत् प्रियं "
@@ -2162,10 +2165,12 @@ msgid "Reply As…"
 msgstr "उत्तरं यथा..."
 
 #: qml/Main.qml:160
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title"
+#| msgid "Open As…"
 msgctxt "@title"
-msgid "Favorite As…"
-msgstr "प्रियं यथा..."
+msgid "Like As…"
+msgstr "Open As..."
 
 #: qml/Main.qml:162
 #, kde-format
@@ -3726,9 +3731,9 @@ msgstr "बूस्ट् करोति"
 
 #: qml/NotificationPage.qml:122
 #, kde-format
-msgctxt "Show only favorites"
-msgid "Favorites"
-msgstr "प्रियाः"
+msgctxt "Show only likes"
+msgid "Likes"
+msgstr ""
 
 #: qml/NotificationPage.qml:131
 #, kde-format
@@ -4243,19 +4248,19 @@ msgstr "संवेग"
 
 #: qml/PostDelegate/PostDelegate.qml:511
 #, kde-format
-msgctxt "Favorite a post"
-msgid "Favorite"
-msgstr "प्रिय"
+msgctxt "Like a post"
+msgid "Like"
+msgstr ""
 
 #: qml/PostDelegate/PostDelegate.qml:514
 #, kde-format
-msgid "Favorited"
-msgstr "प्रियः"
+msgid "Liked"
+msgstr ""
 
 #: qml/PostDelegate/PostDelegate.qml:514
 #, kde-format
-msgid "Favorite"
-msgstr "प्रिय"
+msgid "Like"
+msgstr ""
 
 #: qml/PostDelegate/PostDelegate.qml:533
 #, kde-format
@@ -4353,10 +4358,12 @@ msgid "Reply as…"
 msgstr "उत्तरं यथा..."
 
 #: qml/PostDelegate/PostMenu.qml:107
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "Open as…"
 msgctxt "@action:inmenu"
-msgid "Favorite as…"
-msgstr "प्रियं यथा..."
+msgid "Like as…"
+msgstr "यथा..."
 
 #: qml/PostDelegate/PostMenu.qml:115
 #, kde-format
@@ -5393,12 +5400,13 @@ msgstr "यदा कश्चन खाता यस्य हस्तान�
 
 #: qml/Settings/NotificationsPage.qml:277
 #, kde-format
-msgid "Favorites"
-msgstr "प्रियाः"
+msgid "Likes"
+msgstr ""
 
 #: qml/Settings/NotificationsPage.qml:278
-#, kde-format
-msgid "When a post you made was favorited by another user."
+#, fuzzy, kde-format
+#| msgid "When a post you made was favorited by another user."
+msgid "When a post you made was liked by another user."
 msgstr "यदा भवता कृतं पोस्ट् अन्येन उपयोक्तुः प्रियं जातम्।"
 
 #: qml/Settings/NotificationsPage.qml:290
@@ -6492,6 +6500,40 @@ msgid "1 year ago"
 msgid_plural "%1 years ago"
 msgstr[0] "%1 वर्षपूर्वम्"
 msgstr[1] "%1 वर्षपूर्वम्"
+
+#, fuzzy
+#~| msgid "Favorites"
+#~ msgctxt "@action:inmenu View this account's favorited posts"
+#~ msgid "Favorites"
+#~ msgstr "प्रियाः"
+
+#~ msgid "No Favorites"
+#~ msgstr "न प्रियाः"
+
+#~ msgctxt "@title"
+#~ msgid "Favorite As…"
+#~ msgstr "प्रियं यथा..."
+
+#~ msgctxt "Show only favorites"
+#~ msgid "Favorites"
+#~ msgstr "प्रियाः"
+
+#~ msgctxt "Favorite a post"
+#~ msgid "Favorite"
+#~ msgstr "प्रिय"
+
+#~ msgid "Favorited"
+#~ msgstr "प्रियः"
+
+#~ msgid "Favorite"
+#~ msgstr "प्रिय"
+
+#~ msgctxt "@action:inmenu"
+#~ msgid "Favorite as…"
+#~ msgstr "प्रियं यथा..."
+
+#~ msgid "Favorites"
+#~ msgstr "प्रियाः"
 
 #~ msgctxt "@item:inmenu Profile Post Filter"
 #~ msgid "Posts"

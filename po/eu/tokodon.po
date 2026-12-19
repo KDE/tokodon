@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tokodon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:01+0000\n"
+"POT-Creation-Date: 2026-12-19 01:00+0000\n"
 "PO-Revision-Date: 2026-08-14 22:38+0200\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
@@ -908,20 +908,25 @@ msgstr "Kontu-editorea"
 
 #: qml/AccountHeader.qml:511
 #, fuzzy, kde-format
-#| msgid "Favorites"
-msgctxt "@action:inmenu View this account's favorited posts"
-msgid "Favorites"
-msgstr "Gogokoak"
+#| msgctxt "Like a post"
+#| msgid "Like"
+msgctxt "@action:inmenu View this account's liked posts"
+msgid "Likes"
+msgstr "Gogoko"
 
 #: qml/AccountHeader.qml:516
-#, kde-format
-msgid "No Favorites"
-msgstr "Gogokorik ez"
+#, fuzzy, kde-format
+#| msgid "No Lists"
+msgid "No Likes"
+msgstr "Zerrendarik ez"
 
 #: qml/AccountHeader.qml:517
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "Posts that you favorite will show up here. If you appreciate someone's "
+#| "post, favorite it!"
 msgid ""
-"Posts that you favorite will show up here. If you appreciate someone's post, "
+"Posts that you like will show up here. If you appreciate someone's post, "
 "favorite it!"
 msgstr ""
 "Gogoko egiten dituzun postak hemen agertuko dira. Norbaiten posta estimatzen "
@@ -2107,10 +2112,12 @@ msgid "Reply As…"
 msgstr "Erantzun … gisa"
 
 #: qml/Main.qml:160
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title"
+#| msgid "Open As…"
 msgctxt "@title"
-msgid "Favorite As…"
-msgstr "Gogoko egin … gisa"
+msgid "Like As…"
+msgstr "Ireki … gisa"
 
 #: qml/Main.qml:162
 #, kde-format
@@ -3645,10 +3652,12 @@ msgid "Boosts"
 msgstr "Berrargitalpenak"
 
 #: qml/NotificationPage.qml:122
-#, kde-format
-msgctxt "Show only favorites"
-msgid "Favorites"
-msgstr "Gogokoak"
+#, fuzzy, kde-format
+#| msgctxt "Like a post"
+#| msgid "Like"
+msgctxt "Show only likes"
+msgid "Likes"
+msgstr "Gogoko"
 
 #: qml/NotificationPage.qml:131
 #, kde-format
@@ -4138,19 +4147,23 @@ msgstr "Berrargitaratu"
 
 #: qml/PostDelegate/PostDelegate.qml:511
 #, kde-format
-msgctxt "Favorite a post"
-msgid "Favorite"
-msgstr "Gogoko egin"
+msgctxt "Like a post"
+msgid "Like"
+msgstr "Gogoko"
 
 #: qml/PostDelegate/PostDelegate.qml:514
-#, kde-format
-msgid "Favorited"
-msgstr "Gogoko eginda"
+#, fuzzy, kde-format
+#| msgctxt "Like a post"
+#| msgid "Like"
+msgid "Liked"
+msgstr "Gogoko"
 
 #: qml/PostDelegate/PostDelegate.qml:514
-#, kde-format
-msgid "Favorite"
-msgstr "Gogoko egin"
+#, fuzzy, kde-format
+#| msgctxt "Like a post"
+#| msgid "Like"
+msgid "Like"
+msgstr "Gogoko"
 
 #: qml/PostDelegate/PostDelegate.qml:533
 #, kde-format
@@ -4246,10 +4259,12 @@ msgid "Reply as…"
 msgstr "Erantzun … gisa"
 
 #: qml/PostDelegate/PostMenu.qml:107
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "Open as…"
 msgctxt "@action:inmenu"
-msgid "Favorite as…"
-msgstr "Gogoko egin … gisa"
+msgid "Like as…"
+msgstr "Ireki … gisa"
 
 #: qml/PostDelegate/PostMenu.qml:115
 #, kde-format
@@ -5224,13 +5239,16 @@ msgid "When an account who requires manual approval wants to follow you."
 msgstr "Onarpena eskuz behar duen kontu batek jarraitu nahi dizunean."
 
 #: qml/Settings/NotificationsPage.qml:277
-#, kde-format
-msgid "Favorites"
-msgstr "Gogokoak"
+#, fuzzy, kde-format
+#| msgctxt "Like a post"
+#| msgid "Like"
+msgid "Likes"
+msgstr "Gogoko"
 
 #: qml/Settings/NotificationsPage.qml:278
-#, kde-format
-msgid "When a post you made was favorited by another user."
+#, fuzzy, kde-format
+#| msgid "When a post you made was favorited by another user."
+msgid "When a post you made was liked by another user."
 msgstr "Zuk egindako posta bat, beste erabiltzaile batek gogoko egin duenean."
 
 #: qml/Settings/NotificationsPage.qml:290
@@ -6277,6 +6295,40 @@ msgid_plural "%1 years ago"
 msgstr[0] "Duela urtebete"
 msgstr[1] "Duela %1 urte"
 
+#, fuzzy
+#~| msgid "Favorites"
+#~ msgctxt "@action:inmenu View this account's favorited posts"
+#~ msgid "Favorites"
+#~ msgstr "Gogokoak"
+
+#~ msgid "No Favorites"
+#~ msgstr "Gogokorik ez"
+
+#~ msgctxt "@title"
+#~ msgid "Favorite As…"
+#~ msgstr "Gogoko egin … gisa"
+
+#~ msgctxt "Show only favorites"
+#~ msgid "Favorites"
+#~ msgstr "Gogokoak"
+
+#~ msgctxt "Favorite a post"
+#~ msgid "Favorite"
+#~ msgstr "Gogoko egin"
+
+#~ msgid "Favorited"
+#~ msgstr "Gogoko eginda"
+
+#~ msgid "Favorite"
+#~ msgstr "Gogoko egin"
+
+#~ msgctxt "@action:inmenu"
+#~ msgid "Favorite as…"
+#~ msgstr "Gogoko egin … gisa"
+
+#~ msgid "Favorites"
+#~ msgstr "Gogokoak"
+
 #~ msgctxt "@item:inmenu Profile Post Filter"
 #~ msgid "Posts"
 #~ msgstr "Postak"
@@ -6898,10 +6950,6 @@ msgstr[1] "Duela %1 urte"
 #~ msgctxt "More than one reply"
 #~ msgid "1+"
 #~ msgstr "1+"
-
-#~ msgctxt "Like a post"
-#~ msgid "Like"
-#~ msgstr "Gogoko"
 
 #~ msgid "Toot"
 #~ msgstr "Tutu"

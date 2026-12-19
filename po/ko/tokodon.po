@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tokodon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:01+0000\n"
+"POT-Creation-Date: 2026-12-19 01:00+0000\n"
 "PO-Revision-Date: 2026-11-21 21:48+0100\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -894,20 +894,26 @@ msgid "Account editor"
 msgstr "계정 편집기"
 
 #: qml/AccountHeader.qml:511
-#, kde-format
-msgctxt "@action:inmenu View this account's favorited posts"
-msgid "Favorites"
-msgstr "좋아요"
+#, fuzzy, kde-format
+#| msgctxt "Like a post"
+#| msgid "Like"
+msgctxt "@action:inmenu View this account's liked posts"
+msgid "Likes"
+msgstr "즐겨찾기"
 
 #: qml/AccountHeader.qml:516
-#, kde-format
-msgid "No Favorites"
-msgstr "좋아요 표시한 게시물 없음"
+#, fuzzy, kde-format
+#| msgid "No Lists"
+msgid "No Likes"
+msgstr "리스트 없음"
 
 #: qml/AccountHeader.qml:517
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "Posts that you favorite will show up here. If you appreciate someone's "
+#| "post, favorite it!"
 msgid ""
-"Posts that you favorite will show up here. If you appreciate someone's post, "
+"Posts that you like will show up here. If you appreciate someone's post, "
 "favorite it!"
 msgstr ""
 "좋아요 표시한 게시물이 여기에 표시됩니다. 다른 사람의 게시물을 좋아한다면 표"
@@ -2074,10 +2080,12 @@ msgid "Reply As…"
 msgstr "다음으로 답장…"
 
 #: qml/Main.qml:160
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title"
+#| msgid "Open As…"
 msgctxt "@title"
-msgid "Favorite As…"
-msgstr "다음으로 좋아요…"
+msgid "Like As…"
+msgstr "다음으로 열기…"
 
 #: qml/Main.qml:162
 #, kde-format
@@ -3600,10 +3608,12 @@ msgid "Boosts"
 msgstr "부스트"
 
 #: qml/NotificationPage.qml:122
-#, kde-format
-msgctxt "Show only favorites"
-msgid "Favorites"
-msgstr "좋아요"
+#, fuzzy, kde-format
+#| msgctxt "Like a post"
+#| msgid "Like"
+msgctxt "Show only likes"
+msgid "Likes"
+msgstr "즐겨찾기"
 
 #: qml/NotificationPage.qml:131
 #, kde-format
@@ -4088,19 +4098,23 @@ msgstr "부스트"
 
 #: qml/PostDelegate/PostDelegate.qml:511
 #, kde-format
-msgctxt "Favorite a post"
-msgid "Favorite"
-msgstr "좋아요"
+msgctxt "Like a post"
+msgid "Like"
+msgstr "즐겨찾기"
 
 #: qml/PostDelegate/PostDelegate.qml:514
-#, kde-format
-msgid "Favorited"
-msgstr "좋아요 표시됨"
+#, fuzzy, kde-format
+#| msgctxt "Like a post"
+#| msgid "Like"
+msgid "Liked"
+msgstr "즐겨찾기"
 
 #: qml/PostDelegate/PostDelegate.qml:514
-#, kde-format
-msgid "Favorite"
-msgstr "좋아요"
+#, fuzzy, kde-format
+#| msgctxt "Like a post"
+#| msgid "Like"
+msgid "Like"
+msgstr "즐겨찾기"
 
 #: qml/PostDelegate/PostDelegate.qml:533
 #, kde-format
@@ -4196,10 +4210,12 @@ msgid "Reply as…"
 msgstr "다음으로 답장…"
 
 #: qml/PostDelegate/PostMenu.qml:107
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "Open as…"
 msgctxt "@action:inmenu"
-msgid "Favorite as…"
-msgstr "다음으로 좋아요…"
+msgid "Like as…"
+msgstr "다음으로 열기…"
 
 #: qml/PostDelegate/PostMenu.qml:115
 #, kde-format
@@ -5164,13 +5180,16 @@ msgid "When an account who requires manual approval wants to follow you."
 msgstr "수동으로 승인해야 하는 계정에서 나를 팔로우했습니다."
 
 #: qml/Settings/NotificationsPage.qml:277
-#, kde-format
-msgid "Favorites"
-msgstr "좋아요"
+#, fuzzy, kde-format
+#| msgctxt "Like a post"
+#| msgid "Like"
+msgid "Likes"
+msgstr "즐겨찾기"
 
 #: qml/Settings/NotificationsPage.qml:278
-#, kde-format
-msgid "When a post you made was favorited by another user."
+#, fuzzy, kde-format
+#| msgid "When a post you made was favorited by another user."
+msgid "When a post you made was liked by another user."
 msgstr "내 게시물을 누군가가 좋아요 표시했습니다."
 
 #: qml/Settings/NotificationsPage.qml:290
@@ -6210,6 +6229,38 @@ msgid "1 year ago"
 msgid_plural "%1 years ago"
 msgstr[0] "%1년 전"
 
+#~ msgctxt "@action:inmenu View this account's favorited posts"
+#~ msgid "Favorites"
+#~ msgstr "좋아요"
+
+#~ msgid "No Favorites"
+#~ msgstr "좋아요 표시한 게시물 없음"
+
+#~ msgctxt "@title"
+#~ msgid "Favorite As…"
+#~ msgstr "다음으로 좋아요…"
+
+#~ msgctxt "Show only favorites"
+#~ msgid "Favorites"
+#~ msgstr "좋아요"
+
+#~ msgctxt "Favorite a post"
+#~ msgid "Favorite"
+#~ msgstr "좋아요"
+
+#~ msgid "Favorited"
+#~ msgstr "좋아요 표시됨"
+
+#~ msgid "Favorite"
+#~ msgstr "좋아요"
+
+#~ msgctxt "@action:inmenu"
+#~ msgid "Favorite as…"
+#~ msgstr "다음으로 좋아요…"
+
+#~ msgid "Favorites"
+#~ msgstr "좋아요"
+
 #~ msgctxt "@item:inmenu Profile Post Filter"
 #~ msgid "Posts"
 #~ msgstr "게시물"
@@ -6785,10 +6836,6 @@ msgstr[0] "%1년 전"
 #~| msgid "Direct Message"
 #~ msgid "Direct post"
 #~ msgstr "다이렉트 메시지"
-
-#~ msgctxt "Like a post"
-#~ msgid "Like"
-#~ msgstr "즐겨찾기"
 
 #~ msgid "Toot"
 #~ msgstr "툿"
