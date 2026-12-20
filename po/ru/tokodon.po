@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: tokodon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-19 01:00+0000\n"
-"PO-Revision-Date: 2026-12-04 07:44+0200\n"
+"PO-Revision-Date: 2026-12-19 07:46+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
 "Language: ru\n"
@@ -911,30 +911,24 @@ msgid "Account editor"
 msgstr "Редактор учётной записи"
 
 #: qml/AccountHeader.qml:511
-#, fuzzy, kde-format
-#| msgctxt "Like a post"
-#| msgid "Like"
+#, kde-format
 msgctxt "@action:inmenu View this account's liked posts"
 msgid "Likes"
-msgstr "Мне нравится"
+msgstr "Понравившиеся"
 
 #: qml/AccountHeader.qml:516
-#, fuzzy, kde-format
-#| msgid "No Lists"
+#, kde-format
 msgid "No Likes"
-msgstr "Нет ни одного списка"
+msgstr "Нет понравившихся публикаций"
 
 #: qml/AccountHeader.qml:517
-#, fuzzy, kde-format
-#| msgid ""
-#| "Posts that you favorite will show up here. If you appreciate someone's "
-#| "post, favorite it!"
+#, kde-format
 msgid ""
 "Posts that you like will show up here. If you appreciate someone's post, "
 "favorite it!"
 msgstr ""
-"Публикации, добавленные в избранное, будут показаны здесь. Если вам нравятся "
-"публикации, добавляйте их в избранное."
+"Здесь будут показаны понравившиеся вам публикации. Если чья-то публикация "
+"вам по душе, отметьте её «Мне нравится»."
 
 #: qml/AccountHeader.qml:523
 #, kde-format
@@ -2114,12 +2108,10 @@ msgid "Reply As…"
 msgstr "Ответить как…"
 
 #: qml/Main.qml:160
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "Open As…"
+#, kde-format
 msgctxt "@title"
 msgid "Like As…"
-msgstr "Открыть как…"
+msgstr "Отметить «Мне нравится» как…"
 
 #: qml/Main.qml:162
 #, kde-format
@@ -3654,12 +3646,10 @@ msgid "Boosts"
 msgstr "Записи, которыми поделились"
 
 #: qml/NotificationPage.qml:122
-#, fuzzy, kde-format
-#| msgctxt "Like a post"
-#| msgid "Like"
+#, kde-format
 msgctxt "Show only likes"
 msgid "Likes"
-msgstr "Мне нравится"
+msgstr "Отметки «Мне нравится»"
 
 #: qml/NotificationPage.qml:131
 #, kde-format
@@ -4159,16 +4149,12 @@ msgid "Like"
 msgstr "Мне нравится"
 
 #: qml/PostDelegate/PostDelegate.qml:514
-#, fuzzy, kde-format
-#| msgctxt "Like a post"
-#| msgid "Like"
+#, kde-format
 msgid "Liked"
-msgstr "Мне нравится"
+msgstr "Отмечено «Мне нравится»"
 
 #: qml/PostDelegate/PostDelegate.qml:514
-#, fuzzy, kde-format
-#| msgctxt "Like a post"
-#| msgid "Like"
+#, kde-format
 msgid "Like"
 msgstr "Мне нравится"
 
@@ -4266,12 +4252,10 @@ msgid "Reply as…"
 msgstr "Ответить как…"
 
 #: qml/PostDelegate/PostMenu.qml:107
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Open as…"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Like as…"
-msgstr "Открыть как…"
+msgstr "Отметить «Мне нравится» как…"
 
 #: qml/PostDelegate/PostMenu.qml:115
 #, kde-format
@@ -5248,19 +5232,14 @@ msgstr ""
 "пытается подписаться на вас."
 
 #: qml/Settings/NotificationsPage.qml:277
-#, fuzzy, kde-format
-#| msgctxt "Like a post"
-#| msgid "Like"
+#, kde-format
 msgid "Likes"
-msgstr "Мне нравится"
+msgstr "Отметки «Мне нравится»"
 
 #: qml/Settings/NotificationsPage.qml:278
-#, fuzzy, kde-format
-#| msgid "When a post you made was favorited by another user."
+#, kde-format
 msgid "When a post you made was liked by another user."
-msgstr ""
-"Когда сделанная вами публикация была добавлена в избранное другим "
-"пользователем."
+msgstr "Когда другой пользователь отметил вашу публикацию «Мне нравится»."
 
 #: qml/Settings/NotificationsPage.qml:290
 #, kde-format
