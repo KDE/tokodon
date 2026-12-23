@@ -77,6 +77,7 @@ Item {
 
     function openAttachmentMenu(attachment: Attachment, item: Item, position: point): void {
         const overlay = root.QQC2.Overlay.overlay;
+        imageMenu.active = false; // Force reload the menu to prevent weirdness where opening it consecutively blanked out the menu
         imageMenu.active = true;
         const menu = imageMenu.item as AttachmentMenu;
         menu.attachment = attachment;
