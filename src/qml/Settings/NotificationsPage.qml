@@ -11,6 +11,7 @@ import org.kde.ki18n
 import org.kde.kirigami as Kirigami
 import org.kde.kirigamiaddons.formcard as FormCard
 import org.kde.tokodon
+import org.kde.notification
 
 FormCard.FormCardPage {
     id: root
@@ -18,22 +19,32 @@ FormCard.FormCardPage {
     property AbstractAccount account: AccountManager.selectedAccount
     readonly property var config: account.config
 
-    actions: [
-        Kirigami.Action {
-            displayComponent: QQC2.Switch {
-                text: KI18n.i18n("Enabled for this account")
-                checkable: true
-                checked: root.config.enableNotifications
-                onToggled: {
-                    root.config.enableNotifications = checked;
-                    root.saveConfig();
-                }
-            }
-        }
-    ]
-
     function saveConfig(): void {
         config.save();
+    }
+
+    FormCard.FormCard {
+        visible: root.config.enableNotifications
+        autoSeparators: true
+
+        Layout.topMargin: Kirigami.Units.largeSpacing * 4
+
+        FormCard.FormSwitchDelegate {
+            text: KI18n.i18n("Send notifications to this device")
+            checkable: true
+            checked: root.config.enableNotifications
+            onToggled: {
+                root.config.enableNotifications = checked;
+                root.saveConfig();
+            }
+        }
+        FormCard.FormButtonDelegate {
+            icon.name: "configure-symbolic"
+            text: KI18n.i18nc("@action:button Configure notification events", "Configure Events…")
+            visible: root.config.enableNotifications
+
+            onClicked: NotificationConfiguration.show()
+        }
     }
 
     FormCard.FormCard {
@@ -42,7 +53,7 @@ FormCard.FormCardPage {
         autoSeparators: true
         visible: root.config.enableNotifications && Controller.pushNotificationsAvailable
 
-        Layout.topMargin: Kirigami.Units.largeSpacing * 4
+        Layout.topMargin: Kirigami.Units.largeSpacing
 
         FormCard.FormSwitchDelegate {
             id: enableBackgroundNotificationsDelegate
@@ -93,7 +104,6 @@ FormCard.FormCardPage {
 
     FormCard.FormCard {
         autoSeparators: true
-        Layout.topMargin: pushNotificationsCard.visible ? 0 : Kirigami.Units.largeSpacing * 4
 
         PolicyCombo {
             text: KI18n.i18nc("@label Notification preferences", "People you don't follow")
