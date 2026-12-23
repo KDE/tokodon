@@ -161,7 +161,7 @@ Actions.StatefulWindow {
                 } else if (action === 'reblog') {
                     return KI18n.i18nc("@title", "Boost As…")
                 } else if (action === 'bookmark') {
-                    return KI18n.i18nc("@title", "Bookmark As…")
+                    return KI18n.i18nc("@title", "Save Post As…")
                 } else {
                     return KI18n.i18nc("@title", "Unknown Action")
                 }
@@ -336,8 +336,8 @@ Actions.StatefulWindow {
                 pageId: "bookmarks",
                 name: "bookmarks",
                 iconName: "bookmarks",
-                placeholderText: KI18n.i18n("No Bookmarks"),
-                placeholderExplanation: KI18n.i18n("Bookmark posts and they will show up here. Bookmarks are always kept private, even to the post's author.")
+                placeholderText: KI18n.i18n("No Saved Posts"),
+                placeholderExplanation: KI18n.i18n("Save posts and they will show up here. Saved posts are always kept private, even to the post's author.")
             });
         }
 
@@ -654,7 +654,7 @@ Actions.StatefulWindow {
         fromQAction: tokodonApplication.action('conversations')
     }
     readonly property Kirigami.Action bookmarksAction: Kirigami.Action {
-        text: KI18n.i18nc("@action:button This account's bookmarked posts", "Bookmarks")
+        text: KI18n.i18nc("@action:button This account's saved/bookmarked posts", "Saved Posts")
         fromQAction: tokodonApplication.action('bookmarks')
     }
     readonly property Kirigami.Action exploreAction: Kirigami.Action {

@@ -120,7 +120,7 @@ Components.ConvergentContextMenu {
         visible: root.hasMultipleAccounts
         enabled: visible
         icon.name: "bookmark-new"
-        text: KI18n.i18nc("@action:inmenu", "Bookmark as…")
+        text: KI18n.i18nc("@action:inmenu", "Save Post as…")
         onTriggered: MainWindow.instance.requestCrossAction('bookmark', root.url)
     }
 

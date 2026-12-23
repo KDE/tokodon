@@ -125,7 +125,7 @@ void TokodonApplication::setupActions()
     auto bookmarksAction = mainCollection()->addAction(u"bookmarks"_s, this, &TokodonApplication::openBookmarks);
     bookmarksAction->setCheckable(true);
     bookmarksAction->setActionGroup(pagesGroup);
-    bookmarksAction->setText(i18nc("@action:button This account's bookmarked posts", "Open Bookmarks"));
+    bookmarksAction->setText(i18nc("@action:button This account's saved/bookmarked posts", "Open Saved Posts"));
     bookmarksAction->setIcon(QIcon::fromTheme(QStringLiteral("bookmarks")));
 
     auto exploreAction = mainCollection()->addAction(u"explore"_s, this, &TokodonApplication::openExplore);

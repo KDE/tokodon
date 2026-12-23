@@ -35,7 +35,7 @@ QString MainTimelineModel::displayName() const
         return i18nc("@title", "Global");
     }
     if (m_timelineName == QStringLiteral("bookmarks")) {
-        return i18nc("@title", "Bookmarks");
+        return i18nc("@title", "Saved Posts");
     }
     if (m_timelineName == QStringLiteral("favourites")) {
         return i18nc("@title", "Favorites");

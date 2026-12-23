@@ -445,6 +445,8 @@ QQC2.ItemDelegate {
                         return KI18n.i18n("Cannot boost direct messages");
                     } else if (root.visibility === Post.Private && !root.isSelf) {
                         return KI18n.i18n("Cannot boost private posts");
+                    } else if (root.reblogged) {
+                        return KI18n.i18nc("Remove existing boost of a post", "Unboost");
                     } else {
                         return KI18n.i18nc("Share a post", "Boost");
                     }
@@ -488,7 +490,7 @@ QQC2.ItemDelegate {
                         continueBoostChecks();
                     }
                 }
-                Accessible.description: root.reblogged ? KI18n.i18n("Boosted") : KI18n.i18n("Boost")
+                Accessible.description: tooltip
             }
 
             Item {
@@ -508,10 +510,10 @@ QQC2.ItemDelegate {
                 interactedIconName: "like-liked"
 
                 text: Config.showPostStats && !root.selected ? root.favouritesCount : ''
-                tooltip: KI18n.i18nc("Like a post", "Like")
+                tooltip: root.favourited ? KI18n.i18nc("Remove like from a post", "Unlike") : KI18n.i18nc("Like a post", "Like")
 
                 onClicked: root.timelineModel.actionFavorite(root.timelineModel.index(root.index, 0))
-                Accessible.description: root.favourited ? KI18n.i18n("Liked") : KI18n.i18n("Like")
+                Accessible.description: tooltip
             }
 
             Item {
@@ -530,10 +532,10 @@ QQC2.ItemDelegate {
                 iconName: "bookmarks"
                 interactedIconName: "bookmarks-bookmarked"
 
-                tooltip: root.bookmarked ? KI18n.i18n("Remove bookmark") : KI18n.i18nc("Bookmark a post", "Bookmark")
+                tooltip: root.bookmarked ? KI18n.i18nc("Remove post from bookmarks/unsave", "Remove from Saved") : KI18n.i18nc("Save post to bookmarks", "Save post")
 
                 onClicked: root.timelineModel.actionBookmark(root.timelineModel.index(root.index, 0))
-                Accessible.description: root.bookmarked ? KI18n.i18n("Bookmarked") : KI18n.i18n("Bookmark")
+                Accessible.description: tooltip
             }
         }
 
