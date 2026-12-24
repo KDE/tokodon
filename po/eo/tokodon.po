@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tokodon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-19 01:00+0000\n"
+"POT-Creation-Date: 2026-12-24 00:59+0000\n"
 "PO-Revision-Date: 2025-03-01 17:55+0100\n"
 "Last-Translator: Oliver Kellogg <olivermkellogg@gmail.com>\n"
 "Language-Team: Esperanto <kde-i18n-eo@kde.org>\n"
@@ -82,62 +82,62 @@ msgstr "M4V-vidbendo (*.m4v)"
 msgid "QuickTime video (*.mov)"
 msgstr "QuickTime-vidbendo (*.mov)"
 
-#: account/abstractaccount.cpp:62 account/abstractaccount.cpp:554
+#: account/abstractaccount.cpp:62 account/abstractaccount.cpp:531
 #, kde-format
 msgid "All files (*)"
 msgstr "Ĉiuj dosieroj (*)"
 
-#: account/abstractaccount.cpp:553
+#: account/abstractaccount.cpp:530
 #, kde-format
 msgid "All supported formats (%1)"
 msgstr ""
 
-#: account/abstractaccount.cpp:713
+#: account/abstractaccount.cpp:690
 #, kde-format
 msgid "Could not follow account"
 msgstr "Ne eblis sekvi konton"
 
-#: account/abstractaccount.cpp:714
+#: account/abstractaccount.cpp:691
 #, kde-format
 msgid "Could not unfollow account"
 msgstr "Ne eblis malsekvi konton"
 
-#: account/abstractaccount.cpp:715
+#: account/abstractaccount.cpp:692
 #, kde-format
 msgid "Could not remove account as your follower"
 msgstr "Ne eblis forigi konton kiel via sekvanto"
 
-#: account/abstractaccount.cpp:716
+#: account/abstractaccount.cpp:693
 #, kde-format
 msgid "Could not block account"
 msgstr "Ne eblis bloki konton"
 
-#: account/abstractaccount.cpp:717
+#: account/abstractaccount.cpp:694
 #, kde-format
 msgid "Could not unblock account"
 msgstr "Ne eblis malbloki konton"
 
-#: account/abstractaccount.cpp:718
+#: account/abstractaccount.cpp:695
 #, kde-format
 msgid "Could not mute account"
 msgstr "Ne eblis silentigi konton"
 
-#: account/abstractaccount.cpp:719
+#: account/abstractaccount.cpp:696
 #, kde-format
 msgid "Could not unmute account"
 msgstr "Ne eblis malsilentigi konton"
 
-#: account/abstractaccount.cpp:720
+#: account/abstractaccount.cpp:697
 #, kde-format
 msgid "Could not feature account"
 msgstr "Ne eblis prezenti konton"
 
-#: account/abstractaccount.cpp:721
+#: account/abstractaccount.cpp:698
 #, kde-format
 msgid "Could not unfeature account"
 msgstr "Ne eblis malfunkciigi konton"
 
-#: account/abstractaccount.cpp:722
+#: account/abstractaccount.cpp:699
 #, kde-format
 msgid "Could not edit note about an account"
 msgstr "Ne eblis redakti noton pri konto"
@@ -153,6 +153,11 @@ msgstr ""
 msgctxt "@info:label Error message"
 msgid "Failed to parse credentials"
 msgstr ""
+
+#: account/account.cpp:541 network/networkcontroller.cpp:304
+#, kde-format
+msgid "Receiving push notifications"
+msgstr "Ricevante puŝ-sciigojn"
 
 #: account/notificationhandler.cpp:36 account/notificationhandler.cpp:37
 #, kde-format
@@ -724,11 +729,6 @@ msgstr "Foliumi la Fediverson"
 #| msgid "Supports https, tokodon and web+ap url scheme"
 msgid "Supports https, and web+ap url schemes."
 msgstr "Subtenas https, tokodon kaj web+ap url-skemon"
-
-#: network/networkcontroller.cpp:307
-#, kde-format
-msgid "Receiving push notifications"
-msgstr "Ricevante puŝ-sciigojn"
 
 #: notification/notificationmodel.cpp:189
 #, kde-format
@@ -2136,10 +2136,11 @@ msgid "Boost As…"
 msgstr "Plifortigi Kiel…"
 
 #: qml/Main.qml:164
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Save Video As…"
 msgctxt "@title"
-msgid "Bookmark As…"
-msgstr "Legosigni Kiel…"
+msgid "Save Post As…"
+msgstr "Konservi Filmeton Kiel…"
 
 #: qml/Main.qml:166
 #, kde-format
@@ -2153,15 +2154,17 @@ msgid "It seems pretty quiet right now, try posting something!"
 msgstr "Estas sufiĉe senokaza momente, provu afiŝi ion!"
 
 #: qml/Main.qml:339
-#, kde-format
-msgid "No Bookmarks"
-msgstr "Neniuj Legosignoj"
+#, fuzzy, kde-format
+#| msgctxt "@info:placeholder"
+#| msgid "No Scheduled Posts"
+msgid "No Saved Posts"
+msgstr "Neniuj Planitaj Afiŝoj"
 
 #: qml/Main.qml:340
 #, kde-format
 msgid ""
-"Bookmark posts and they will show up here. Bookmarks are always kept "
-"private, even to the post's author."
+"Save posts and they will show up here. Saved posts are always kept private, "
+"even to the post's author."
 msgstr ""
 
 #: qml/Main.qml:464
@@ -2212,10 +2215,12 @@ msgid "Conversations"
 msgstr "Konversacioj"
 
 #: qml/Main.qml:657
-#, kde-format
-msgctxt "@action:button This account's bookmarked posts"
-msgid "Bookmarks"
-msgstr "Legosignoj"
+#, fuzzy, kde-format
+#| msgctxt "@title:window"
+#| msgid "Scheduled Posts"
+msgctxt "@action:button This account's saved/bookmarked posts"
+msgid "Saved Posts"
+msgstr "Planitaj Afiŝoj"
 
 #: qml/Main.qml:661
 #, kde-format
@@ -3856,53 +3861,53 @@ msgstr "Enketo finiĝis"
 msgid "%1 updated their post"
 msgstr "%1 ĝisdatigis sian afiŝon"
 
-#: qml/PostDelegate/AttachmentGrid.qml:99
+#: qml/PostDelegate/AttachmentGrid.qml:101
 #, kde-format
 msgid "Status with image attachment"
 msgstr "Statuso pri bildkunsendaĵo"
 
-#: qml/PostDelegate/AttachmentGrid.qml:101
+#: qml/PostDelegate/AttachmentGrid.qml:103
 #, kde-format
 msgid "Status with gif attachment"
 msgstr "Statuso kun gif-aldonaĵo"
 
-#: qml/PostDelegate/AttachmentGrid.qml:103
+#: qml/PostDelegate/AttachmentGrid.qml:105
 #, kde-format
 msgid "Status with video attachment"
 msgstr "Statuso kun video-aldonaĵo"
 
-#: qml/PostDelegate/AttachmentGrid.qml:105
+#: qml/PostDelegate/AttachmentGrid.qml:107
 #, kde-format
 msgid "Status with audio attachment"
 msgstr "Statuso kun sonaldonaĵo"
 
-#: qml/PostDelegate/AttachmentGrid.qml:150
-#: qml/PostDelegate/AttachmentGrid.qml:248
-#: qml/PostDelegate/AttachmentGrid.qml:291
-#: qml/PostDelegate/AttachmentGrid.qml:345
+#: qml/PostDelegate/AttachmentGrid.qml:152
+#: qml/PostDelegate/AttachmentGrid.qml:250
+#: qml/PostDelegate/AttachmentGrid.qml:293
+#: qml/PostDelegate/AttachmentGrid.qml:347
 #, kde-format
 msgctxt "@info"
 msgid "Sensitive media"
 msgstr "Sentema komunikaĵo"
 
-#: qml/PostDelegate/AttachmentGrid.qml:203
+#: qml/PostDelegate/AttachmentGrid.qml:205
 #, kde-format
 msgid "Not available"
 msgstr "Ne disponebla"
 
-#: qml/PostDelegate/AttachmentGrid.qml:388
+#: qml/PostDelegate/AttachmentGrid.qml:390
 #, kde-format
 msgctxt "@action:button"
 msgid "Hide Media"
 msgstr "Kaŝi Komunikaĵojn"
 
-#: qml/PostDelegate/AttachmentGrid.qml:392
+#: qml/PostDelegate/AttachmentGrid.qml:394
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Hide media"
 msgstr "Kaŝi komunikaĵojn"
 
-#: qml/PostDelegate/AttachmentGrid.qml:403
+#: qml/PostDelegate/AttachmentGrid.qml:405
 #, kde-format
 msgid "Show Media"
 msgstr "Montri Aŭdvidaĵon"
@@ -4078,28 +4083,28 @@ msgctxt "@info:label 'This is written by %1'"
 msgid "By %1"
 msgstr "Per %1"
 
-#: qml/PostDelegate/MediaContainer.qml:69
+#: qml/PostDelegate/MediaContainer.qml:64
 #, kde-format
 msgctxt "Attachment has alt-text, Short for alt-text"
 msgid "Alt"
 msgstr "Alt"
 
-#: qml/PostDelegate/MediaContainer.qml:83
+#: qml/PostDelegate/MediaContainer.qml:78
 #, kde-format
 msgid "Text description available"
 msgstr "Tekstpriskribo havebla"
 
-#: qml/PostDelegate/MediaContainer.qml:91
+#: qml/PostDelegate/MediaContainer.qml:86
 #, kde-format
 msgid "GIF"
 msgstr "GIF"
 
-#: qml/PostDelegate/MediaContainer.qml:100
+#: qml/PostDelegate/MediaContainer.qml:95
 #, kde-format
 msgid "Video"
 msgstr "Video"
 
-#: qml/PostDelegate/MediaContainer.qml:130
+#: qml/PostDelegate/MediaContainer.qml:125
 #, kde-format
 msgctxt "@title"
 msgid "Media Description"
@@ -4162,59 +4167,48 @@ msgid "Cannot boost private posts"
 msgstr "Ne eblas plifortigi privatajn afiŝojn"
 
 #: qml/PostDelegate/PostDelegate.qml:449
+#, fuzzy, kde-format
+#| msgid "%1 boost"
+#| msgid_plural "%1 boosts"
+msgctxt "Remove existing boost of a post"
+msgid "Unboost"
+msgstr "%1 plikonatigo"
+
+#: qml/PostDelegate/PostDelegate.qml:451
 #, kde-format
 msgctxt "Share a post"
 msgid "Boost"
 msgstr "Plikonatigi"
 
-#: qml/PostDelegate/PostDelegate.qml:491
-#, kde-format
-msgid "Boosted"
-msgstr "Plikonatigita"
+#: qml/PostDelegate/PostDelegate.qml:513
+#, fuzzy, kde-format
+#| msgid "Unlisted"
+msgctxt "Remove like from a post"
+msgid "Unlike"
+msgstr "Nelistigita"
 
-#: qml/PostDelegate/PostDelegate.qml:491
-#, kde-format
-msgid "Boost"
-msgstr "Plikonatigi"
-
-#: qml/PostDelegate/PostDelegate.qml:511
+#: qml/PostDelegate/PostDelegate.qml:513
 #, kde-format
 msgctxt "Like a post"
 msgid "Like"
 msgstr ""
 
-#: qml/PostDelegate/PostDelegate.qml:514
-#, kde-format
-msgid "Liked"
-msgstr ""
-
-#: qml/PostDelegate/PostDelegate.qml:514
-#, kde-format
-msgid "Like"
-msgstr ""
-
-#: qml/PostDelegate/PostDelegate.qml:533
-#, kde-format
-msgid "Remove bookmark"
+#: qml/PostDelegate/PostDelegate.qml:535
+#, fuzzy, kde-format
+#| msgid "Remove bookmark"
+msgctxt "Remove post from bookmarks/unsave"
+msgid "Remove from Saved"
 msgstr "Forigi legosignon"
 
-#: qml/PostDelegate/PostDelegate.qml:533
-#, kde-format
-msgctxt "Bookmark a post"
-msgid "Bookmark"
-msgstr "Legomarki"
+#: qml/PostDelegate/PostDelegate.qml:535
+#, fuzzy, kde-format
+#| msgctxt "@action:button Send the same post again"
+#| msgid "Repost"
+msgctxt "Save post to bookmarks"
+msgid "Save post"
+msgstr "Repost"
 
-#: qml/PostDelegate/PostDelegate.qml:536
-#, kde-format
-msgid "Bookmarked"
-msgstr "Legomarkita"
-
-#: qml/PostDelegate/PostDelegate.qml:536
-#, kde-format
-msgid "Bookmark"
-msgstr "Legomarko"
-
-#: qml/PostDelegate/PostDelegate.qml:570
+#: qml/PostDelegate/PostDelegate.qml:572
 #, kde-format
 msgid ""
 "This post has been marked private. Some posts may be missing because its "
@@ -4303,10 +4297,11 @@ msgid "Boost as…"
 msgstr "Plifortigi kiel…"
 
 #: qml/PostDelegate/PostMenu.qml:123
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Save Video As…"
 msgctxt "@action:inmenu"
-msgid "Bookmark as…"
-msgstr "Legomarki kiel…"
+msgid "Save Post as…"
+msgstr "Konservi Filmeton Kiel…"
 
 #: qml/PostDelegate/PostMenu.qml:136
 #, kde-format
@@ -5064,97 +5059,101 @@ msgstr "Uzanto"
 msgid "Apply"
 msgstr "Apliki"
 
-#: qml/Settings/NotificationsPage.qml:29
-#, kde-format
-msgid "Enable notifications for this account"
+#: qml/Settings/NotificationsPage.qml:33
+#, fuzzy, kde-format
+#| msgid "Enable notifications for this account"
+msgid "Send notifications to this device"
 msgstr "Ŝalti sciigojn por ĉi tiu konto"
 
-#: qml/Settings/NotificationsPage.qml:33
-#, kde-format
-msgid "Notifications can appear even when Tokodon isn't running."
-msgstr "Sciigoj povas aperi eĉ kiam Tokodon ne estas rulanta."
+#: qml/Settings/NotificationsPage.qml:43
+#, fuzzy, kde-format
+#| msgctxt "@action:intoolbar"
+#| msgid "Configure Filters…"
+msgctxt "@action:button Configure notification events"
+msgid "Configure Events…"
+msgstr "Agordi Filtrilojn…"
 
-#: qml/Settings/NotificationsPage.qml:35
+#: qml/Settings/NotificationsPage.qml:61
 #, kde-format
-msgid ""
-"Push notifications are available but could not be enabled. Please log out "
-"and log back in."
+msgctxt "@option:check"
+msgid "Send notifications while closed using Push Services"
 msgstr ""
-"Puŝ-sciigoj estas disponeblaj sed ne povis esti ŝaltitaj. Bonvolu elsaluti "
-"kaj re-ensaluti."
 
-#: qml/Settings/NotificationsPage.qml:38
-#, kde-format
-msgid "Notifications will only appear when Tokodon is running."
-msgstr "Sciigoj nur aperos kiam Tokodon estas rulanta."
+#: qml/Settings/NotificationsPage.qml:73
+#, fuzzy, kde-format
+#| msgctxt "@action:intoolbar"
+#| msgid "Configure Filters…"
+msgctxt "@action:button"
+msgid "Configure Push Services…"
+msgstr "Agordi Filtrilojn…"
 
-#: qml/Settings/NotificationsPage.qml:51
+#: qml/Settings/NotificationsPage.qml:81
 #, kde-format
 msgctxt "@title:group"
 msgid "Filtering Policy"
 msgstr ""
 
-#: qml/Settings/NotificationsPage.qml:61
+#: qml/Settings/NotificationsPage.qml:91
 #, kde-format
 msgctxt "@info:Option Accept and show this in notifications"
 msgid "Accept"
 msgstr ""
 
-#: qml/Settings/NotificationsPage.qml:65
+#: qml/Settings/NotificationsPage.qml:95
 #, kde-format
 msgctxt "@info:Option Filter and send to the filtered inbox"
 msgid "Filter"
 msgstr "Filtrilo"
 
-#: qml/Settings/NotificationsPage.qml:69
+#: qml/Settings/NotificationsPage.qml:99
 #, kde-format
 msgctxt "@info:Option Ignore completely, do not show notification"
 msgid "Ignore"
 msgstr "Ignori"
 
-#: qml/Settings/NotificationsPage.qml:78
+#: qml/Settings/NotificationsPage.qml:109
 #, kde-format
 msgctxt "@label Notification preferences"
 msgid "People you don't follow"
 msgstr ""
 
-#: qml/Settings/NotificationsPage.qml:79
+#: qml/Settings/NotificationsPage.qml:110
 #, kde-format
 msgctxt "@label Notification preferences"
 msgid "Until you manually approve them."
 msgstr ""
 
-#: qml/Settings/NotificationsPage.qml:84
+#: qml/Settings/NotificationsPage.qml:115
 #, kde-format
 msgctxt "@label Notification preferences"
 msgid "People not following you"
 msgstr "Homoj ne sekvas vin"
 
-#: qml/Settings/NotificationsPage.qml:85
+#: qml/Settings/NotificationsPage.qml:116
 #, kde-format
 msgctxt "@label Notification preferences"
 msgid "Including people who have been following you fewer than 3 days."
 msgstr ""
 
-#: qml/Settings/NotificationsPage.qml:90
+#: qml/Settings/NotificationsPage.qml:121
 #, kde-format
 msgctxt "@label Notification preferences"
 msgid "New accounts"
 msgstr "Novaj kontoj"
 
-#: qml/Settings/NotificationsPage.qml:91
+#: qml/Settings/NotificationsPage.qml:122
 #, kde-format
 msgctxt "@label Notification preferences"
 msgid "Created within the past 30 days."
 msgstr ""
 
-#: qml/Settings/NotificationsPage.qml:96
+#: qml/Settings/NotificationsPage.qml:127
 #, kde-format
 msgctxt "@label Notification preferences"
 msgid "Unsolicited conversations"
 msgstr "Nepetitaj konversacioj"
 
-#: qml/Settings/NotificationsPage.qml:97
+#: qml/Settings/NotificationsPage.qml:128
 #, kde-format
 msgctxt "@label Notification preferences"
 msgid ""
@@ -5162,25 +5161,25 @@ msgid ""
 "sender."
 msgstr ""
 
-#: qml/Settings/NotificationsPage.qml:102
+#: qml/Settings/NotificationsPage.qml:133
 #, kde-format
 msgctxt "@label Notification preferences"
 msgid "Moderated accounts"
 msgstr "Moderigitaj kontoj"
 
-#: qml/Settings/NotificationsPage.qml:103
+#: qml/Settings/NotificationsPage.qml:134
 #, kde-format
 msgctxt "@label Notification preferences"
 msgid "Limited by server moderators."
 msgstr ""
 
-#: qml/Settings/NotificationsPage.qml:110
+#: qml/Settings/NotificationsPage.qml:141
 #, kde-format
 msgctxt "@title:group"
 msgid "Events"
 msgstr "Eventoj"
 
-#: qml/Settings/NotificationsPage.qml:151
+#: qml/Settings/NotificationsPage.qml:182
 #, fuzzy, kde-format
 #| msgctxt "@action:button See all familiar followers"
 #| msgid "View All"
@@ -5188,13 +5187,13 @@ msgctxt "@action:button"
 msgid "Hide in All"
 msgstr "Vidi Ĉiuj"
 
-#: qml/Settings/NotificationsPage.qml:151
+#: qml/Settings/NotificationsPage.qml:182
 #, kde-format
 msgctxt "@action:button"
 msgid "Show in All"
 msgstr ""
 
-#: qml/Settings/NotificationsPage.qml:170
+#: qml/Settings/NotificationsPage.qml:201
 #, fuzzy, kde-format
 #| msgctxt "@action:button Account Notifications"
 #| msgid "Notifications"
@@ -5202,7 +5201,7 @@ msgctxt "@action:button"
 msgid "Disable notifications"
 msgstr "Sciigoj"
 
-#: qml/Settings/NotificationsPage.qml:170
+#: qml/Settings/NotificationsPage.qml:201
 #, fuzzy, kde-format
 #| msgctxt "@action:button Account Notifications"
 #| msgid "Notifications"
@@ -5210,143 +5209,143 @@ msgctxt "@action:button"
 msgid "Enable notifications"
 msgstr "Sciigoj"
 
-#: qml/Settings/NotificationsPage.qml:199
+#: qml/Settings/NotificationsPage.qml:230
 #, kde-format
 msgid "Mentions"
 msgstr "Mencioj"
 
-#: qml/Settings/NotificationsPage.qml:200
+#: qml/Settings/NotificationsPage.qml:231
 #, kde-format
 msgid ""
 "When someone mentions you in a new post, or replies to one of your threads."
 msgstr ""
 
-#: qml/Settings/NotificationsPage.qml:212
+#: qml/Settings/NotificationsPage.qml:243
 #, fuzzy, kde-format
 #| msgid "Show Boosts"
 msgid "Quotes"
 msgstr "Montri Boosts"
 
-#: qml/Settings/NotificationsPage.qml:213
+#: qml/Settings/NotificationsPage.qml:244
 #, fuzzy, kde-format
 #| msgid "When someone boosted one of your posts."
 msgid "When someone quotes you in a new post"
 msgstr "Kiam iu akcelis unu el viaj afiŝoj."
 
-#: qml/Settings/NotificationsPage.qml:225
+#: qml/Settings/NotificationsPage.qml:256
 #, kde-format
 msgid "Statuses"
 msgstr "Statusoj"
 
-#: qml/Settings/NotificationsPage.qml:226
+#: qml/Settings/NotificationsPage.qml:257
 #, kde-format
 msgid "When a user you have notifications turned on for makes a new post."
 msgstr ""
 
-#: qml/Settings/NotificationsPage.qml:238
+#: qml/Settings/NotificationsPage.qml:269
 #, kde-format
 msgid "Boosts"
 msgstr "Plifortigoj"
 
-#: qml/Settings/NotificationsPage.qml:239
+#: qml/Settings/NotificationsPage.qml:270
 #, kde-format
 msgid "When someone boosted one of your posts."
 msgstr "Kiam iu akcelis unu el viaj afiŝoj."
 
-#: qml/Settings/NotificationsPage.qml:251
+#: qml/Settings/NotificationsPage.qml:282
 #, kde-format
 msgid "New followers"
 msgstr "Neniuj sekvantoj"
 
-#: qml/Settings/NotificationsPage.qml:252
+#: qml/Settings/NotificationsPage.qml:283
 #, kde-format
 msgid "When someone follows you."
 msgstr ""
 
-#: qml/Settings/NotificationsPage.qml:264
+#: qml/Settings/NotificationsPage.qml:295
 #, kde-format
 msgid "New follow requests"
 msgstr "Neniuj alpetoj pri sekvo"
 
-#: qml/Settings/NotificationsPage.qml:265
+#: qml/Settings/NotificationsPage.qml:296
 #, kde-format
 msgid "When an account who requires manual approval wants to follow you."
 msgstr ""
 
-#: qml/Settings/NotificationsPage.qml:277
+#: qml/Settings/NotificationsPage.qml:308
 #, kde-format
 msgid "Likes"
 msgstr ""
 
-#: qml/Settings/NotificationsPage.qml:278
+#: qml/Settings/NotificationsPage.qml:309
 #, kde-format
 msgid "When a post you made was liked by another user."
 msgstr ""
 
-#: qml/Settings/NotificationsPage.qml:290
+#: qml/Settings/NotificationsPage.qml:321
 #, kde-format
 msgid "Polls"
 msgstr "Enketoj"
 
-#: qml/Settings/NotificationsPage.qml:291
+#: qml/Settings/NotificationsPage.qml:322
 #, kde-format
 msgid "When a poll you voted in has ended."
 msgstr ""
 
-#: qml/Settings/NotificationsPage.qml:303
+#: qml/Settings/NotificationsPage.qml:334
 #, kde-format
 msgid "Edits"
 msgstr "Redaktoj"
 
-#: qml/Settings/NotificationsPage.qml:304
+#: qml/Settings/NotificationsPage.qml:335
 #, kde-format
 msgid "When a post you interacted with was edited by the author."
 msgstr ""
 
-#: qml/Settings/NotificationsPage.qml:316
+#: qml/Settings/NotificationsPage.qml:347
 #, kde-format
 msgid "Server Sign-ups"
 msgstr ""
 
-#: qml/Settings/NotificationsPage.qml:317
+#: qml/Settings/NotificationsPage.qml:348
 #, kde-format
 msgid "When someone signs up to your server."
 msgstr ""
 
-#: qml/Settings/NotificationsPage.qml:330
+#: qml/Settings/NotificationsPage.qml:361
 #, kde-format
 msgid "Server Reports"
 msgstr "Servilaj Raportoj"
 
-#: qml/Settings/NotificationsPage.qml:331
+#: qml/Settings/NotificationsPage.qml:362
 #, kde-format
 msgid "When someone files a report against a user on your server."
 msgstr ""
 
-#: qml/Settings/NotificationsPage.qml:344
+#: qml/Settings/NotificationsPage.qml:375
 #, kde-format
 msgid "Severed Relationships"
 msgstr "Malligitaj Rilatoj"
 
-#: qml/Settings/NotificationsPage.qml:345
+#: qml/Settings/NotificationsPage.qml:376
 #, kde-format
 msgid ""
 "When you or your server moderates another server, which you are following "
 "users or have followers with."
 msgstr ""
 
-#: qml/Settings/NotificationsPage.qml:357
+#: qml/Settings/NotificationsPage.qml:388
 #, kde-format
 msgctxt "@option:check"
 msgid "Annual Report"
 msgstr "Jara Raporto"
 
-#: qml/Settings/NotificationsPage.qml:358
+#: qml/Settings/NotificationsPage.qml:389
 #, kde-format
 msgid "When you receive your #FediWrapped at the end of the year."
 msgstr ""
 
-#: qml/Settings/NotificationsPage.qml:370
+#: qml/Settings/NotificationsPage.qml:401
 #, fuzzy, kde-format
 #| msgctxt "Show more options"
 #| msgid "More actions"
@@ -5354,7 +5353,7 @@ msgctxt "@option:check"
 msgid "Collections"
 msgstr "Pliaj agoj"
 
-#: qml/Settings/NotificationsPage.qml:371
+#: qml/Settings/NotificationsPage.qml:402
 #, kde-format
 msgid "When you're added to collections or collections were updated."
 msgstr ""
@@ -6024,10 +6023,12 @@ msgid "Global"
 msgstr "Ĉiea"
 
 #: timeline/maintimelinemodel.cpp:38
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title:window"
+#| msgid "Scheduled Posts"
 msgctxt "@title"
-msgid "Bookmarks"
-msgstr "Legosignoj"
+msgid "Saved Posts"
+msgstr "Planitaj Afiŝoj"
 
 #: timeline/maintimelinemodel.cpp:41
 #, kde-format
@@ -6135,11 +6136,11 @@ msgstr "Konversacioj"
 
 #: tokodonapplication.cpp:128
 #, fuzzy, kde-format
-#| msgctxt "@action:button This account's bookmarked posts"
-#| msgid "Bookmarks"
-msgctxt "@action:button This account's bookmarked posts"
-msgid "Open Bookmarks"
-msgstr "Legosignoj"
+#| msgctxt "@action:intoolbar"
+#| msgid "Open Post"
+msgctxt "@action:button This account's saved/bookmarked posts"
+msgid "Open Saved Posts"
+msgstr "Malfermi Afiŝon"
 
 #: tokodonapplication.cpp:134
 #, fuzzy, kde-format
@@ -6359,6 +6360,61 @@ msgid "1 year ago"
 msgid_plural "%1 years ago"
 msgstr[0] "Antaŭ unu jaro"
 msgstr[1] "Antaŭ %1 jaroj"
+
+#~ msgctxt "@title"
+#~ msgid "Bookmark As…"
+#~ msgstr "Legosigni Kiel…"
+
+#~ msgid "No Bookmarks"
+#~ msgstr "Neniuj Legosignoj"
+
+#~ msgctxt "@action:button This account's bookmarked posts"
+#~ msgid "Bookmarks"
+#~ msgstr "Legosignoj"
+
+#~ msgid "Boosted"
+#~ msgstr "Plikonatigita"
+
+#~ msgid "Boost"
+#~ msgstr "Plikonatigi"
+
+#~ msgctxt "Bookmark a post"
+#~ msgid "Bookmark"
+#~ msgstr "Legomarki"
+
+#~ msgid "Bookmarked"
+#~ msgstr "Legomarkita"
+
+#~ msgid "Bookmark"
+#~ msgstr "Legomarko"
+
+#~ msgctxt "@action:inmenu"
+#~ msgid "Bookmark as…"
+#~ msgstr "Legomarki kiel…"
+
+#~ msgid "Notifications can appear even when Tokodon isn't running."
+#~ msgstr "Sciigoj povas aperi eĉ kiam Tokodon ne estas rulanta."
+
+#~ msgid ""
+#~ "Push notifications are available but could not be enabled. Please log out "
+#~ "and log back in."
+#~ msgstr ""
+#~ "Puŝ-sciigoj estas disponeblaj sed ne povis esti ŝaltitaj. Bonvolu "
+#~ "elsaluti kaj re-ensaluti."
+
+#~ msgid "Notifications will only appear when Tokodon is running."
+#~ msgstr "Sciigoj nur aperos kiam Tokodon estas rulanta."
+
+#~ msgctxt "@title"
+#~ msgid "Bookmarks"
+#~ msgstr "Legosignoj"
+
+#, fuzzy
+#~| msgctxt "@action:button This account's bookmarked posts"
+#~| msgid "Bookmarks"
+#~ msgctxt "@action:button This account's bookmarked posts"
+#~ msgid "Open Bookmarks"
+#~ msgstr "Legosignoj"
 
 #, fuzzy
 #~| msgid "Favorites"

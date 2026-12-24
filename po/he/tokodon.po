@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tokodon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-19 01:00+0000\n"
+"POT-Creation-Date: 2026-12-24 00:59+0000\n"
 "PO-Revision-Date: 2026-12-21 09:29+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
@@ -82,62 +82,62 @@ msgstr "סרטון M4V ‏(‎*.m4v)"
 msgid "QuickTime video (*.mov)"
 msgstr "סרטון QuickTime‏ (‎*.mov)"
 
-#: account/abstractaccount.cpp:62 account/abstractaccount.cpp:554
+#: account/abstractaccount.cpp:62 account/abstractaccount.cpp:531
 #, kde-format
 msgid "All files (*)"
 msgstr "כל הקבצים (*)"
 
-#: account/abstractaccount.cpp:553
+#: account/abstractaccount.cpp:530
 #, kde-format
 msgid "All supported formats (%1)"
 msgstr "כל התסדירים הנתמכים (%1)"
 
-#: account/abstractaccount.cpp:713
+#: account/abstractaccount.cpp:690
 #, kde-format
 msgid "Could not follow account"
 msgstr "לא ניתן לעקוב אחרי חשבון"
 
-#: account/abstractaccount.cpp:714
+#: account/abstractaccount.cpp:691
 #, kde-format
 msgid "Could not unfollow account"
 msgstr "לא ניתן לבטל מעקב אחרי חשבון"
 
-#: account/abstractaccount.cpp:715
+#: account/abstractaccount.cpp:692
 #, kde-format
 msgid "Could not remove account as your follower"
 msgstr "לא ניתן להסיר חשבון כעוקב שלך"
 
-#: account/abstractaccount.cpp:716
+#: account/abstractaccount.cpp:693
 #, kde-format
 msgid "Could not block account"
 msgstr "לא ניתן לחסום חשבון"
 
-#: account/abstractaccount.cpp:717
+#: account/abstractaccount.cpp:694
 #, kde-format
 msgid "Could not unblock account"
 msgstr "לא ניתן לשחרר חסימת חשבון"
 
-#: account/abstractaccount.cpp:718
+#: account/abstractaccount.cpp:695
 #, kde-format
 msgid "Could not mute account"
 msgstr "לא ניתן להשתיק חשבון"
 
-#: account/abstractaccount.cpp:719
+#: account/abstractaccount.cpp:696
 #, kde-format
 msgid "Could not unmute account"
 msgstr "לא ניתן לבטל השתקת חשבון"
 
-#: account/abstractaccount.cpp:720
+#: account/abstractaccount.cpp:697
 #, kde-format
 msgid "Could not feature account"
 msgstr "לא ניתן לקדם חשבון"
 
-#: account/abstractaccount.cpp:721
+#: account/abstractaccount.cpp:698
 #, kde-format
 msgid "Could not unfeature account"
 msgstr "לא ניתן לבטל קידום חשבון"
 
-#: account/abstractaccount.cpp:722
+#: account/abstractaccount.cpp:699
 #, kde-format
 msgid "Could not edit note about an account"
 msgstr "לא ניתן לערוך הערה על חשבון"
@@ -153,6 +153,11 @@ msgstr "בקשת הרשת נקטעה"
 msgctxt "@info:label Error message"
 msgid "Failed to parse credentials"
 msgstr "פיענוח פרטי הגישה נכשל"
+
+#: account/account.cpp:541 network/networkcontroller.cpp:304
+#, kde-format
+msgid "Receiving push notifications"
+msgstr "קבלת התראות בדחיפה"
 
 #: account/notificationhandler.cpp:36 account/notificationhandler.cpp:37
 #, kde-format
@@ -729,11 +734,6 @@ msgstr "מסע בפדיברס"
 #, kde-format
 msgid "Supports https, and web+ap url schemes."
 msgstr "תמיכה בתבניות הכתובות https ו־web+ap."
-
-#: network/networkcontroller.cpp:307
-#, kde-format
-msgid "Receiving push notifications"
-msgstr "קבלת התראות בדחיפה"
 
 #: notification/notificationmodel.cpp:189
 #, kde-format
@@ -2086,10 +2086,11 @@ msgid "Boost As…"
 msgstr "עידוד בתור…"
 
 #: qml/Main.qml:164
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Save Video As…"
 msgctxt "@title"
-msgid "Bookmark As…"
-msgstr "הוספה לסימניות בתור…"
+msgid "Save Post As…"
+msgstr "שמירת סרטון בתור…"
 
 #: qml/Main.qml:166
 #, kde-format
@@ -2103,15 +2104,20 @@ msgid "It seems pretty quiet right now, try posting something!"
 msgstr "מרגיש פה קצת שקט, כדאי לנסות לפרסם משהו!"
 
 #: qml/Main.qml:339
-#, kde-format
-msgid "No Bookmarks"
-msgstr "אין סימניות"
+#, fuzzy, kde-format
+#| msgctxt "@info:placeholder"
+#| msgid "No Scheduled Posts"
+msgid "No Saved Posts"
+msgstr "אין רשומות מתוזמנות"
 
 #: qml/Main.qml:340
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "Bookmark posts and they will show up here. Bookmarks are always kept "
+#| "private, even to the post's author."
 msgid ""
-"Bookmark posts and they will show up here. Bookmarks are always kept "
-"private, even to the post's author."
+"Save posts and they will show up here. Saved posts are always kept private, "
+"even to the post's author."
 msgstr ""
 "לאחר הוספת רשומות למועדפים הן תופענה כאן. סימניות תמיד נשארות פרטיות, אפילו "
 "לעיני יוצרי הרשומה."
@@ -2163,10 +2169,12 @@ msgid "Conversations"
 msgstr "שיחות"
 
 #: qml/Main.qml:657
-#, kde-format
-msgctxt "@action:button This account's bookmarked posts"
-msgid "Bookmarks"
-msgstr "סימניות"
+#, fuzzy, kde-format
+#| msgctxt "@title:window"
+#| msgid "Scheduled Posts"
+msgctxt "@action:button This account's saved/bookmarked posts"
+msgid "Saved Posts"
+msgstr "רשומות מתוזמנות"
 
 #: qml/Main.qml:661
 #, kde-format
@@ -3769,53 +3777,53 @@ msgstr "סקר הסתיים"
 msgid "%1 updated their post"
 msgstr "הרשומה של %1 עודכנה"
 
-#: qml/PostDelegate/AttachmentGrid.qml:99
+#: qml/PostDelegate/AttachmentGrid.qml:101
 #, kde-format
 msgid "Status with image attachment"
 msgstr "מצב עם תמונה מצורפת"
 
-#: qml/PostDelegate/AttachmentGrid.qml:101
+#: qml/PostDelegate/AttachmentGrid.qml:103
 #, kde-format
 msgid "Status with gif attachment"
 msgstr "מצב עם Gif מצורף"
 
-#: qml/PostDelegate/AttachmentGrid.qml:103
+#: qml/PostDelegate/AttachmentGrid.qml:105
 #, kde-format
 msgid "Status with video attachment"
 msgstr "מצב עם וידאו מצורף"
 
-#: qml/PostDelegate/AttachmentGrid.qml:105
+#: qml/PostDelegate/AttachmentGrid.qml:107
 #, kde-format
 msgid "Status with audio attachment"
 msgstr "מצב עם קטע שמע מצורף"
 
-#: qml/PostDelegate/AttachmentGrid.qml:150
-#: qml/PostDelegate/AttachmentGrid.qml:248
-#: qml/PostDelegate/AttachmentGrid.qml:291
-#: qml/PostDelegate/AttachmentGrid.qml:345
+#: qml/PostDelegate/AttachmentGrid.qml:152
+#: qml/PostDelegate/AttachmentGrid.qml:250
+#: qml/PostDelegate/AttachmentGrid.qml:293
+#: qml/PostDelegate/AttachmentGrid.qml:347
 #, kde-format
 msgctxt "@info"
 msgid "Sensitive media"
 msgstr "תוכן גרפי רגיש"
 
-#: qml/PostDelegate/AttachmentGrid.qml:203
+#: qml/PostDelegate/AttachmentGrid.qml:205
 #, kde-format
 msgid "Not available"
 msgstr "לא זמין"
 
-#: qml/PostDelegate/AttachmentGrid.qml:388
+#: qml/PostDelegate/AttachmentGrid.qml:390
 #, kde-format
 msgctxt "@action:button"
 msgid "Hide Media"
 msgstr "הסתרת מדיה"
 
-#: qml/PostDelegate/AttachmentGrid.qml:392
+#: qml/PostDelegate/AttachmentGrid.qml:394
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Hide media"
 msgstr "הסתרת מדיה"
 
-#: qml/PostDelegate/AttachmentGrid.qml:403
+#: qml/PostDelegate/AttachmentGrid.qml:405
 #, kde-format
 msgid "Show Media"
 msgstr "הצגת מדיה"
@@ -3995,28 +4003,28 @@ msgctxt "@info:label 'This is written by %1'"
 msgid "By %1"
 msgstr "מאת %1"
 
-#: qml/PostDelegate/MediaContainer.qml:69
+#: qml/PostDelegate/MediaContainer.qml:64
 #, kde-format
 msgctxt "Attachment has alt-text, Short for alt-text"
 msgid "Alt"
 msgstr "חלופי"
 
-#: qml/PostDelegate/MediaContainer.qml:83
+#: qml/PostDelegate/MediaContainer.qml:78
 #, kde-format
 msgid "Text description available"
 msgstr "תיאור מילולי זמין"
 
-#: qml/PostDelegate/MediaContainer.qml:91
+#: qml/PostDelegate/MediaContainer.qml:86
 #, kde-format
 msgid "GIF"
 msgstr "GIF"
 
-#: qml/PostDelegate/MediaContainer.qml:100
+#: qml/PostDelegate/MediaContainer.qml:95
 #, kde-format
 msgid "Video"
 msgstr "וידאו"
 
-#: qml/PostDelegate/MediaContainer.qml:130
+#: qml/PostDelegate/MediaContainer.qml:125
 #, kde-format
 msgctxt "@title"
 msgid "Media Description"
@@ -4077,59 +4085,48 @@ msgid "Cannot boost private posts"
 msgstr "לא ניתן לעודד רשומות פרטיות"
 
 #: qml/PostDelegate/PostDelegate.qml:449
+#, fuzzy, kde-format
+#| msgid "%1 boost"
+#| msgid_plural "%1 boosts"
+msgctxt "Remove existing boost of a post"
+msgid "Unboost"
+msgstr "עידוד"
+
+#: qml/PostDelegate/PostDelegate.qml:451
 #, kde-format
 msgctxt "Share a post"
 msgid "Boost"
 msgstr "עידוד"
 
-#: qml/PostDelegate/PostDelegate.qml:491
-#, kde-format
-msgid "Boosted"
-msgstr "קיבל עידוד"
+#: qml/PostDelegate/PostDelegate.qml:513
+#, fuzzy, kde-format
+#| msgid "Unlisted"
+msgctxt "Remove like from a post"
+msgid "Unlike"
+msgstr "נסתר"
 
-#: qml/PostDelegate/PostDelegate.qml:491
-#, kde-format
-msgid "Boost"
-msgstr "עידוד"
-
-#: qml/PostDelegate/PostDelegate.qml:511
+#: qml/PostDelegate/PostDelegate.qml:513
 #, kde-format
 msgctxt "Like a post"
 msgid "Like"
 msgstr "לייק"
 
-#: qml/PostDelegate/PostDelegate.qml:514
-#, kde-format
-msgid "Liked"
-msgstr "סומן לייק"
-
-#: qml/PostDelegate/PostDelegate.qml:514
-#, kde-format
-msgid "Like"
-msgstr "לייק"
-
-#: qml/PostDelegate/PostDelegate.qml:533
-#, kde-format
-msgid "Remove bookmark"
+#: qml/PostDelegate/PostDelegate.qml:535
+#, fuzzy, kde-format
+#| msgid "Remove bookmark"
+msgctxt "Remove post from bookmarks/unsave"
+msgid "Remove from Saved"
 msgstr "הסרת סימנייה"
 
-#: qml/PostDelegate/PostDelegate.qml:533
-#, kde-format
-msgctxt "Bookmark a post"
-msgid "Bookmark"
-msgstr "הוספה לסימניות"
+#: qml/PostDelegate/PostDelegate.qml:535
+#, fuzzy, kde-format
+#| msgctxt "@action:button Send the same post again"
+#| msgid "Repost"
+msgctxt "Save post to bookmarks"
+msgid "Save post"
+msgstr "פרסום מחדש"
 
-#: qml/PostDelegate/PostDelegate.qml:536
-#, kde-format
-msgid "Bookmarked"
-msgstr "נוסף לסימניות"
-
-#: qml/PostDelegate/PostDelegate.qml:536
-#, kde-format
-msgid "Bookmark"
-msgstr "סימנייה"
-
-#: qml/PostDelegate/PostDelegate.qml:570
+#: qml/PostDelegate/PostDelegate.qml:572
 #, kde-format
 msgid ""
 "This post has been marked private. Some posts may be missing because its "
@@ -4214,10 +4211,11 @@ msgid "Boost as…"
 msgstr "עידוד בתור…"
 
 #: qml/PostDelegate/PostMenu.qml:123
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Save Video As…"
 msgctxt "@action:inmenu"
-msgid "Bookmark as…"
-msgstr "הוספה לסימניות בתור…"
+msgid "Save Post as…"
+msgstr "שמירת סרטון בתור…"
 
 #: qml/PostDelegate/PostMenu.qml:136
 #, kde-format
@@ -4964,97 +4962,101 @@ msgstr "משתמש"
 msgid "Apply"
 msgstr "החלה"
 
-#: qml/Settings/NotificationsPage.qml:29
-#, kde-format
-msgid "Enable notifications for this account"
+#: qml/Settings/NotificationsPage.qml:33
+#, fuzzy, kde-format
+#| msgid "Enable notifications for this account"
+msgid "Send notifications to this device"
 msgstr "הפעלות התראות לחשבון הזה"
 
-#: qml/Settings/NotificationsPage.qml:33
-#, kde-format
-msgid "Notifications can appear even when Tokodon isn't running."
-msgstr "התראות יכולות להופיע גם כש־Tokodon לא פעיל."
+#: qml/Settings/NotificationsPage.qml:43
+#, fuzzy, kde-format
+#| msgctxt "@action:intoolbar Configure Notifications"
+#| msgid "Configure…"
+msgctxt "@action:button Configure notification events"
+msgid "Configure Events…"
+msgstr "הגדרה…"
 
-#: qml/Settings/NotificationsPage.qml:35
+#: qml/Settings/NotificationsPage.qml:61
 #, kde-format
-msgid ""
-"Push notifications are available but could not be enabled. Please log out "
-"and log back in."
+msgctxt "@option:check"
+msgid "Send notifications while closed using Push Services"
 msgstr ""
-"התראות בדחיפה זמינות אך לא ניתן להפעיל אותן. נא לצאת מהחשבון ולהיכנס אליו "
-"שוב."
 
-#: qml/Settings/NotificationsPage.qml:38
-#, kde-format
-msgid "Notifications will only appear when Tokodon is running."
-msgstr "התראות תופענה רק כש־Tokodon פעיל."
+#: qml/Settings/NotificationsPage.qml:73
+#, fuzzy, kde-format
+#| msgctxt "@action:intoolbar"
+#| msgid "Configure Filters…"
+msgctxt "@action:button"
+msgid "Configure Push Services…"
+msgstr "הגדרת מסננים…"
 
-#: qml/Settings/NotificationsPage.qml:51
+#: qml/Settings/NotificationsPage.qml:81
 #, kde-format
 msgctxt "@title:group"
 msgid "Filtering Policy"
 msgstr "מדיניות סינון"
 
-#: qml/Settings/NotificationsPage.qml:61
+#: qml/Settings/NotificationsPage.qml:91
 #, kde-format
 msgctxt "@info:Option Accept and show this in notifications"
 msgid "Accept"
 msgstr "אישור"
 
-#: qml/Settings/NotificationsPage.qml:65
+#: qml/Settings/NotificationsPage.qml:95
 #, kde-format
 msgctxt "@info:Option Filter and send to the filtered inbox"
 msgid "Filter"
 msgstr "מסנן"
 
-#: qml/Settings/NotificationsPage.qml:69
+#: qml/Settings/NotificationsPage.qml:99
 #, kde-format
 msgctxt "@info:Option Ignore completely, do not show notification"
 msgid "Ignore"
 msgstr "התעלמות"
 
-#: qml/Settings/NotificationsPage.qml:78
+#: qml/Settings/NotificationsPage.qml:109
 #, kde-format
 msgctxt "@label Notification preferences"
 msgid "People you don't follow"
 msgstr "אנשים שאינם במעקב שלך"
 
-#: qml/Settings/NotificationsPage.qml:79
+#: qml/Settings/NotificationsPage.qml:110
 #, kde-format
 msgctxt "@label Notification preferences"
 msgid "Until you manually approve them."
 msgstr "עד לאישור שלהם ידנית מצדך."
 
-#: qml/Settings/NotificationsPage.qml:84
+#: qml/Settings/NotificationsPage.qml:115
 #, kde-format
 msgctxt "@label Notification preferences"
 msgid "People not following you"
 msgstr "אנשים שלא עוקבים אחריך"
 
-#: qml/Settings/NotificationsPage.qml:85
+#: qml/Settings/NotificationsPage.qml:116
 #, kde-format
 msgctxt "@label Notification preferences"
 msgid "Including people who have been following you fewer than 3 days."
 msgstr "כולל אנשים שעקבו אחריך במשך יותר מ־3 ימים."
 
-#: qml/Settings/NotificationsPage.qml:90
+#: qml/Settings/NotificationsPage.qml:121
 #, kde-format
 msgctxt "@label Notification preferences"
 msgid "New accounts"
 msgstr "חשבונות חדשים"
 
-#: qml/Settings/NotificationsPage.qml:91
+#: qml/Settings/NotificationsPage.qml:122
 #, kde-format
 msgctxt "@label Notification preferences"
 msgid "Created within the past 30 days."
 msgstr "נוצר ב־30 הימים האחרונים."
 
-#: qml/Settings/NotificationsPage.qml:96
+#: qml/Settings/NotificationsPage.qml:127
 #, kde-format
 msgctxt "@label Notification preferences"
 msgid "Unsolicited conversations"
 msgstr "שיחות עם זרים"
 
-#: qml/Settings/NotificationsPage.qml:97
+#: qml/Settings/NotificationsPage.qml:128
 #, kde-format
 msgctxt "@label Notification preferences"
 msgid ""
@@ -5062,166 +5064,166 @@ msgid ""
 "sender."
 msgstr "מסונן אלא אם כן זה בתגובה לאזורים שלך או אם השולח ברשימת המעקב שלך."
 
-#: qml/Settings/NotificationsPage.qml:102
+#: qml/Settings/NotificationsPage.qml:133
 #, kde-format
 msgctxt "@label Notification preferences"
 msgid "Moderated accounts"
 msgstr "חשבונות מפוקחים"
 
-#: qml/Settings/NotificationsPage.qml:103
+#: qml/Settings/NotificationsPage.qml:134
 #, kde-format
 msgctxt "@label Notification preferences"
 msgid "Limited by server moderators."
 msgstr "מוגבל למפקחי השרת."
 
-#: qml/Settings/NotificationsPage.qml:110
+#: qml/Settings/NotificationsPage.qml:141
 #, kde-format
 msgctxt "@title:group"
 msgid "Events"
 msgstr "אירועים"
 
-#: qml/Settings/NotificationsPage.qml:151
+#: qml/Settings/NotificationsPage.qml:182
 #, kde-format
 msgctxt "@action:button"
 msgid "Hide in All"
 msgstr "להסתיר תחת הכול"
 
-#: qml/Settings/NotificationsPage.qml:151
+#: qml/Settings/NotificationsPage.qml:182
 #, kde-format
 msgctxt "@action:button"
 msgid "Show in All"
 msgstr "להציג תחת הכול"
 
-#: qml/Settings/NotificationsPage.qml:170
+#: qml/Settings/NotificationsPage.qml:201
 #, kde-format
 msgctxt "@action:button"
 msgid "Disable notifications"
 msgstr "כיבוי התראות"
 
-#: qml/Settings/NotificationsPage.qml:170
+#: qml/Settings/NotificationsPage.qml:201
 #, kde-format
 msgctxt "@action:button"
 msgid "Enable notifications"
 msgstr "הפעלת התראות"
 
-#: qml/Settings/NotificationsPage.qml:199
+#: qml/Settings/NotificationsPage.qml:230
 #, kde-format
 msgid "Mentions"
 msgstr "אזכורים"
 
-#: qml/Settings/NotificationsPage.qml:200
+#: qml/Settings/NotificationsPage.qml:231
 #, kde-format
 msgid ""
 "When someone mentions you in a new post, or replies to one of your threads."
 msgstr ""
 "כשמישהו או מישהי מאזכרים אותך ברשומה חדשה או מגיבים לאחד מהשרשורים שלך."
 
-#: qml/Settings/NotificationsPage.qml:212
+#: qml/Settings/NotificationsPage.qml:243
 #, kde-format
 msgid "Quotes"
 msgstr "ציטטות"
 
-#: qml/Settings/NotificationsPage.qml:213
+#: qml/Settings/NotificationsPage.qml:244
 #, kde-format
 msgid "When someone quotes you in a new post"
 msgstr "כשמישהו או מישהי ציטטו אותך ברשומה חדשה"
 
-#: qml/Settings/NotificationsPage.qml:225
+#: qml/Settings/NotificationsPage.qml:256
 #, kde-format
 msgid "Statuses"
 msgstr "הודעות מצב"
 
-#: qml/Settings/NotificationsPage.qml:226
+#: qml/Settings/NotificationsPage.qml:257
 #, kde-format
 msgid "When a user you have notifications turned on for makes a new post."
 msgstr "כאשר משתמש או משתמשת שהפעלת עבורם התראות מפרסמים רשומה חדשה."
 
-#: qml/Settings/NotificationsPage.qml:238
+#: qml/Settings/NotificationsPage.qml:269
 #, kde-format
 msgid "Boosts"
 msgstr "עידודים"
 
-#: qml/Settings/NotificationsPage.qml:239
+#: qml/Settings/NotificationsPage.qml:270
 #, kde-format
 msgid "When someone boosted one of your posts."
 msgstr "כשאחת מהרשומות שלך זוכות לעידוד."
 
-#: qml/Settings/NotificationsPage.qml:251
+#: qml/Settings/NotificationsPage.qml:282
 #, kde-format
 msgid "New followers"
 msgstr "עוקבים חדשים"
 
-#: qml/Settings/NotificationsPage.qml:252
+#: qml/Settings/NotificationsPage.qml:283
 #, kde-format
 msgid "When someone follows you."
 msgstr "כשמישהו או מישהי בחרו לעקוב אחריך."
 
-#: qml/Settings/NotificationsPage.qml:264
+#: qml/Settings/NotificationsPage.qml:295
 #, kde-format
 msgid "New follow requests"
 msgstr "בקשות מעקב חדשות"
 
-#: qml/Settings/NotificationsPage.qml:265
+#: qml/Settings/NotificationsPage.qml:296
 #, kde-format
 msgid "When an account who requires manual approval wants to follow you."
 msgstr "כאשר חשבון שדורש אישור ידני רוצה לעקוב אחריך."
 
-#: qml/Settings/NotificationsPage.qml:277
+#: qml/Settings/NotificationsPage.qml:308
 #, kde-format
 msgid "Likes"
 msgstr "לייקים"
 
-#: qml/Settings/NotificationsPage.qml:278
+#: qml/Settings/NotificationsPage.qml:309
 #, kde-format
 msgid "When a post you made was liked by another user."
 msgstr "כשרשומה שיצרת קיבלה לייק ממישהו או מישהי."
 
-#: qml/Settings/NotificationsPage.qml:290
+#: qml/Settings/NotificationsPage.qml:321
 #, kde-format
 msgid "Polls"
 msgstr "סקרים"
 
-#: qml/Settings/NotificationsPage.qml:291
+#: qml/Settings/NotificationsPage.qml:322
 #, kde-format
 msgid "When a poll you voted in has ended."
 msgstr "כשסקר שהצבעת בו הסתיים."
 
-#: qml/Settings/NotificationsPage.qml:303
+#: qml/Settings/NotificationsPage.qml:334
 #, kde-format
 msgid "Edits"
 msgstr "עריכות"
 
-#: qml/Settings/NotificationsPage.qml:304
+#: qml/Settings/NotificationsPage.qml:335
 #, kde-format
 msgid "When a post you interacted with was edited by the author."
 msgstr "כשרשומה שפעלת מולה נערכה על ידי מי שיצר אותה."
 
-#: qml/Settings/NotificationsPage.qml:316
+#: qml/Settings/NotificationsPage.qml:347
 #, kde-format
 msgid "Server Sign-ups"
 msgstr "הרשמות לשרת"
 
-#: qml/Settings/NotificationsPage.qml:317
+#: qml/Settings/NotificationsPage.qml:348
 #, kde-format
 msgid "When someone signs up to your server."
 msgstr "כשמתבצעת הרשמה לשרת שלך."
 
-#: qml/Settings/NotificationsPage.qml:330
+#: qml/Settings/NotificationsPage.qml:361
 #, kde-format
 msgid "Server Reports"
 msgstr "דוחות שרת"
 
-#: qml/Settings/NotificationsPage.qml:331
+#: qml/Settings/NotificationsPage.qml:362
 #, kde-format
 msgid "When someone files a report against a user on your server."
 msgstr "כשמוגש דיווח נגד משתמשים בשרת שלך."
 
-#: qml/Settings/NotificationsPage.qml:344
+#: qml/Settings/NotificationsPage.qml:375
 #, kde-format
 msgid "Severed Relationships"
 msgstr "ניתוק מערכות יחסים"
 
-#: qml/Settings/NotificationsPage.qml:345
+#: qml/Settings/NotificationsPage.qml:376
 #, kde-format
 msgid ""
 "When you or your server moderates another server, which you are following "
@@ -5230,24 +5232,24 @@ msgstr ""
 "כאשר הפיקוח על שרת אחר, שיש בו משתמשים ברשימת המעקב שלך או שעוקבים אחריך, "
 "נתון בידיך או בידי השרת שלך."
 
-#: qml/Settings/NotificationsPage.qml:357
+#: qml/Settings/NotificationsPage.qml:388
 #, kde-format
 msgctxt "@option:check"
 msgid "Annual Report"
 msgstr "דוח שנתי"
 
-#: qml/Settings/NotificationsPage.qml:358
+#: qml/Settings/NotificationsPage.qml:389
 #, kde-format
 msgid "When you receive your #FediWrapped at the end of the year."
 msgstr "בעת קבלת ה־‎#FediWrapped שלך בסוף השנה."
 
-#: qml/Settings/NotificationsPage.qml:370
+#: qml/Settings/NotificationsPage.qml:401
 #, kde-format
 msgctxt "@option:check"
 msgid "Collections"
 msgstr "אוספים"
 
-#: qml/Settings/NotificationsPage.qml:371
+#: qml/Settings/NotificationsPage.qml:402
 #, kde-format
 msgid "When you're added to collections or collections were updated."
 msgstr "כשנוספת לאוספים או כשאוספים עודכנו."
@@ -5898,10 +5900,12 @@ msgid "Global"
 msgstr "מקיף"
 
 #: timeline/maintimelinemodel.cpp:38
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title:window"
+#| msgid "Scheduled Posts"
 msgctxt "@title"
-msgid "Bookmarks"
-msgstr "סימניות"
+msgid "Saved Posts"
+msgstr "רשומות מתוזמנות"
 
 #: timeline/maintimelinemodel.cpp:41
 #, kde-format
@@ -6000,10 +6004,12 @@ msgid "Open Conversations"
 msgstr "פתיחת שיחות"
 
 #: tokodonapplication.cpp:128
-#, kde-format
-msgctxt "@action:button This account's bookmarked posts"
-msgid "Open Bookmarks"
-msgstr "פתיחת סימניות"
+#, fuzzy, kde-format
+#| msgctxt "@action:intoolbar"
+#| msgid "Open Post"
+msgctxt "@action:button This account's saved/bookmarked posts"
+msgid "Open Saved Posts"
+msgstr "פתיחת רשומה"
 
 #: tokodonapplication.cpp:134
 #, kde-format
@@ -6217,6 +6223,64 @@ msgstr[0] "לפני שנה"
 msgstr[1] "לפני שנתיים"
 msgstr[2] "לפני %1 שנה"
 msgstr[3] "לפני %1 שנים"
+
+#~ msgctxt "@title"
+#~ msgid "Bookmark As…"
+#~ msgstr "הוספה לסימניות בתור…"
+
+#~ msgid "No Bookmarks"
+#~ msgstr "אין סימניות"
+
+#~ msgctxt "@action:button This account's bookmarked posts"
+#~ msgid "Bookmarks"
+#~ msgstr "סימניות"
+
+#~ msgid "Boosted"
+#~ msgstr "קיבל עידוד"
+
+#~ msgid "Boost"
+#~ msgstr "עידוד"
+
+#~ msgid "Liked"
+#~ msgstr "סומן לייק"
+
+#~ msgid "Like"
+#~ msgstr "לייק"
+
+#~ msgctxt "Bookmark a post"
+#~ msgid "Bookmark"
+#~ msgstr "הוספה לסימניות"
+
+#~ msgid "Bookmarked"
+#~ msgstr "נוסף לסימניות"
+
+#~ msgid "Bookmark"
+#~ msgstr "סימנייה"
+
+#~ msgctxt "@action:inmenu"
+#~ msgid "Bookmark as…"
+#~ msgstr "הוספה לסימניות בתור…"
+
+#~ msgid "Notifications can appear even when Tokodon isn't running."
+#~ msgstr "התראות יכולות להופיע גם כש־Tokodon לא פעיל."
+
+#~ msgid ""
+#~ "Push notifications are available but could not be enabled. Please log out "
+#~ "and log back in."
+#~ msgstr ""
+#~ "התראות בדחיפה זמינות אך לא ניתן להפעיל אותן. נא לצאת מהחשבון ולהיכנס אליו "
+#~ "שוב."
+
+#~ msgid "Notifications will only appear when Tokodon is running."
+#~ msgstr "התראות תופענה רק כש־Tokodon פעיל."
+
+#~ msgctxt "@title"
+#~ msgid "Bookmarks"
+#~ msgstr "סימניות"
+
+#~ msgctxt "@action:button This account's bookmarked posts"
+#~ msgid "Open Bookmarks"
+#~ msgstr "פתיחת סימניות"
 
 #~ msgctxt "@action:inmenu View this account's favorited posts"
 #~ msgid "Favorites"
