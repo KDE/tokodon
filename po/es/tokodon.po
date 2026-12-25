@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: tokodon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-24 00:59+0000\n"
-"PO-Revision-Date: 2026-12-19 14:36+0100\n"
+"PO-Revision-Date: 2026-12-24 22:17+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -2104,11 +2104,10 @@ msgid "Boost As…"
 msgstr "Promocionar como…"
 
 #: qml/Main.qml:164
-#, fuzzy, kde-format
-#| msgid "Save Video As…"
+#, kde-format
 msgctxt "@title"
 msgid "Save Post As…"
-msgstr "Guardar vídeo como…"
+msgstr "Guardar publicación como…"
 
 #: qml/Main.qml:166
 #, kde-format
@@ -2123,23 +2122,18 @@ msgstr ""
 "Parece que todo está bastante tranquilo ahora, ¡pruebe a publicar algo!"
 
 #: qml/Main.qml:339
-#, fuzzy, kde-format
-#| msgctxt "@info:placeholder"
-#| msgid "No Scheduled Posts"
+#, kde-format
 msgid "No Saved Posts"
-msgstr "No hay publicaciones programadas"
+msgstr "No hay publicaciones guardadas"
 
 #: qml/Main.qml:340
-#, fuzzy, kde-format
-#| msgid ""
-#| "Bookmark posts and they will show up here. Bookmarks are always kept "
-#| "private, even to the post's author."
+#, kde-format
 msgid ""
 "Save posts and they will show up here. Saved posts are always kept private, "
 "even to the post's author."
 msgstr ""
-"Aquí se mostrarán las publicaciones que haya marcado. Los marcadores siempre "
-"son privados, incluso para el autor de la publicación."
+"Aquí se mostrarán las publicaciones que haya guardado. Las publicaciones "
+"guardadas siempre son privadas, incluso para el autor de la publicación."
 
 #: qml/Main.qml:464
 #, kde-format
@@ -2188,12 +2182,10 @@ msgid "Conversations"
 msgstr "Conversaciones"
 
 #: qml/Main.qml:657
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Scheduled Posts"
+#, kde-format
 msgctxt "@action:button This account's saved/bookmarked posts"
 msgid "Saved Posts"
-msgstr "Publicaciones programadas"
+msgstr "Publicaciones guardadas"
 
 #: qml/Main.qml:661
 #, kde-format
@@ -4112,12 +4104,10 @@ msgid "Cannot boost private posts"
 msgstr "Las publicaciones privadas no se pueden promocionar"
 
 #: qml/PostDelegate/PostDelegate.qml:449
-#, fuzzy, kde-format
-#| msgid "%1 boost"
-#| msgid_plural "%1 boosts"
+#, kde-format
 msgctxt "Remove existing boost of a post"
 msgid "Unboost"
-msgstr "%1 promoción"
+msgstr "No promocionar"
 
 #: qml/PostDelegate/PostDelegate.qml:451
 #, kde-format
@@ -4126,11 +4116,10 @@ msgid "Boost"
 msgstr "Promocionar"
 
 #: qml/PostDelegate/PostDelegate.qml:513
-#, fuzzy, kde-format
-#| msgid "Unlisted"
+#, kde-format
 msgctxt "Remove like from a post"
 msgid "Unlike"
-msgstr "Sin listar"
+msgstr "No me gusta"
 
 #: qml/PostDelegate/PostDelegate.qml:513
 #, kde-format
@@ -4139,19 +4128,16 @@ msgid "Like"
 msgstr "Me gusta"
 
 #: qml/PostDelegate/PostDelegate.qml:535
-#, fuzzy, kde-format
-#| msgid "Remove bookmark"
+#, kde-format
 msgctxt "Remove post from bookmarks/unsave"
 msgid "Remove from Saved"
-msgstr "Eliminar marcador"
+msgstr "Eliminar de guardadas"
 
 #: qml/PostDelegate/PostDelegate.qml:535
-#, fuzzy, kde-format
-#| msgctxt "@action:button Send the same post again"
-#| msgid "Repost"
+#, kde-format
 msgctxt "Save post to bookmarks"
 msgid "Save post"
-msgstr "Volver a publicar"
+msgstr "Guardar publicación"
 
 #: qml/PostDelegate/PostDelegate.qml:572
 #, kde-format
@@ -4239,11 +4225,10 @@ msgid "Boost as…"
 msgstr "Promocionar como…"
 
 #: qml/PostDelegate/PostMenu.qml:123
-#, fuzzy, kde-format
-#| msgid "Save Video As…"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Save Post as…"
-msgstr "Guardar vídeo como…"
+msgstr "Guardar publicación como…"
 
 #: qml/PostDelegate/PostMenu.qml:136
 #, kde-format
@@ -4996,32 +4981,27 @@ msgid "Apply"
 msgstr "Aplicar"
 
 #: qml/Settings/NotificationsPage.qml:33
-#, fuzzy, kde-format
-#| msgid "Enable notifications for this account"
+#, kde-format
 msgid "Send notifications to this device"
-msgstr "Activar las notificaciones de esta cuenta"
+msgstr "Enviar notificaciones a este dispositivo"
 
 #: qml/Settings/NotificationsPage.qml:43
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar Configure Notifications"
-#| msgid "Configure…"
+#, kde-format
 msgctxt "@action:button Configure notification events"
 msgid "Configure Events…"
-msgstr "Configurar…"
+msgstr "Configurar eventos…"
 
 #: qml/Settings/NotificationsPage.qml:61
 #, kde-format
 msgctxt "@option:check"
 msgid "Send notifications while closed using Push Services"
-msgstr ""
+msgstr "Enviar notificaciones cuando está cerrado usando servicios push"
 
 #: qml/Settings/NotificationsPage.qml:73
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Configure Filters…"
+#, kde-format
 msgctxt "@action:button"
 msgid "Configure Push Services…"
-msgstr "Configurar filtros…"
+msgstr "Configurar servicios push…"
 
 #: qml/Settings/NotificationsPage.qml:81
 #, kde-format
@@ -5943,12 +5923,10 @@ msgid "Global"
 msgstr "Global"
 
 #: timeline/maintimelinemodel.cpp:38
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Scheduled Posts"
+#, kde-format
 msgctxt "@title"
 msgid "Saved Posts"
-msgstr "Publicaciones programadas"
+msgstr "Publicaciones guardadas"
 
 #: timeline/maintimelinemodel.cpp:41
 #, kde-format
@@ -6047,12 +6025,10 @@ msgid "Open Conversations"
 msgstr "Abrir «Conversaciones»"
 
 #: tokodonapplication.cpp:128
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Open Post"
+#, kde-format
 msgctxt "@action:button This account's saved/bookmarked posts"
 msgid "Open Saved Posts"
-msgstr "Abrir publicación"
+msgstr "Abrir publicaciones guardadas"
 
 #: tokodonapplication.cpp:134
 #, kde-format
@@ -6260,64 +6236,3 @@ msgid "1 year ago"
 msgid_plural "%1 years ago"
 msgstr[0] "hace 1 año"
 msgstr[1] "hace %1 años"
-
-#~ msgctxt "@title"
-#~ msgid "Bookmark As…"
-#~ msgstr "Añadir marcador como…"
-
-#~ msgid "No Bookmarks"
-#~ msgstr "No hay marcadores"
-
-#~ msgctxt "@action:button This account's bookmarked posts"
-#~ msgid "Bookmarks"
-#~ msgstr "Marcadores"
-
-#~ msgid "Boosted"
-#~ msgstr "Promocionada"
-
-#~ msgid "Boost"
-#~ msgstr "Promocionar"
-
-#~ msgid "Liked"
-#~ msgstr "Me gustaba"
-
-#~ msgid "Like"
-#~ msgstr "Me gusta"
-
-#~ msgctxt "Bookmark a post"
-#~ msgid "Bookmark"
-#~ msgstr "Marcador"
-
-#~ msgid "Bookmarked"
-#~ msgstr "Marcada"
-
-#~ msgid "Bookmark"
-#~ msgstr "Añadir marcador"
-
-#~ msgctxt "@action:inmenu"
-#~ msgid "Bookmark as…"
-#~ msgstr "Añadir marcador como…"
-
-#~ msgid "Notifications can appear even when Tokodon isn't running."
-#~ msgstr ""
-#~ "Las notificaciones pueden aparecer incluso cuando Tokodon no esté en "
-#~ "ejecución."
-
-#~ msgid ""
-#~ "Push notifications are available but could not be enabled. Please log out "
-#~ "and log back in."
-#~ msgstr ""
-#~ "Las notificaciones push están disponibles, pero no se pueden activar. "
-#~ "Cierre la sesión y vuelva a iniciarla."
-
-#~ msgid "Notifications will only appear when Tokodon is running."
-#~ msgstr ""
-#~ "Las notificaciones solo aparecerán cuando Tokodon esté en ejecución."
-
-#~ msgctxt "@title"
-#~ msgid "Bookmarks"
-#~ msgstr "Marcadores"
-
-#~ msgctxt "@action:button This account's bookmarked posts"
-#~ msgid "Open Bookmarks"
-#~ msgstr "Abrir «Marcadores»"

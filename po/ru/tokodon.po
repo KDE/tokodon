@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: tokodon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-24 00:59+0000\n"
-"PO-Revision-Date: 2026-12-19 07:46+0200\n"
+"PO-Revision-Date: 2026-12-24 07:49+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
 "Language: ru\n"
@@ -2120,11 +2120,10 @@ msgid "Boost As…"
 msgstr "Поделиться как…"
 
 #: qml/Main.qml:164
-#, fuzzy, kde-format
-#| msgid "Save Video As…"
+#, kde-format
 msgctxt "@title"
 msgid "Save Post As…"
-msgstr "Сохранить видео как…"
+msgstr "Сохранить публикацию от имени…"
 
 #: qml/Main.qml:166
 #, kde-format
@@ -2138,24 +2137,18 @@ msgid "It seems pretty quiet right now, try posting something!"
 msgstr "Сейчас здесь довольно тихо, попробуйте что-нибудь опубликовать!"
 
 #: qml/Main.qml:339
-#, fuzzy, kde-format
-#| msgctxt "@info:placeholder"
-#| msgid "No Scheduled Posts"
+#, kde-format
 msgid "No Saved Posts"
-msgstr "Нет запланированных публикаций"
+msgstr "Нет сохранённых публикаций"
 
 #: qml/Main.qml:340
-#, fuzzy, kde-format
-#| msgid ""
-#| "Bookmark posts and they will show up here. Bookmarks are always kept "
-#| "private, even to the post's author."
+#, kde-format
 msgid ""
 "Save posts and they will show up here. Saved posts are always kept private, "
 "even to the post's author."
 msgstr ""
-"Публикации, добавленные в закладки, будут показаны здесь. Другие "
-"пользователи (включая автора публикации) не будут знать о добавлении "
-"публикации в закладки."
+"Здесь будут показаны сохранённые публикации. Другие пользователи, включая "
+"автора публикации, не узнают о её сохранении."
 
 #: qml/Main.qml:464
 #, kde-format
@@ -2204,12 +2197,10 @@ msgid "Conversations"
 msgstr "Чаты"
 
 #: qml/Main.qml:657
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Scheduled Posts"
+#, kde-format
 msgctxt "@action:button This account's saved/bookmarked posts"
 msgid "Saved Posts"
-msgstr "Запланированные публикации"
+msgstr "Сохранённые публикации"
 
 #: qml/Main.qml:661
 #, kde-format
@@ -4135,12 +4126,10 @@ msgid "Cannot boost private posts"
 msgstr "Закрытыми записями нельзя поделиться"
 
 #: qml/PostDelegate/PostDelegate.qml:449
-#, fuzzy, kde-format
-#| msgid "%1 boost"
-#| msgid_plural "%1 boosts"
+#, kde-format
 msgctxt "Remove existing boost of a post"
 msgid "Unboost"
-msgstr "%1 републикация"
+msgstr "Отменить републикацию"
 
 #: qml/PostDelegate/PostDelegate.qml:451
 #, kde-format
@@ -4149,11 +4138,10 @@ msgid "Boost"
 msgstr "Поделиться"
 
 #: qml/PostDelegate/PostDelegate.qml:513
-#, fuzzy, kde-format
-#| msgid "Unlisted"
+#, kde-format
 msgctxt "Remove like from a post"
 msgid "Unlike"
-msgstr "Запись не в ленте"
+msgstr "Убрать отметку «Мне нравится»"
 
 #: qml/PostDelegate/PostDelegate.qml:513
 #, kde-format
@@ -4162,19 +4150,16 @@ msgid "Like"
 msgstr "Мне нравится"
 
 #: qml/PostDelegate/PostDelegate.qml:535
-#, fuzzy, kde-format
-#| msgid "Remove bookmark"
+#, kde-format
 msgctxt "Remove post from bookmarks/unsave"
 msgid "Remove from Saved"
-msgstr "Удалить закладку"
+msgstr "Убрать из сохранённых"
 
 #: qml/PostDelegate/PostDelegate.qml:535
-#, fuzzy, kde-format
-#| msgctxt "@action:button Send the same post again"
-#| msgid "Repost"
+#, kde-format
 msgctxt "Save post to bookmarks"
 msgid "Save post"
-msgstr "Отправить ту же публикацию снова"
+msgstr "Сохранить публикацию"
 
 #: qml/PostDelegate/PostDelegate.qml:572
 #, kde-format
@@ -4261,11 +4246,10 @@ msgid "Boost as…"
 msgstr "Поделиться как…"
 
 #: qml/PostDelegate/PostMenu.qml:123
-#, fuzzy, kde-format
-#| msgid "Save Video As…"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Save Post as…"
-msgstr "Сохранить видео как…"
+msgstr "Сохранить публикацию от имени…"
 
 #: qml/PostDelegate/PostMenu.qml:136
 #, kde-format
@@ -5020,32 +5004,29 @@ msgid "Apply"
 msgstr "Применить"
 
 #: qml/Settings/NotificationsPage.qml:33
-#, fuzzy, kde-format
-#| msgid "Enable notifications for this account"
+#, kde-format
 msgid "Send notifications to this device"
-msgstr "Включить уведомления для этой учётной записи"
+msgstr "Отправлять уведомления на это устройство"
 
 #: qml/Settings/NotificationsPage.qml:43
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar Configure Notifications"
-#| msgid "Configure…"
+#, kde-format
 msgctxt "@action:button Configure notification events"
 msgid "Configure Events…"
-msgstr "Настроить…"
+msgstr "Настроить события…"
 
 #: qml/Settings/NotificationsPage.qml:61
 #, kde-format
 msgctxt "@option:check"
 msgid "Send notifications while closed using Push Services"
 msgstr ""
+"Отправлять уведомления через службы push-уведомлений, когда приложение "
+"закрыто"
 
 #: qml/Settings/NotificationsPage.qml:73
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Configure Filters…"
+#, kde-format
 msgctxt "@action:button"
 msgid "Configure Push Services…"
-msgstr "Настроить фильтры…"
+msgstr "Настроить службы push-уведомлений…"
 
 #: qml/Settings/NotificationsPage.qml:81
 #, kde-format
@@ -5971,12 +5952,10 @@ msgid "Global"
 msgstr "Глобальная лента"
 
 #: timeline/maintimelinemodel.cpp:38
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Scheduled Posts"
+#, kde-format
 msgctxt "@title"
 msgid "Saved Posts"
-msgstr "Запланированные публикации"
+msgstr "Сохранённые публикации"
 
 #: timeline/maintimelinemodel.cpp:41
 #, kde-format
@@ -6075,12 +6054,10 @@ msgid "Open Conversations"
 msgstr "Открыть чаты"
 
 #: tokodonapplication.cpp:128
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Open Post"
+#, kde-format
 msgctxt "@action:button This account's saved/bookmarked posts"
 msgid "Open Saved Posts"
-msgstr "Открыть публикацию"
+msgstr "Открыть сохранённые публикации"
 
 #: tokodonapplication.cpp:134
 #, kde-format

@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: tokodon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-24 00:59+0000\n"
-"PO-Revision-Date: 2026-12-19 14:07+0100\n"
+"PO-Revision-Date: 2026-12-24 15:20+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -2103,11 +2103,10 @@ msgid "Boost As…"
 msgstr "Oppeppen als…"
 
 #: qml/Main.qml:164
-#, fuzzy, kde-format
-#| msgid "Save Video As…"
+#, kde-format
 msgctxt "@title"
 msgid "Save Post As…"
-msgstr "Video opslaan als…"
+msgstr "Bericht opslaan als…"
 
 #: qml/Main.qml:166
 #, kde-format
@@ -2121,23 +2120,18 @@ msgid "It seems pretty quiet right now, try posting something!"
 msgstr "Het lijkt nu tamelijk rustig te zijn, probeer iets te posten!"
 
 #: qml/Main.qml:339
-#, fuzzy, kde-format
-#| msgctxt "@info:placeholder"
-#| msgid "No Scheduled Posts"
+#, kde-format
 msgid "No Saved Posts"
-msgstr "Geen geplande berichten"
+msgstr "Geen opgeslagen berichten"
 
 #: qml/Main.qml:340
-#, fuzzy, kde-format
-#| msgid ""
-#| "Bookmark posts and they will show up here. Bookmarks are always kept "
-#| "private, even to the post's author."
+#, kde-format
 msgid ""
 "Save posts and they will show up here. Saved posts are always kept private, "
 "even to the post's author."
 msgstr ""
-"Maak een bladwijzer van posts en ze zullen hier verschijnen. Bladwijzers "
-"worden altijd privé bewaard, zelfs naar de auteur van de post."
+"Sla berichten op en ze zullen hier verschijnen. Opgeslagen berichten worden "
+"altijd privé bewaard, zelfs naar de auteur van het bericht."
 
 #: qml/Main.qml:464
 #, kde-format
@@ -2186,12 +2180,10 @@ msgid "Conversations"
 msgstr "Conversaties"
 
 #: qml/Main.qml:657
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Scheduled Posts"
+#, kde-format
 msgctxt "@action:button This account's saved/bookmarked posts"
 msgid "Saved Posts"
-msgstr "Geplande berichten"
+msgstr "Opgeslagen berichten"
 
 #: qml/Main.qml:661
 #, kde-format
@@ -4106,15 +4098,13 @@ msgstr "Kan direct bericht niet extra laten zien"
 #: qml/PostDelegate/PostDelegate.qml:447
 #, kde-format
 msgid "Cannot boost private posts"
-msgstr "Kan private posts niet extra laten zien"
+msgstr "Kan private berichten niet extra laten zien"
 
 #: qml/PostDelegate/PostDelegate.qml:449
-#, fuzzy, kde-format
-#| msgid "%1 boost"
-#| msgid_plural "%1 boosts"
+#, kde-format
 msgctxt "Remove existing boost of a post"
 msgid "Unboost"
-msgstr "Oppepper"
+msgstr "Niet extra laten zien"
 
 #: qml/PostDelegate/PostDelegate.qml:451
 #, kde-format
@@ -4123,11 +4113,10 @@ msgid "Boost"
 msgstr "Oppepper"
 
 #: qml/PostDelegate/PostDelegate.qml:513
-#, fuzzy, kde-format
-#| msgid "Unlisted"
+#, kde-format
 msgctxt "Remove like from a post"
 msgid "Unlike"
-msgstr "Uit de lijst gehaald"
+msgstr "Haal like weg"
 
 #: qml/PostDelegate/PostDelegate.qml:513
 #, kde-format
@@ -4136,19 +4125,16 @@ msgid "Like"
 msgstr "Is OK"
 
 #: qml/PostDelegate/PostDelegate.qml:535
-#, fuzzy, kde-format
-#| msgid "Remove bookmark"
+#, kde-format
 msgctxt "Remove post from bookmarks/unsave"
 msgid "Remove from Saved"
-msgstr "Bladwijzer verwijderen"
+msgstr "Uit opslag verwijderen"
 
 #: qml/PostDelegate/PostDelegate.qml:535
-#, fuzzy, kde-format
-#| msgctxt "@action:button Send the same post again"
-#| msgid "Repost"
+#, kde-format
 msgctxt "Save post to bookmarks"
 msgid "Save post"
-msgstr "Opnieuw posten"
+msgstr "Bericht opslaan"
 
 #: qml/PostDelegate/PostDelegate.qml:572
 #, kde-format
@@ -4235,11 +4221,10 @@ msgid "Boost as…"
 msgstr "Oppeppen als…"
 
 #: qml/PostDelegate/PostMenu.qml:123
-#, fuzzy, kde-format
-#| msgid "Save Video As…"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Save Post as…"
-msgstr "Video opslaan als…"
+msgstr "Bericht opslaan als…"
 
 #: qml/PostDelegate/PostMenu.qml:136
 #, kde-format
@@ -4991,32 +4976,27 @@ msgid "Apply"
 msgstr "Toepassen"
 
 #: qml/Settings/NotificationsPage.qml:33
-#, fuzzy, kde-format
-#| msgid "Enable notifications for this account"
+#, kde-format
 msgid "Send notifications to this device"
-msgstr "Meldingen voor dit account inschakelen"
+msgstr "Meldingen naar dit apparaat verzenden"
 
 #: qml/Settings/NotificationsPage.qml:43
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar Configure Notifications"
-#| msgid "Configure…"
+#, kde-format
 msgctxt "@action:button Configure notification events"
 msgid "Configure Events…"
-msgstr "Configureren…"
+msgstr "Gebeurtenissen configureren…"
 
 #: qml/Settings/NotificationsPage.qml:61
 #, kde-format
 msgctxt "@option:check"
 msgid "Send notifications while closed using Push Services"
-msgstr ""
+msgstr "Stuur meldingen tijden sluiting met push-services"
 
 #: qml/Settings/NotificationsPage.qml:73
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Configure Filters…"
+#, kde-format
 msgctxt "@action:button"
 msgid "Configure Push Services…"
-msgstr "Filters configureren…"
+msgstr "Push-services configureren…"
 
 #: qml/Settings/NotificationsPage.qml:81
 #, kde-format
@@ -5941,12 +5921,10 @@ msgid "Global"
 msgstr "Globaal"
 
 #: timeline/maintimelinemodel.cpp:38
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Scheduled Posts"
+#, kde-format
 msgctxt "@title"
 msgid "Saved Posts"
-msgstr "Geplande berichten"
+msgstr "Opgeslagen berichten"
 
 #: timeline/maintimelinemodel.cpp:41
 #, kde-format
@@ -6045,12 +6023,10 @@ msgid "Open Conversations"
 msgstr "Conversaties openen"
 
 #: tokodonapplication.cpp:128
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Open Post"
+#, kde-format
 msgctxt "@action:button This account's saved/bookmarked posts"
 msgid "Open Saved Posts"
-msgstr "Bericht openen"
+msgstr "Opgeslagen berichten openen"
 
 #: tokodonapplication.cpp:134
 #, kde-format

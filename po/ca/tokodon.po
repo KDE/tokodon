@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: tokodon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-24 00:59+0000\n"
-"PO-Revision-Date: 2026-12-19 11:32+0100\n"
+"PO-Revision-Date: 2026-12-24 10:39+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Accelerator-Marker: &\n"
-"X-Generator: Lokalize 26.12.0\n"
+"X-Generator: Lokalize 25.04.0\n"
 
 #: account/abstractaccount.cpp:50
 #, kde-format
@@ -2113,11 +2113,10 @@ msgid "Boost As…"
 msgstr "Impulsa com a…"
 
 #: qml/Main.qml:164
-#, fuzzy, kde-format
-#| msgid "Save Video As…"
+#, kde-format
 msgctxt "@title"
 msgid "Save Post As…"
-msgstr "Desa el vídeo com a…"
+msgstr "Desa la publicació com a…"
 
 #: qml/Main.qml:166
 #, kde-format
@@ -2131,23 +2130,18 @@ msgid "It seems pretty quiet right now, try posting something!"
 msgstr "Sembla bastant tranquil ara mateix, intenteu publicar alguna cosa!"
 
 #: qml/Main.qml:339
-#, fuzzy, kde-format
-#| msgctxt "@info:placeholder"
-#| msgid "No Scheduled Posts"
+#, kde-format
 msgid "No Saved Posts"
-msgstr "Sense publicacions planificades"
+msgstr "Sense publicacions desades"
 
 #: qml/Main.qml:340
-#, fuzzy, kde-format
-#| msgid ""
-#| "Bookmark posts and they will show up here. Bookmarks are always kept "
-#| "private, even to the post's author."
+#, kde-format
 msgid ""
 "Save posts and they will show up here. Saved posts are always kept private, "
 "even to the post's author."
 msgstr ""
-"Apunteu publicacions i es mostraran aquí. Els punts sempre es mantenen "
-"privats, fins i tot a l'autor de la publicació."
+"Desa les publicacions i es mostraran aquí. Les publicacions desades sempre "
+"es mantenen privades, fins i tot a l'autor de la publicació."
 
 #: qml/Main.qml:464
 #, kde-format
@@ -2196,12 +2190,10 @@ msgid "Conversations"
 msgstr "Converses"
 
 #: qml/Main.qml:657
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Scheduled Posts"
+#, kde-format
 msgctxt "@action:button This account's saved/bookmarked posts"
 msgid "Saved Posts"
-msgstr "Publicacions planificades"
+msgstr "Publicacions desades"
 
 #: qml/Main.qml:661
 #, kde-format
@@ -4119,12 +4111,10 @@ msgid "Cannot boost private posts"
 msgstr "No es poden impulsar les publicacions privades"
 
 #: qml/PostDelegate/PostDelegate.qml:449
-#, fuzzy, kde-format
-#| msgid "%1 boost"
-#| msgid_plural "%1 boosts"
+#, kde-format
 msgctxt "Remove existing boost of a post"
 msgid "Unboost"
-msgstr "%1 impuls"
+msgstr "Retira l'impuls"
 
 #: qml/PostDelegate/PostDelegate.qml:451
 #, kde-format
@@ -4133,11 +4123,10 @@ msgid "Boost"
 msgstr "Impulsa"
 
 #: qml/PostDelegate/PostDelegate.qml:513
-#, fuzzy, kde-format
-#| msgid "Unlisted"
+#, kde-format
 msgctxt "Remove like from a post"
 msgid "Unlike"
-msgstr "No llistat"
+msgstr "Retira el m'agrada"
 
 #: qml/PostDelegate/PostDelegate.qml:513
 #, kde-format
@@ -4146,19 +4135,16 @@ msgid "Like"
 msgstr "M'agrada"
 
 #: qml/PostDelegate/PostDelegate.qml:535
-#, fuzzy, kde-format
-#| msgid "Remove bookmark"
+#, kde-format
 msgctxt "Remove post from bookmarks/unsave"
 msgid "Remove from Saved"
-msgstr "Elimina el punt"
+msgstr "Elimina de les desades"
 
 #: qml/PostDelegate/PostDelegate.qml:535
-#, fuzzy, kde-format
-#| msgctxt "@action:button Send the same post again"
-#| msgid "Repost"
+#, kde-format
 msgctxt "Save post to bookmarks"
 msgid "Save post"
-msgstr "Torna a enviar la publicació"
+msgstr "Desa la publicació"
 
 #: qml/PostDelegate/PostDelegate.qml:572
 #, kde-format
@@ -4246,11 +4232,10 @@ msgid "Boost as…"
 msgstr "Impulsa com a…"
 
 #: qml/PostDelegate/PostMenu.qml:123
-#, fuzzy, kde-format
-#| msgid "Save Video As…"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Save Post as…"
-msgstr "Desa el vídeo com a…"
+msgstr "Desa la publicació com a…"
 
 #: qml/PostDelegate/PostMenu.qml:136
 #, kde-format
@@ -5004,32 +4989,29 @@ msgid "Apply"
 msgstr "Aplica"
 
 #: qml/Settings/NotificationsPage.qml:33
-#, fuzzy, kde-format
-#| msgid "Enable notifications for this account"
+#, kde-format
 msgid "Send notifications to this device"
-msgstr "Activa les notificacions per a aquest compte"
+msgstr "Envia les notificacions a aquest dispositiu"
 
 #: qml/Settings/NotificationsPage.qml:43
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar Configure Notifications"
-#| msgid "Configure…"
+#, kde-format
 msgctxt "@action:button Configure notification events"
 msgid "Configure Events…"
-msgstr "Configura…"
+msgstr "Configura els esdeveniments…"
 
 #: qml/Settings/NotificationsPage.qml:61
 #, kde-format
 msgctxt "@option:check"
 msgid "Send notifications while closed using Push Services"
 msgstr ""
+"Envia notificacions mentre l'ús de serveis de notificacions automàtiques "
+"està tancat"
 
 #: qml/Settings/NotificationsPage.qml:73
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Configure Filters…"
+#, kde-format
 msgctxt "@action:button"
 msgid "Configure Push Services…"
-msgstr "Configura els filtres…"
+msgstr "Configura els serveis de notificació automàtica…"
 
 #: qml/Settings/NotificationsPage.qml:81
 #, kde-format
@@ -5948,12 +5930,10 @@ msgid "Global"
 msgstr "Global"
 
 #: timeline/maintimelinemodel.cpp:38
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Scheduled Posts"
+#, kde-format
 msgctxt "@title"
 msgid "Saved Posts"
-msgstr "Publicacions planificades"
+msgstr "Publicacions desades"
 
 #: timeline/maintimelinemodel.cpp:41
 #, kde-format
@@ -6052,12 +6032,10 @@ msgid "Open Conversations"
 msgstr "Obre les converses"
 
 #: tokodonapplication.cpp:128
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Open Post"
+#, kde-format
 msgctxt "@action:button This account's saved/bookmarked posts"
 msgid "Open Saved Posts"
-msgstr "Obre la publicació"
+msgstr "Obre les publicacions desades"
 
 #: tokodonapplication.cpp:134
 #, kde-format
