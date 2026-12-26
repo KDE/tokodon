@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: tokodon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-24 00:59+0000\n"
-"PO-Revision-Date: 2026-12-19 10:01+0200\n"
+"PO-Revision-Date: 2026-12-25 14:30+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -2118,11 +2118,10 @@ msgid "Boost As…"
 msgstr "Підсилити як…"
 
 #: qml/Main.qml:164
-#, fuzzy, kde-format
-#| msgid "Save Video As…"
+#, kde-format
 msgctxt "@title"
 msgid "Save Post As…"
-msgstr "Зберегти відео як…"
+msgstr "Зберегти допис як…"
 
 #: qml/Main.qml:166
 #, kde-format
@@ -2136,22 +2135,17 @@ msgid "It seems pretty quiet right now, try posting something!"
 msgstr "Зараз усе доволі тихо... Спробуйте додати якийсь допис!"
 
 #: qml/Main.qml:339
-#, fuzzy, kde-format
-#| msgctxt "@info:placeholder"
-#| msgid "No Scheduled Posts"
+#, kde-format
 msgid "No Saved Posts"
-msgstr "Немає запланованих дописів"
+msgstr "Немає збережених дописів"
 
 #: qml/Main.qml:340
-#, fuzzy, kde-format
-#| msgid ""
-#| "Bookmark posts and they will show up here. Bookmarks are always kept "
-#| "private, even to the post's author."
+#, kde-format
 msgid ""
 "Save posts and they will show up here. Saved posts are always kept private, "
 "even to the post's author."
 msgstr ""
-"Створіть для допису закладку, і цей допис буде показано тут. Закладки завжди "
+"Збережіть допис, і цей допис буде показано тут. Збережені дописи завжди "
 "лишаються конфіденційними, їх не буде показано навіть автору допису."
 
 #: qml/Main.qml:464
@@ -2201,12 +2195,10 @@ msgid "Conversations"
 msgstr "Спілкування"
 
 #: qml/Main.qml:657
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Scheduled Posts"
+#, kde-format
 msgctxt "@action:button This account's saved/bookmarked posts"
 msgid "Saved Posts"
-msgstr "Заплановані дописи"
+msgstr "Збережені дописи"
 
 #: qml/Main.qml:661
 #, kde-format
@@ -4133,12 +4125,10 @@ msgid "Cannot boost private posts"
 msgstr "Не можна підсилювати приватні дописи"
 
 #: qml/PostDelegate/PostDelegate.qml:449
-#, fuzzy, kde-format
-#| msgid "%1 boost"
-#| msgid_plural "%1 boosts"
+#, kde-format
 msgctxt "Remove existing boost of a post"
 msgid "Unboost"
-msgstr "%1 підсилення"
+msgstr "Скасувати підсилення"
 
 #: qml/PostDelegate/PostDelegate.qml:451
 #, kde-format
@@ -4147,11 +4137,10 @@ msgid "Boost"
 msgstr "Підсилення"
 
 #: qml/PostDelegate/PostDelegate.qml:513
-#, fuzzy, kde-format
-#| msgid "Unlisted"
+#, kde-format
 msgctxt "Remove like from a post"
 msgid "Unlike"
-msgstr "Незареєстрований"
+msgstr "Скасувати уподобання"
 
 #: qml/PostDelegate/PostDelegate.qml:513
 #, kde-format
@@ -4160,19 +4149,16 @@ msgid "Like"
 msgstr "Подобається"
 
 #: qml/PostDelegate/PostDelegate.qml:535
-#, fuzzy, kde-format
-#| msgid "Remove bookmark"
+#, kde-format
 msgctxt "Remove post from bookmarks/unsave"
 msgid "Remove from Saved"
-msgstr "Вилучити закладку"
+msgstr "Вилучити зі збережених"
 
 #: qml/PostDelegate/PostDelegate.qml:535
-#, fuzzy, kde-format
-#| msgctxt "@action:button Send the same post again"
-#| msgid "Repost"
+#, kde-format
 msgctxt "Save post to bookmarks"
 msgid "Save post"
-msgstr "Репост"
+msgstr "Зберегти допис"
 
 #: qml/PostDelegate/PostDelegate.qml:572
 #, kde-format
@@ -4259,11 +4245,10 @@ msgid "Boost as…"
 msgstr "Підсилити як…"
 
 #: qml/PostDelegate/PostMenu.qml:123
-#, fuzzy, kde-format
-#| msgid "Save Video As…"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Save Post as…"
-msgstr "Зберегти відео як…"
+msgstr "Зберегти допис як…"
 
 #: qml/PostDelegate/PostMenu.qml:136
 #, kde-format
@@ -5018,32 +5003,28 @@ msgid "Apply"
 msgstr "Застосувати"
 
 #: qml/Settings/NotificationsPage.qml:33
-#, fuzzy, kde-format
-#| msgid "Enable notifications for this account"
+#, kde-format
 msgid "Send notifications to this device"
-msgstr "Увімкнути сповіщення для цього облікового запису"
+msgstr "Надсилати сповіщення на цей пристрій"
 
 #: qml/Settings/NotificationsPage.qml:43
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar Configure Notifications"
-#| msgid "Configure…"
+#, kde-format
 msgctxt "@action:button Configure notification events"
 msgid "Configure Events…"
-msgstr "Налаштувати…"
+msgstr "Налаштувати події…"
 
 #: qml/Settings/NotificationsPage.qml:61
 #, kde-format
 msgctxt "@option:check"
 msgid "Send notifications while closed using Push Services"
 msgstr ""
+"Надсилати сповіщення при закритій програмі за допомогою служб надсилання"
 
 #: qml/Settings/NotificationsPage.qml:73
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Configure Filters…"
+#, kde-format
 msgctxt "@action:button"
 msgid "Configure Push Services…"
-msgstr "Налаштувати фільтри…"
+msgstr "Налаштувати служби надсилання…"
 
 #: qml/Settings/NotificationsPage.qml:81
 #, kde-format
@@ -5970,12 +5951,10 @@ msgid "Global"
 msgstr "Світовий"
 
 #: timeline/maintimelinemodel.cpp:38
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Scheduled Posts"
+#, kde-format
 msgctxt "@title"
 msgid "Saved Posts"
-msgstr "Заплановані дописи"
+msgstr "Збережені дописи"
 
 #: timeline/maintimelinemodel.cpp:41
 #, kde-format
@@ -6074,12 +6053,10 @@ msgid "Open Conversations"
 msgstr "Відкрити спілкування"
 
 #: tokodonapplication.cpp:128
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Open Post"
+#, kde-format
 msgctxt "@action:button This account's saved/bookmarked posts"
 msgid "Open Saved Posts"
-msgstr "Відкрити допис"
+msgstr "Відкрити збережений допис"
 
 #: tokodonapplication.cpp:134
 #, kde-format
