@@ -3,13 +3,14 @@
 #
 # SPDX-FileCopyrightText: 2023-2026 Toms Trasūns <toms.trasuns@posteo.net>
 # Māris Nartišs <maris.kde@gmail.com>, 2024.
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: tokodon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-24 00:59+0000\n"
-"PO-Revision-Date: 2026-10-19 15:25+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -17,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 26.08.1\n"
+"X-Generator: Poedit 3.10\n"
 
 #: account/abstractaccount.cpp:50
 #, kde-format
@@ -186,23 +187,23 @@ msgstr "%1 publicēja jaunu ierakstu"
 #: qml/Notifications/UserInteractionLabel.qml:85
 #, kde-format
 msgid "%1 boosted your post"
-msgstr "%1 pastiprināja tavu ierakstu"
+msgstr "%1 pastiprināja jūsu ierakstu"
 
 #: account/notificationhandler.cpp:104 qml/Notifications/FollowDelegate.qml:84
 #, kde-format
 msgid "%1 followed you"
-msgstr "%1 sāka tev sekot"
+msgstr "%1 sāka jums sekot"
 
 #: account/notificationhandler.cpp:112 qml/Notifications/FollowDelegate.qml:82
 #, kde-format
 msgid "%1 requested to follow you"
-msgstr "%1 pieprasīja tev sekot"
+msgstr "%1 lūdz atļauju jums sekot"
 
 #: account/notificationhandler.cpp:120
 #: qml/Notifications/UserInteractionLabel.qml:89
 #, kde-format
 msgid "%1 favorited your post"
-msgstr "%1 pielika zvaigznīti tavam ierakstam"
+msgstr "%1 atzīmēja jūsu ierakstu ar „Patīk“"
 
 #: account/notificationhandler.cpp:128
 #, kde-format
@@ -234,7 +235,7 @@ msgstr ""
 #: qml/Notifications/UserInteractionLabel.qml:97
 #, kde-format
 msgid "%1 quoted your post"
-msgstr "%1 citēja tavu ierakstu"
+msgstr "%1 citēja jūsu ierakstu"
 
 #: account/notificationhandler.cpp:164
 #, kde-format
@@ -255,7 +256,7 @@ msgstr "Jauns paziņojums"
 #: account/notificationhandler.cpp:176
 #, kde-format
 msgid "You received a new notification."
-msgstr "Jūs saņēmāt jaunu paziņojumus."
+msgstr "Jūs saņēmāt jaunu paziņojumu."
 
 #: account/notificationhandler.cpp:190
 #, kde-kuit-format
@@ -273,8 +274,8 @@ msgid ""
 "The moderators of your server has limited this user, view this in Tokodon to "
 "see their profile."
 msgstr ""
-"Jūsu servera moderators ir ierobežojis šo lietotāju, apskatiet to „Tokodon“ "
-"programmā, lai redzētu profilu."
+"Jūsu servera moderators ir ierobežojis šo lietotāju, apskatiet to lietotnē "
+"„Tokodon“, lai redzētu profilu."
 
 #: account/notificationhandler.cpp:205
 #, kde-format
@@ -322,7 +323,7 @@ msgstr "Ieplānotie ieraksti"
 #, kde-format
 msgctxt "@title"
 msgid "Follow Requests"
-msgstr "Sekošanas lūgums"
+msgstr "Sekošanas lūgumi"
 
 #: account/socialgraphmodel.cpp:35
 #, kde-format
@@ -359,18 +360,18 @@ msgstr "Izceltie lietotāji"
 msgctxt "@title"
 msgid "%1 favorite"
 msgid_plural "%1 favorites"
-msgstr[0] "%1 zvaigznīte"
-msgstr[1] "%1 zvaigznītes"
-msgstr[2] "%1 zvaigznīšu"
+msgstr[0] "%1 atzīme „Patīk“"
+msgstr[1] "%1 atzīmes „Patīk“"
+msgstr[2] "%1 atzīmju „Patīk“"
 
 #: account/socialgraphmodel.cpp:53
 #, kde-format
 msgctxt "@title"
 msgid "%1 boost"
 msgid_plural "%1 boosts"
-msgstr[0] "%1 pastiprināts"
-msgstr[1] "%1 pastiprināti"
-msgstr[2] "%1 pastiprinātu"
+msgstr[0] "%1 pastiprinājums"
+msgstr[1] "%1 pastiprinājumi"
+msgstr[2] "%1 pastiprinājumu"
 
 #: account/socialgraphmodel.cpp:56
 #, kde-format
@@ -403,7 +404,7 @@ msgstr "Nav sekotāju"
 #: account/socialgraphmodel.cpp:76
 #, kde-format
 msgid "No Followed Users"
-msgstr "Nav lietotāju, kas seko"
+msgstr "Nav lietotāju, kuriem sekojat"
 
 #: account/socialgraphmodel.cpp:79
 #, kde-format
@@ -423,7 +424,7 @@ msgstr "Nav izcelto lietotāju"
 #: account/socialgraphmodel.cpp:88
 #, kde-format
 msgid "No Users Favorited This Post"
-msgstr "Šim ierakstam neviens lietotājs nav pielicis zvaigznīti"
+msgstr "Šo ierakstu neviens lietotājs nav atzīmējis ar „Patīk“"
 
 #: account/socialgraphmodel.cpp:91
 #, kde-format
@@ -462,7 +463,8 @@ msgstr ""
 msgctxt "@info:placeholder"
 msgid ""
 "This user isn't following anyone, or has chosen to hide this information."
-msgstr "Šis lietotājs nevienam neseko vai ir izvēlējies šo informāciju nerādīt"
+msgstr ""
+"Šis lietotājs nevienam neseko vai ir izvēlējies šo informāciju nerādīt."
 
 #: account/socialgraphmodel.cpp:114
 #, kde-format
@@ -485,7 +487,7 @@ msgstr "Varat lietotājus, kuri jums patīk, izcelt un parādīt savā profilā.
 #, kde-format
 msgid "No one has favorited this post yet. Maybe you'll be the first?"
 msgstr ""
-"Šim ierakstam neviens vēl nav pielicis zvaigznīti. Varbūt to izdarīsiet jūs?"
+"Šo ierakstu vēl neviens nav atzīmējis ar „Patīk“. Varbūt to izdarīsiet jūs?"
 
 #: account/socialgraphmodel.cpp:126
 #, kde-format
@@ -539,7 +541,7 @@ msgstr "Neizdevās kontam noņemt klusumu"
 #: admin/accounttoolmodel.cpp:303
 #, kde-format
 msgid "Could not unsuspend the account"
-msgstr "Neizdevās apturēt konta darbību"
+msgstr "Neizdevās atjaunot konta darbību"
 
 #: admin/accounttoolmodel.cpp:304
 #, kde-format
@@ -591,7 +593,7 @@ msgstr "Nav uzliktu ierobežojumu"
 #: admin/federationtoolmodel.cpp:164 admin/iprulestoolmodel.cpp:127
 #, kde-format
 msgid "Error occurred when making a PUT request to update the domain block."
-msgstr "Kļūda, PUT pieprasījuma laikā, lai atjauninātu domēna bloķēšanu."
+msgstr "Kļūda, veicot PUT pieprasījumu domēna bloķējuma atjaunināšanai."
 
 #: admin/reporttoolmodel.cpp:198
 #, kde-format
@@ -652,7 +654,7 @@ msgstr "Saraksta biedri"
 #: editor/listeditorbackend.cpp:121
 #, kde-format
 msgid "Any followed users"
-msgstr "Jebkuri ieraksti, kuriem seko"
+msgstr "Jebkuri lietotāji, kuriem sekojat"
 
 #: editor/polltimemodel.cpp:14
 #, kde-format
@@ -838,7 +840,7 @@ msgstr "Rādīt kvadrātkodu uz šo kontu"
 #: qml/AccountHeader.qml:405
 #, kde-format
 msgid "Mention…"
-msgstr "Pieminējumi…"
+msgstr "Pieminēt…"
 
 #: qml/AccountHeader.qml:411
 #, kde-format
@@ -905,25 +907,21 @@ msgstr "Konta redaktors"
 #, kde-format
 msgctxt "@action:inmenu View this account's liked posts"
 msgid "Likes"
-msgstr ""
+msgstr "Patīk"
 
 #: qml/AccountHeader.qml:516
-#, fuzzy, kde-format
-#| msgid "No Lists"
+#, kde-format
 msgid "No Likes"
-msgstr "Nav sarakstu"
+msgstr "Nav atzīmju „Patīk“"
 
 #: qml/AccountHeader.qml:517
-#, fuzzy, kde-format
-#| msgid ""
-#| "Posts that you favorite will show up here. If you appreciate someone's "
-#| "post, favorite it!"
+#, kde-format
 msgid ""
 "Posts that you like will show up here. If you appreciate someone's post, "
 "favorite it!"
 msgstr ""
-"Te būs redzami ieraksti, kuriem pielikāt zvaigznīti. Ja jums patīk kāds "
-"ieraksts, pielieciet tam zvaigznīti!"
+"Te būs redzami ieraksti, kas jums patīk. Ja jums patīk kāds ieraksts, "
+"atzīmējiet to ar „Patīk“!"
 
 #: qml/AccountHeader.qml:523
 #, kde-format
@@ -969,7 +967,7 @@ msgstr "Šīs saites īpašnieku pārbaudīja %1"
 #, kde-format
 msgctxt "@label:textfield"
 msgid "Private Note:"
-msgstr "Privāts komentārs:"
+msgstr "Privāta piezīme:"
 
 #: qml/AccountHeader.qml:756
 #, kde-format
@@ -1047,24 +1045,19 @@ msgstr[1] "<b>%1</b> sekotāji"
 msgstr[2] "<b>%1</b> sekotāju"
 
 #: qml/AccountHeader.qml:1024
-#, fuzzy, kde-format
-#| msgid "Posts"
+#, kde-format
 msgctxt "@item:inmenu Filter for posts only"
 msgid "Posts"
 msgstr "Ieraksti"
 
 #: qml/AccountHeader.qml:1028
-#, fuzzy, kde-format
-#| msgctxt "@item:inmenu Profile Post Filter"
-#| msgid "Posts && Replies"
+#, kde-format
 msgctxt "@item:inmenu Filter for posts and replies"
 msgid "Posts & Replies"
 msgstr "Ieraksti un atbildes"
 
 #: qml/AccountHeader.qml:1033
-#, fuzzy, kde-format
-#| msgctxt "@item:inmenu Profile Post Filter"
-#| msgid "Media"
+#, kde-format
 msgctxt "@item:inmenu Filter for media only"
 msgid "Media"
 msgstr "Multivide"
@@ -1096,7 +1089,7 @@ msgstr "Nav ierakstu"
 #: qml/AccountInfo.qml:137 qml/FollowingPage.qml:165
 #, kde-format
 msgid "This user hasn't posted anything yet."
-msgstr "Šis lietotājs vēl neko nav publicējis"
+msgstr "Šis lietotājs vēl neko nav publicējis."
 
 #: qml/AccountInfo.qml:268
 #, kde-format
@@ -1124,7 +1117,7 @@ msgstr "Pievienot kontu"
 #: qml/AccountSwitchDialog.qml:60
 #, kde-format
 msgid "Log in or create a new account"
-msgstr "Ierakstīties vai izveidot jaunu kontu"
+msgstr "Pierakstīties vai izveidot jaunu kontu"
 
 #: qml/AccountSwitchDialog.qml:160 qml/Settings/AccountsPage.qml:83
 #, kde-format
@@ -1132,18 +1125,18 @@ msgctxt "@info:tooltip"
 msgid ""
 "This account has an issue and can't login, switch to it for more details."
 msgstr ""
-"Ar šo kontu ir problēmas un tajā neizdodas ierakstīties, pārslēdzieties uz "
+"Ar šo kontu ir problēmas un tajā neizdodas pierakstīties. Pārslēdzieties uz "
 "to, lai iegūtu vairāk informācijas."
 
 #: qml/Android/ShareAction.qml:18 qml/ShareAction.qml:22
 #, kde-format
 msgid "Share"
-msgstr "Dalīties"
+msgstr "Kopīgot"
 
 #: qml/Android/ShareAction.qml:19 qml/ShareAction.qml:23
 #, kde-format
 msgid "Share the selected media"
-msgstr "Dalīties ar atlasīto multividi"
+msgstr "Kopīgot atlasīto multividi"
 
 #: qml/AnnouncementsPage.qml:21
 #, kde-format
@@ -1155,13 +1148,13 @@ msgstr "Servera paziņojumi"
 #, kde-format
 msgctxt "@label An announcement was published on a date"
 msgid "Announcement on %1"
-msgstr "Paziņojums par %1"
+msgstr "Paziņojums %1"
 
 #: qml/AnnouncementsPage.qml:138
 #, kde-format
 msgctxt "@label"
 msgid "No Announcements"
-msgstr "Nav paziņojumu"
+msgstr "Nav servera paziņojumu"
 
 #: qml/AnnouncementsPage.qml:139
 #, kde-format
@@ -1207,13 +1200,13 @@ msgstr "Nav kolekciju"
 #, kde-format
 msgid ""
 "Collections allow you to categorize accounts you want other people to follow."
-msgstr "Kolekcijas ļauj ieviest kārtība starp profiliem, kuriem iesakāt sekot."
+msgstr "Kolekcijas ļauj sakārtot kontus, kuriem iesakāt sekot citiem."
 
 #: qml/Components/BoostAltTextReminderDialog.qml:18
 #, kde-format
 msgctxt "@title"
 msgid "Boost Alt Text Reminder"
-msgstr "Pastiprināt alternatīvā teksta atgādinājumu"
+msgstr "Alternatīvā teksta atgādinājums pastiprināšanai"
 
 #: qml/Components/BoostAltTextReminderDialog.qml:22
 #, kde-format
@@ -1473,13 +1466,13 @@ msgstr "Ekskluzīvs"
 #: qml/EditListPage.qml:85
 #, kde-format
 msgid "Posts in an exclusive list are excluded from the Home timeline."
-msgstr "Ieraksti ekskluzīvajā sarakstā netiek parādīt Mājas laika joslā."
+msgstr "Ieraksti ekskluzīvajā sarakstā netiek rādīti mājas laika joslā."
 
 #: qml/EditListPage.qml:91
 #, kde-format
 msgctxt "@label If the list is favorited"
 msgid "Favorite"
-msgstr "Ar zvaigznīti"
+msgstr "Izlasē"
 
 #: qml/EditListPage.qml:92
 #, kde-format
@@ -1690,7 +1683,7 @@ msgstr ""
 "„Tokodon“ var parādīt dažādu aktivitāšu paziņojumus, piemēram, cilvēkiem "
 "pastiprinot vai atbildot uz ierakstu.\n"
 "\n"
-"Parādītie paziņojumu veidi var tikt pielāgoti pēc ierakstīšanās."
+"Parādītie paziņojumu veidi var tikt pielāgoti pēc pierakstīšanās."
 
 #: qml/InitialSetup/SetupNotifications.qml:32
 #, kde-format
@@ -1707,7 +1700,7 @@ msgstr "Turpināt"
 #, kde-format
 msgctxt "@title:window"
 msgid "Password Service"
-msgstr "Paroles serviss"
+msgstr "Paroļu pakalpojums"
 
 #: qml/InitialSetup/SetupPassword.qml:25
 #, kde-format
@@ -1719,14 +1712,14 @@ msgid ""
 "\n"
 "After you installed the service, make sure it's running and restart Tokodon."
 msgstr ""
-"„Tokodon“ ir nepieciešams palaists paroles serviss, lai saglabātu sensitīvu "
-"personas informāciju.\n"
+"„Tokodon“ ir nepieciešams palaists paroļu pakalpojums, lai saglabātu "
+"sensitīvu personas informāciju.\n"
 "\n"
 "„Tokodon“ var lietot „KWallet“, GNOME atslēgu saišķi vai jebkuru citu ar "
-"„libsecret“ saderīgu servicu.\n"
+"„libsecret“ saderīgu pakalpojumu.\n"
 "\n"
-"Pēc servisa instalēšanas pārliecinieties, ka tas darbojas un pārstartējiet "
-"„Tokodon“."
+"Pēc pakalpojuma instalēšanas pārliecinieties, ka tas darbojas, un "
+"pārstartējiet „Tokodon“."
 
 #: qml/InitialSetup/SetupPassword.qml:30
 #, kde-format
@@ -1737,12 +1730,12 @@ msgstr "Iziet no „Tokodon“"
 #, kde-format
 msgctxt "@title:window"
 msgid "Welcome"
-msgstr "Laipni lūgti"
+msgstr "Laipni lūdzam"
 
 #: qml/InitialSetup/SetupWelcome.qml:32
 #, kde-format
 msgid "Welcome to Tokodon"
-msgstr "Laipni lūgti programmā „Tokodon“"
+msgstr "Laipni lūdzam lietotnē „Tokodon“"
 
 #: qml/InitialSetup/SetupWelcome.qml:38
 #, kde-format
@@ -1762,11 +1755,10 @@ msgid "Close"
 msgstr "Aizvērt"
 
 #: qml/LanguageSelector.qml:82
-#, fuzzy, kde-format
-#| msgid "Search for user…"
+#, kde-format
 msgctxt "@info:placeholder"
 msgid "Search for a language…"
-msgstr "Meklēt lietotāju…"
+msgstr "Meklēt valodu…"
 
 #: qml/ListsPage.qml:26
 #, kde-format
@@ -1788,7 +1780,7 @@ msgstr "Nav sarakstu"
 #: qml/ListsPage.qml:81
 #, kde-format
 msgid "Lists allow you to categorize who you're following."
-msgstr "Saraksti ļauj ieviest kārtība starp profiliem, kam sekojat."
+msgstr "Saraksti ļauj sakārtot profilus, kuriem sekojat."
 
 #: qml/ListTimelinePage.qml:21 qml/Main.qml:292
 #, kde-format
@@ -1801,7 +1793,8 @@ msgid ""
 "There are no posts from the users in your list. Only new posts will appear "
 "in a list."
 msgstr ""
-"Nav ierakstu no lietotājiem sarakstā. Sarakstā būs redzami jauni ieraksti."
+"Nav ierakstu no lietotājiem sarakstā. Sarakstā parādīsies tikai jauni "
+"ieraksti."
 
 #: qml/ListTimelinePage.qml:27
 #, kde-format
@@ -1818,7 +1811,7 @@ msgstr "Pilnvarojums"
 #: qml/LoginFlow/BaseAuthorization.qml:78
 #, kde-format
 msgid "To continue, you must authorize Tokodon to access your account."
-msgstr "Lai turpinātu, autorizējieties „Tokodon“ un piekļūstiet savam kontam."
+msgstr "Lai turpinātu, atļaujiet „Tokodon“ piekļūt jūsu kontam."
 
 #: qml/LoginFlow/BaseAuthorization.qml:83
 #, kde-format
@@ -1844,7 +1837,7 @@ msgstr "Izmantot autorizācijas kodu"
 #, kde-format
 msgid "Use this login method if the above link does not work."
 msgstr ""
-"Izmantojiet šo ierakstīšanās metodi, ja augstāk norādītā saite nedarbojas."
+"Izmantojiet šo pierakstīšanās metodi, ja augstāk norādītā saite nedarbojas."
 
 #: qml/LoginFlow/CodeAuthorization.qml:27
 #, kde-format
@@ -1855,12 +1848,12 @@ msgstr "Ievadiet autorizācijas kodu:"
 #, kde-format
 msgctxt "@title:window"
 msgid "Login Issue"
-msgstr "Problēmas ar ierakstīšanos"
+msgstr "Problēmas ar pierakstīšanos"
 
 #: qml/LoginFlow/LoginIssuePage.qml:28
 #, kde-format
 msgid "There was an issue logging into %1:<br><b>%2</b>"
-msgstr "Ir radusies kļūda, ierakstoties „%1“:<br><b>%2</b>"
+msgstr "Ir radusies kļūda, pierakstoties „%1“:<br><b>%2</b>"
 
 #: qml/LoginFlow/LoginIssuePage.qml:40
 #, kde-format
@@ -1870,10 +1863,10 @@ msgid ""
 "\n"
 "You can attempt to log in again with the button below, or restart Tokodon."
 msgstr ""
-"Pārbaudiet, vai ir palaists paroļu serviss. Ja ir citas ierakstīšanās "
-"problēmas, varat mēģināt ierakstīties servera tīmekļa vietnē.\n"
+"Pārbaudiet, vai ir palaists paroļu pakalpojums. Ja ir citas pierakstīšanās "
+"problēmas, varat mēģināt pierakstīties servera tīmekļa vietnē.\n"
 "\n"
-"Varat mēģināt ierakstīties atkal, nospiežot zemāk esošo pogu, vai "
+"Varat mēģināt pierakstīties atkal, nospiežot zemāk esošo pogu, vai "
 "pārstartējiet „Tokodon“."
 
 #: qml/LoginFlow/LoginIssuePage.qml:48
@@ -1884,7 +1877,7 @@ msgstr "Apmeklēt tīmekļa vietni"
 #: qml/LoginFlow/LoginIssuePage.qml:55
 #, kde-format
 msgid "Re-Attempt Log In"
-msgstr "Mēģināt ierakstīties vēlreiz"
+msgstr "Mēģināt pierakstīties vēlreiz"
 
 #: qml/LoginFlow/LoginIssuePage.qml:65 qml/Settings/AccountPage.qml:43
 #, kde-format
@@ -2063,7 +2056,7 @@ msgstr "Reģistrēties"
 #, kde-format
 msgctxt "@action:button Use an existing Mastodon account"
 msgid "Login"
-msgstr "Ierakstīties"
+msgstr "Pierakstīties"
 
 #: qml/LoginFlow/WelcomePage.qml:100
 #, kde-format
@@ -2102,12 +2095,10 @@ msgid "Reply As…"
 msgstr "Atbildēt kā…"
 
 #: qml/Main.qml:160
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "Open As…"
+#, kde-format
 msgctxt "@title"
 msgid "Like As…"
-msgstr "Atvērt kā…"
+msgstr "Atzīmēt ar „Patīk“ kā…"
 
 #: qml/Main.qml:162
 #, kde-format
@@ -2116,11 +2107,10 @@ msgid "Boost As…"
 msgstr "Pastiprināt kā…"
 
 #: qml/Main.qml:164
-#, fuzzy, kde-format
-#| msgid "Save Video As…"
+#, kde-format
 msgctxt "@title"
 msgid "Save Post As…"
-msgstr "Saglabāt video kā…"
+msgstr "Saglabāt ierakstu kā…"
 
 #: qml/Main.qml:166
 #, kde-format
@@ -2134,23 +2124,18 @@ msgid "It seems pretty quiet right now, try posting something!"
 msgstr "Te ir diezgan kluss… Mēģiniet kaut ko publicēt!"
 
 #: qml/Main.qml:339
-#, fuzzy, kde-format
-#| msgctxt "@info:placeholder"
-#| msgid "No Scheduled Posts"
+#, kde-format
 msgid "No Saved Posts"
-msgstr "Ieplānotu ierakstu nav"
+msgstr "Nav saglabātu ierakstu"
 
 #: qml/Main.qml:340
-#, fuzzy, kde-format
-#| msgid ""
-#| "Bookmark posts and they will show up here. Bookmarks are always kept "
-#| "private, even to the post's author."
+#, kde-format
 msgid ""
 "Save posts and they will show up here. Saved posts are always kept private, "
 "even to the post's author."
 msgstr ""
-"Pievienojiet ierakstus grāmatzīmēm, lai tie te parādītos. Grāmatzīmes "
-"vienmēr ir privātas — par ieraksta autoram."
+"Saglabājiet ierakstus, un tie parādīsies šeit. Saglabātie ieraksti vienmēr "
+"ir privāti — par tiem neuzzina pat ieraksta autors."
 
 #: qml/Main.qml:464
 #, kde-format
@@ -2183,15 +2168,14 @@ msgstr "Paziņojumi"
 #, kde-format
 msgctxt "@action:button Follows that require explicit allow/deny"
 msgid "Follow Requests"
-msgstr "Sekošanas lūgums"
+msgstr "Sekošanas lūgumi"
 
 #: qml/Main.qml:649
-#, fuzzy, kde-format
-#| msgid "Public Servers"
+#, kde-format
 msgctxt ""
 "@action:button Feed of public posts from the account's own server or others"
 msgid "Public Feeds"
-msgstr "Publiskie serveri"
+msgstr "Publiskās plūsmas"
 
 #: qml/Main.qml:653
 #, kde-format
@@ -2200,12 +2184,10 @@ msgid "Conversations"
 msgstr "Sarunas"
 
 #: qml/Main.qml:657
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Scheduled Posts"
+#, kde-format
 msgctxt "@action:button This account's saved/bookmarked posts"
 msgid "Saved Posts"
-msgstr "Ieplānotie ieraksti"
+msgstr "Saglabātie ieraksti"
 
 #: qml/Main.qml:661
 #, kde-format
@@ -2339,7 +2321,7 @@ msgstr "Vietējie"
 #, kde-format
 msgctxt "@info:Filter out remote accounts"
 msgid "Remote"
-msgstr "Attālināta"
+msgstr "Attālie"
 
 #: qml/ModerationTools/AccountToolPage.qml:129
 #, kde-format
@@ -2461,14 +2443,14 @@ msgctxt ""
 "@info The counted accounts signup attempts using that email domain within "
 "the last week."
 msgid "Account sign-up attempts in this week"
-msgstr "Konta ierakstīšanās mēģinājumi šonedēļ"
+msgstr "Konta reģistrēšanās mēģinājumi šonedēļ"
 
 #: qml/ModerationTools/EmailBlockToolPage.qml:69
 #, kde-format
 msgctxt ""
 "@info The counted IP signup attempts of that email domain within that day."
 msgid "IP sign-up attempts in this week"
-msgstr "IP ierakstīšanās mēģinājumi šonedēļ"
+msgstr "IP reģistrēšanās mēģinājumi šonedēļ"
 
 #: qml/ModerationTools/EmailBlockToolPage.qml:78
 #, kde-format
@@ -2499,14 +2481,14 @@ msgid ""
 "This can be the domain name that shows up in the e-mail address or the MX "
 "record it uses. They will be checked upon sign-up."
 msgstr ""
-"Šis var būt domēna nosaukums, ka parādās e-pasta adresē vai ko izmanto MX "
-"ieraksts. Tas tiks pārbaudīts ierakstīšanās laikā."
+"Tas var būt domēna nosaukums, kas parādās e-pasta adresē, vai MX ieraksts, "
+"ko tas izmanto. Tie tiks pārbaudīti reģistrēšanās laikā."
 
 #: qml/ModerationTools/EmailBlockToolPage.qml:141
 #, kde-format
 msgctxt "@info"
 msgid "%1 sign-up attempts over the last week"
-msgstr "%1 ierakstīšanās mēģinājumi pēdējās nedēļas laikā"
+msgstr "%1 reģistrēšanās mēģinājumi pēdējās nedēļas laikā"
 
 #: qml/ModerationTools/EmailBlockToolPage.qml:163
 #, kde-format
@@ -2527,7 +2509,7 @@ msgstr "Atļaut federēšanu ar šo domēnu"
 #: qml/ModerationTools/FederationToolPage.qml:43
 #, kde-format
 msgid "Allowed Domain Info"
-msgstr "Atļaut domēna informāciju"
+msgstr "Atļautā domēna informācija"
 
 #: qml/ModerationTools/FederationToolPage.qml:50
 #, kde-format
@@ -2626,8 +2608,8 @@ msgid ""
 "Removes locally stored media files and refuses to download any in the "
 "future. Irrelevant for suspensions"
 msgstr ""
-"Noņem lokāli saglabātās multimediju datnes un noraidīt to lejupielādi "
-"nākotnē. Neietekmē apturēšanu"
+"Noņem lokāli saglabātās multimediju datnes un turpmāk atsakās tās "
+"lejupielādēt. Neietekmē apturēšanu"
 
 #: qml/ModerationTools/FederationToolPage.qml:142
 #: qml/ModerationTools/MainFederationToolPage.qml:112
@@ -2654,8 +2636,8 @@ msgid ""
 "Partially obfuscate the domain name in the list if advertising the list of "
 "domain limitations is enabled"
 msgstr ""
-"Daļēji pieslēpt domēna nosaukumu sarakstā, ja ir ieslēgti domēnu saraksta "
-"reklamēšanas ierobežojumi"
+"Daļēji pieslēpt domēna nosaukumu sarakstā, ja ir ieslēgta domēnu "
+"ierobežojumu saraksta publiskošana"
 
 #: qml/ModerationTools/FederationToolPage.qml:170
 #, kde-format
@@ -2805,25 +2787,25 @@ msgstr "Izvēlēties, kas notiks ar pieprasījumiem no šīs IP adreses"
 #: qml/ModerationTools/MainIpRulePage.qml:133
 #, kde-format
 msgid "Limit sign-ups"
-msgstr "Ierobežot ierakstīšanos"
+msgstr "Ierobežot reģistrēšanos"
 
 #: qml/ModerationTools/IpRulePage.qml:104
 #: qml/ModerationTools/MainIpRulePage.qml:134
 #, kde-format
 msgid "New sign-ups will require your approval"
-msgstr "Jaunas ierakstīšanās pieprasīs Jūsu apstiprinājumu"
+msgstr "Jaunām reģistrācijām būs nepieciešams jūsu apstiprinājums"
 
 #: qml/ModerationTools/IpRulePage.qml:110
 #: qml/ModerationTools/MainIpRulePage.qml:140
 #, kde-format
 msgid "Block sign-ups"
-msgstr "Bloķēt ierakstīšanos"
+msgstr "Bloķēt reģistrēšanos"
 
 #: qml/ModerationTools/IpRulePage.qml:111
 #: qml/ModerationTools/MainIpRulePage.qml:141
 #, kde-format
 msgid "New sign-ups will not be possible"
-msgstr "Jaunas ierakstīšanās nebūs iespējamas"
+msgstr "Jaunas reģistrācijas nebūs iespējamas"
 
 #: qml/ModerationTools/IpRulePage.qml:116
 #: qml/ModerationTools/MainIpRulePage.qml:147
@@ -2842,14 +2824,14 @@ msgstr "Bloķēt pieeju visiem resursiem"
 #, kde-format
 msgctxt "@label"
 msgid "Limit sign-ups"
-msgstr "Ierobežot ierakstīšanos"
+msgstr "Ierobežot reģistrēšanos"
 
 #: qml/ModerationTools/IpRulePage.qml:142
 #: qml/ModerationTools/MainIpRulePage.qml:32
 #, kde-format
 msgctxt "@label"
 msgid "Block sign-ups"
-msgstr "Bloķēt ierakstīšanos"
+msgstr "Bloķēt reģistrēšanos"
 
 #: qml/ModerationTools/IpRulePage.qml:144
 #: qml/ModerationTools/MainIpRulePage.qml:34
@@ -2950,12 +2932,12 @@ msgstr "Pret šo kontu tiks vērsta darbība."
 #: qml/ModerationTools/MainAccountToolPage.qml:129
 #, kde-format
 msgid "Successfully approved %1's sign-up application"
-msgstr "Veiksmīgi apstiprināts %1 ierakstīšanās pieteikums"
+msgstr "Veiksmīgi apstiprināts %1 reģistrācijas pieteikums"
 
 #: qml/ModerationTools/MainAccountToolPage.qml:133
 #, kde-format
 msgid "Successfully rejected %1's sign-up application"
-msgstr "Veiksmīgi noraidīta %1 ierakstīšanās pieteikums"
+msgstr "Veiksmīgi noraidīts %1 reģistrācijas pieteikums"
 
 #: qml/ModerationTools/MainAccountToolPage.qml:137
 #, kde-format
@@ -2975,7 +2957,7 @@ msgstr "Veiksmīgi noņemta %1 konta apturēšana"
 #: qml/ModerationTools/MainAccountToolPage.qml:149
 #, kde-format
 msgid "Successfully undo force-sensitive %1's account"
-msgstr "Veiksmīgi atcelta %1 kontu piespiedu sensitīvu marķēšanu"
+msgstr "Veiksmīgi atcelta %1 konta piespiedu sensitīvā marķēšana"
 
 #: qml/ModerationTools/MainAccountToolPage.qml:153
 #, kde-format
@@ -3008,7 +2990,7 @@ msgstr "Pēdējo reizi aktīvs"
 #, kde-format
 msgctxt "@info The current login status of the account."
 msgid "Login Status"
-msgstr "Ierakstīšanās statuss"
+msgstr "Pierakstīšanās statuss"
 
 #: qml/ModerationTools/MainAccountToolPage.qml:220
 #, kde-format
@@ -3052,7 +3034,7 @@ msgstr "Uzaicināja"
 #: qml/ModerationTools/MainAccountToolPage.qml:248
 #, kde-format
 msgid "Most recent IP"
-msgstr "Pēdējās IP"
+msgstr "Pēdējā IP adrese"
 
 #: qml/ModerationTools/MainAccountToolPage.qml:276
 #, kde-format
@@ -3310,13 +3292,13 @@ msgstr "Atzīmēt kā atrisinātu"
 #, kde-format
 msgctxt "@info"
 msgid "Report Unresolved"
-msgstr "Ziņot kā neatrisinātu"
+msgstr "Ziņojums atzīmēts kā neatrisināts"
 
 #: qml/ModerationTools/MainReportToolPage.qml:61
 #, kde-format
 msgctxt "@info"
 msgid "Report Resolved"
-msgstr "Ziņot kā atrisinātu"
+msgstr "Ziņojums atzīmēts kā atrisināts"
 
 #: qml/ModerationTools/MainReportToolPage.qml:99
 #, kde-format
@@ -3431,7 +3413,7 @@ msgstr "Cita"
 #: qml/ModerationTools/MainReportToolPage.qml:187
 #, kde-format
 msgid "Category changed to other"
-msgstr "Kategorija ir mainīta pret citu"
+msgstr "Kategorija ir mainīta uz „Cita“"
 
 #: qml/ModerationTools/MainReportToolPage.qml:196
 #, kde-format
@@ -3570,7 +3552,7 @@ msgstr "Vietējie"
 #, kde-format
 msgctxt "@info:Filter out accounts with remote origin"
 msgid "Remote"
-msgstr "Attālināti"
+msgstr "Attālie"
 
 #: qml/ModerationTools/ReportToolPage.qml:162
 #, kde-format
@@ -3607,7 +3589,7 @@ msgstr "Paziņojumi"
 #, kde-format
 msgctxt "@action:intoolbar Mark all notifications as read"
 msgid "Mark All As Read"
-msgstr "Atzīmēt kā lasītu"
+msgstr "Atzīmēt visus kā lasītus"
 
 #: qml/NotificationPage.qml:50
 #, kde-format
@@ -3649,7 +3631,7 @@ msgstr "Pastiprinājumi"
 #, kde-format
 msgctxt "Show only likes"
 msgid "Likes"
-msgstr ""
+msgstr "Patīk"
 
 #: qml/NotificationPage.qml:131
 #, kde-format
@@ -3705,7 +3687,7 @@ msgid ""
 "posts they will show up here!"
 msgstr ""
 "Jums vēl nav paziņojumu. Te redzēsiet paziņojumu, ja kāds atbildēs uz jūsu "
-"ierakstu, tam pieliks zvaigznīti vai to pastiprinās!"
+"ierakstu, to atzīmēs ar „Patīk“ vai to pastiprinās!"
 
 #: qml/Notifications/AccountWarningDelegate.qml:68
 #, kde-format
@@ -3751,7 +3733,7 @@ msgstr "Skatīt kolekciju"
 #: qml/Notifications/FollowDelegate.qml:80
 #, kde-format
 msgid "%1 signed up"
-msgstr "%1 pierakstījās"
+msgstr "%1 reģistrējās"
 
 #: qml/Notifications/FollowDelegate.qml:109
 #, kde-format
@@ -3767,18 +3749,18 @@ msgstr "Skatīt %1 profilu"
 #: qml/Notifications/GroupInteractionLabel.qml:76
 #, kde-format
 msgid "%1 users favorited your post"
-msgstr "%1 lietotāji pievienoja zvaigznīti tavam ierakstam"
+msgstr "%1 lietotāji atzīmēja jūsu ierakstu ar „Patīk“"
 
 #: qml/Notifications/GroupInteractionLabel.qml:78
 #, kde-format
 msgid "%1 users boosted your post"
-msgstr "%1 lietotāji pastiprināja tavu ierakstu"
+msgstr "%1 lietotāji pastiprināja jūsu ierakstu"
 
 #: qml/Notifications/MinimalPostDelegate.qml:69
 #: qml/PostDelegate/PostDelegate.qml:108
 #, kde-format
 msgid "Normal Status"
-msgstr "Normāls statuss"
+msgstr "Parasts statuss"
 
 #: qml/Notifications/MinimalPostDelegate.qml:69
 #: qml/PostDelegate/PostDelegate.qml:108
@@ -3793,8 +3775,8 @@ msgid ""
 "Moderation has blocked <b>%1</b>, including %2 of your followers and %3 "
 "account you follow."
 msgstr ""
-"Moderācija ir bloķējusi <b>%1</b>, ieskaitot %2 no taviem sekotājiem un %3 "
-"kontu, kuram tu seko."
+"Moderācija ir bloķējusi <b>%1</b>, ieskaitot jūsu sekotājus (%2) un kontus, "
+"kuriem sekojat (%3)."
 
 #: qml/Notifications/ReportDelegate.qml:62
 #, kde-format
@@ -3981,9 +3963,9 @@ msgstr "Nav zvaigznīšu"
 #, kde-format
 msgid "%1 favorite"
 msgid_plural "%1 favorites"
-msgstr[0] "%1 zvaigznīte"
-msgstr[1] "%1 zvaigznītes"
-msgstr[2] "%1 zvaigznīšu"
+msgstr[0] "%1 atzīme „Patīk“"
+msgstr[1] "%1 atzīmes „Patīk“"
+msgstr[2] "%1 atzīmju „Patīk“"
 
 #: qml/PostDelegate/InformationBar.qml:118
 #, kde-format
@@ -4020,7 +4002,7 @@ msgstr "Kopēt saiti"
 #: qml/PostDelegate/LinkMenu.qml:39 qml/PostDelegate/PostMenu.qml:68
 #, kde-format
 msgid "Post link copied."
-msgstr "Ieraksta saite ir nokopēta"
+msgstr "Ieraksta saite ir nokopēta."
 
 #: qml/PostDelegate/LinkPreview.qml:28
 #, kde-format
@@ -4072,7 +4054,7 @@ msgstr "Multivides apraksts"
 #, kde-format
 msgctxt "@info"
 msgid "Post content"
-msgstr "Publicēt saturu"
+msgstr "Ieraksta saturs"
 
 #: qml/PostDelegate/PostDelegate.qml:175
 #, kde-format
@@ -4125,12 +4107,10 @@ msgid "Cannot boost private posts"
 msgstr "Nevar pastiprināt privātus ierakstus"
 
 #: qml/PostDelegate/PostDelegate.qml:449
-#, fuzzy, kde-format
-#| msgid "%1 boost"
-#| msgid_plural "%1 boosts"
+#, kde-format
 msgctxt "Remove existing boost of a post"
 msgid "Unboost"
-msgstr "%1 pastiprinājums"
+msgstr "Atcelt pastiprinājumu"
 
 #: qml/PostDelegate/PostDelegate.qml:451
 #, kde-format
@@ -4139,32 +4119,28 @@ msgid "Boost"
 msgstr "Pastiprināt"
 
 #: qml/PostDelegate/PostDelegate.qml:513
-#, fuzzy, kde-format
-#| msgid "Unlisted"
+#, kde-format
 msgctxt "Remove like from a post"
 msgid "Unlike"
-msgstr "Nerindota"
+msgstr "Noņemt atzīmi „Patīk“"
 
 #: qml/PostDelegate/PostDelegate.qml:513
 #, kde-format
 msgctxt "Like a post"
 msgid "Like"
-msgstr ""
+msgstr "Patīk"
 
 #: qml/PostDelegate/PostDelegate.qml:535
-#, fuzzy, kde-format
-#| msgid "Remove bookmark"
+#, kde-format
 msgctxt "Remove post from bookmarks/unsave"
 msgid "Remove from Saved"
-msgstr "Noņemt grāmatzīmi"
+msgstr "Noņemt no saglabātajiem"
 
 #: qml/PostDelegate/PostDelegate.qml:535
-#, fuzzy, kde-format
-#| msgctxt "@action:button Send the same post again"
-#| msgid "Repost"
+#, kde-format
 msgctxt "Save post to bookmarks"
 msgid "Save post"
-msgstr "Atkārtoti publicēt"
+msgstr "Saglabāt ierakstu"
 
 #: qml/PostDelegate/PostDelegate.qml:572
 #, kde-format
@@ -4202,7 +4178,7 @@ msgstr "Ielādē…"
 #: qml/PostDelegate/PostInteractionLabel.qml:66
 #, kde-format
 msgid "%1 boosted"
-msgstr "%1 pastiprināts"
+msgstr "%1 pastiprināja"
 
 #: qml/PostDelegate/PostInteractionLabel.qml:68
 #, kde-format
@@ -4239,12 +4215,10 @@ msgid "Reply as…"
 msgstr "Atbildēt kā…"
 
 #: qml/PostDelegate/PostMenu.qml:107
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Open as…"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Like as…"
-msgstr "Atvērt kā…"
+msgstr "Atzīmēt ar „Patīk“ kā…"
 
 #: qml/PostDelegate/PostMenu.qml:115
 #, kde-format
@@ -4253,11 +4227,10 @@ msgid "Boost as…"
 msgstr "Pastiprināt kā…"
 
 #: qml/PostDelegate/PostMenu.qml:123
-#, fuzzy, kde-format
-#| msgid "Save Video As…"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Save Post as…"
-msgstr "Saglabāt video kā…"
+msgstr "Saglabāt ierakstu kā…"
 
 #: qml/PostDelegate/PostMenu.qml:136
 #, kde-format
@@ -4275,7 +4248,7 @@ msgstr "Piespraust profilam"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Unmute Conversation"
-msgstr "Noņemt klusumu sarunai"
+msgstr "Atcelt sarunas apklusināšanu"
 
 #: qml/PostDelegate/PostMenu.qml:148
 #, kde-format
@@ -4370,7 +4343,7 @@ msgstr "…un vēl %1"
 #: qml/PostDelegate/QuotePost.qml:67
 #, kde-format
 msgid "Post from %1"
-msgstr "Ieraksti no %1"
+msgstr "Ieraksts no %1"
 
 #: qml/PostDelegate/QuotePost.qml:86
 #, kde-format
@@ -4390,28 +4363,24 @@ msgid "Volume"
 msgstr "Skaļums"
 
 #: qml/PublicFeedsPage.qml:22
-#, fuzzy, kde-format
-#| msgid "Public Servers"
+#, kde-format
 msgctxt "@title:window Public feeds of this or other servers"
 msgid "Public Feeds"
-msgstr "Publiskie serveri"
+msgstr "Publiskās plūsmas"
 
 #: qml/PublicFeedsPage.qml:31
-#, fuzzy, kde-format
-#| msgid "Custom Server"
+#, kde-format
 msgctxt "@action:button Filter for public posts from the user's current server"
 msgid "This Server"
-msgstr "Pielāgots serveris"
+msgstr "Šis serveris"
 
 #: qml/PublicFeedsPage.qml:37
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "About Server"
+#, kde-format
 msgctxt ""
 "@action:button Filter for public posts from other servers other than the "
 "current user's"
 msgid "Other Servers"
-msgstr "Par serveri"
+msgstr "Citi serveri"
 
 #: qml/ReadMarker.qml:16
 #, kde-format
@@ -4481,7 +4450,7 @@ msgstr "Atdalīt meklēšanas rezultātus, atverot pilnu lapu"
 #: qml/SearchView.qml:66
 #, kde-format
 msgid "Loading..."
-msgstr "Ielādē..."
+msgstr "Ielādē…"
 
 #: qml/SearchView.qml:74
 #, kde-format
@@ -4491,7 +4460,7 @@ msgstr "Meklēšanai nav rezultātu"
 #: qml/SearchView.qml:82
 #, kde-format
 msgid "Search for users, tags and posts"
-msgstr "Meklē lietotājus, birkas un tēmturus"
+msgstr "Meklējiet lietotājus, birkas un ierakstus"
 
 #: qml/ServerInformationPage.qml:26
 #, kde-format
@@ -4622,7 +4591,7 @@ msgstr ""
 #, kde-format
 msgctxt "@label Account preferences"
 msgid "Mark uploaded media as sensitive by default"
-msgstr "Pēc noklusējuma atzīmēt augšuplādēto multividi kā sensitīvu"
+msgstr "Pēc noklusējuma atzīmēt augšupielādēto multividi kā sensitīvu"
 
 #: qml/Settings/AccountPage.qml:155
 #, kde-format
@@ -4758,7 +4727,7 @@ msgstr ""
 #: qml/Settings/AppearancePage.qml:152
 #, kde-format
 msgid "Auto-play animated GIFs"
-msgstr "Automātiski atskaņo animētus GIF attēlus"
+msgstr "Automātiski atskaņot animētus GIF attēlus"
 
 #: qml/Settings/BlockedDomainsPage.qml:20
 #, kde-format
@@ -4806,7 +4775,7 @@ msgstr "Konteksti"
 #, kde-format
 msgctxt "@info"
 msgid "Select one or more contexts where this filter should apply:"
-msgstr "Atlasiet vienu vai vairākus kontekstus, kam pielietojams šis filtrs"
+msgstr "Atlasiet vienu vai vairākus kontekstus, kuros lietot šo filtru:"
 
 #: qml/Settings/EditFilterPage.qml:101
 #, kde-format
@@ -5008,35 +4977,32 @@ msgstr "Lietotājs"
 #: qml/Settings/NetworkProxyPage.qml:139 qml/Settings/ProfileEditor.qml:311
 #, kde-format
 msgid "Apply"
-msgstr "Pielietot"
+msgstr "Lietot"
 
 #: qml/Settings/NotificationsPage.qml:33
-#, fuzzy, kde-format
-#| msgid "Enable notifications for this account"
+#, kde-format
 msgid "Send notifications to this device"
-msgstr "Ieslēgt paziņojumus šim kontam"
+msgstr "Sūtīt paziņojumus uz šo ierīci"
 
 #: qml/Settings/NotificationsPage.qml:43
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar Configure Notifications"
-#| msgid "Configure…"
+#, kde-format
 msgctxt "@action:button Configure notification events"
 msgid "Configure Events…"
-msgstr "Konfigurēt…"
+msgstr "Konfigurēt notikumus…"
 
 #: qml/Settings/NotificationsPage.qml:61
 #, kde-format
 msgctxt "@option:check"
 msgid "Send notifications while closed using Push Services"
 msgstr ""
+"Sūtīt paziņojumus arī tad, kad lietotne ir aizvērta, izmantojot pašpiegādes "
+"pakalpojumus"
 
 #: qml/Settings/NotificationsPage.qml:73
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Configure Filters…"
+#, kde-format
 msgctxt "@action:button"
 msgid "Configure Push Services…"
-msgstr "Konfigurēt filtrus…"
+msgstr "Konfigurēt pašpiegādes pakalpojumus…"
 
 #: qml/Settings/NotificationsPage.qml:81
 #, kde-format
@@ -5066,25 +5032,25 @@ msgstr "Ignorēt"
 #, kde-format
 msgctxt "@label Notification preferences"
 msgid "People you don't follow"
-msgstr "Cilvēki, kuriem tu neseko"
+msgstr "Cilvēki, kuriem nesekojat"
 
 #: qml/Settings/NotificationsPage.qml:110
 #, kde-format
 msgctxt "@label Notification preferences"
 msgid "Until you manually approve them."
-msgstr "Līdz manuālai apstiprināšanai"
+msgstr "Līdz manuālai apstiprināšanai."
 
 #: qml/Settings/NotificationsPage.qml:115
 #, kde-format
 msgctxt "@label Notification preferences"
 msgid "People not following you"
-msgstr "Cilvēki, kuriem neseko"
+msgstr "Cilvēki, kuri jums neseko"
 
 #: qml/Settings/NotificationsPage.qml:116
 #, kde-format
 msgctxt "@label Notification preferences"
 msgid "Including people who have been following you fewer than 3 days."
-msgstr "Ieskaitot cilvēkus, kuriem tu seko mazāk par trim dienām."
+msgstr "Ieskaitot cilvēkus, kuri jums seko mazāk nekā trīs dienas."
 
 #: qml/Settings/NotificationsPage.qml:121
 #, kde-format
@@ -5096,7 +5062,7 @@ msgstr "Jauni konti"
 #, kde-format
 msgctxt "@label Notification preferences"
 msgid "Created within the past 30 days."
-msgstr "Izveidots pēdējo 30 dienu laikā."
+msgstr "Izveidoti pēdējo 30 dienu laikā."
 
 #: qml/Settings/NotificationsPage.qml:127
 #, kde-format
@@ -5111,7 +5077,7 @@ msgid ""
 "Filtered unless it's in reply to your own mention or if you follow the "
 "sender."
 msgstr ""
-"Filtrēt, izņemot, ja tā ir atbilde tavai pieminējumam vai ja sekojat "
+"Tiek filtrētas, izņemot, ja tā ir atbilde uz jūsu pieminējumu vai ja sekojat "
 "sūtītājam."
 
 #: qml/Settings/NotificationsPage.qml:133
@@ -5124,7 +5090,7 @@ msgstr "Moderētie konti"
 #, kde-format
 msgctxt "@label Notification preferences"
 msgid "Limited by server moderators."
-msgstr "Ierobežot ar servera moderatoriem"
+msgstr "Ierobežojuši servera moderatori."
 
 #: qml/Settings/NotificationsPage.qml:141
 #, kde-format
@@ -5176,7 +5142,7 @@ msgstr "Citāti"
 #: qml/Settings/NotificationsPage.qml:244
 #, kde-format
 msgid "When someone quotes you in a new post"
-msgstr "Kad kāds tevi citē jaunā ierakstā"
+msgstr "Kad kāds jūs citē jaunā ierakstā"
 
 #: qml/Settings/NotificationsPage.qml:256
 #, kde-format
@@ -5207,7 +5173,7 @@ msgstr "Jauni sekotāji"
 #: qml/Settings/NotificationsPage.qml:283
 #, kde-format
 msgid "When someone follows you."
-msgstr "Kad kāds jums seko"
+msgstr "Kad kāds jums seko."
 
 #: qml/Settings/NotificationsPage.qml:295
 #, kde-format
@@ -5223,13 +5189,12 @@ msgstr ""
 #: qml/Settings/NotificationsPage.qml:308
 #, kde-format
 msgid "Likes"
-msgstr ""
+msgstr "Atzīmes „Patīk“"
 
 #: qml/Settings/NotificationsPage.qml:309
-#, fuzzy, kde-format
-#| msgid "When a post you made was favorited by another user."
+#, kde-format
 msgid "When a post you made was liked by another user."
-msgstr "Kad cits lietotājs pieliek zvaigznīti jūsu ierakstam."
+msgstr "Kad citam lietotājam patīk jūsu ieraksts."
 
 #: qml/Settings/NotificationsPage.qml:321
 #, kde-format
@@ -5239,7 +5204,7 @@ msgstr "Aptaujas"
 #: qml/Settings/NotificationsPage.qml:322
 #, kde-format
 msgid "When a poll you voted in has ended."
-msgstr "Kad ir beigusies aptauja, kurā piedalījāties"
+msgstr "Kad ir beigusies aptauja, kurā piedalījāties."
 
 #: qml/Settings/NotificationsPage.qml:334
 #, kde-format
@@ -5274,7 +5239,7 @@ msgstr "Kad kāds iesniedz ziņojumu par lietotāju jūsu serverī."
 #: qml/Settings/NotificationsPage.qml:375
 #, kde-format
 msgid "Severed Relationships"
-msgstr "Servera attiecības"
+msgstr "Pārtrauktās attiecības"
 
 #: qml/Settings/NotificationsPage.qml:376
 #, kde-format
@@ -5305,7 +5270,7 @@ msgstr "Kolekcijas"
 #: qml/Settings/NotificationsPage.qml:402
 #, kde-format
 msgid "When you're added to collections or collections were updated."
-msgstr "Kad tevi pievienot kolekcijām vai kolekcijas ir atjauninātas."
+msgstr "Kad jūs pievieno kolekcijām vai kolekcijas tiek atjauninātas."
 
 #: qml/Settings/ProfileEditor.qml:29
 #, kde-format
@@ -5551,13 +5516,13 @@ msgstr "Noņemt"
 #, kde-format
 msgctxt "Draft, unfinished post"
 msgid "Created %1 ago"
-msgstr "Izveidoja pirms %1"
+msgstr "Izveidots pirms %1"
 
 #: qml/StatusComposer/ScheduledPostsPage.qml:83
 #, kde-format
 msgctxt "Scheduled for this date"
 msgid "Scheduled for %1"
-msgstr "Ieplānot uz %1"
+msgstr "Ieplānots uz %1"
 
 #: qml/StatusComposer/ScheduledPostsPage.qml:91
 #, kde-format
@@ -5775,7 +5740,7 @@ msgstr "Pievienot aptauju"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "You can't modify or add a poll to an existing post."
-msgstr "Varat mainīt vai pievienot aptauju jau esošajam ierakstam."
+msgstr "Esošam ierakstam nevar mainīt vai pievienot aptauju."
 
 #: qml/StatusComposer/StatusComposer.qml:536
 #, kde-format
@@ -5919,9 +5884,7 @@ msgstr "Parādīt atbildes"
 #, kde-format
 msgctxt "@info:status Network status"
 msgid "Failed to contact server: %1. Please check your settings."
-msgstr ""
-"Neizdevās sazināties ar serveri: %1. Pārbaudiet datora un programmas "
-"iestatījumus."
+msgstr "Neizdevās sazināties ar serveri: %1. Pārbaudiet iestatījumus."
 
 #: qml/TimelinePage.qml:192
 #, kde-format
@@ -5958,18 +5921,16 @@ msgid "Global"
 msgstr "Globālā"
 
 #: timeline/maintimelinemodel.cpp:38
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Scheduled Posts"
+#, kde-format
 msgctxt "@title"
 msgid "Saved Posts"
-msgstr "Ieplānotie ieraksti"
+msgstr "Saglabātie ieraksti"
 
 #: timeline/maintimelinemodel.cpp:41
 #, kde-format
 msgctxt "@title"
 msgid "Favorites"
-msgstr "Zvaigznītes"
+msgstr "Patīk"
 
 #: timeline/maintimelinemodel.cpp:44
 #, kde-format
@@ -6034,7 +5995,7 @@ msgstr "Rakstīt jaunu ierakstu"
 #, kde-format
 msgctxt "@action:button Home Timeline"
 msgid "Open Home Timeline"
-msgstr "Atvērt mājas ziņu lenti"
+msgstr "Atvērt mājas laika joslu"
 
 #: tokodonapplication.cpp:104
 #, kde-format
@@ -6046,15 +6007,14 @@ msgstr "Atvērt paziņojumus"
 #, kde-format
 msgctxt "@action:button Follows that require explicit allow/deny"
 msgid "Open Follow Requests"
-msgstr "Atcērt sekošanas lūgumus"
+msgstr "Atvērt sekošanas lūgumus"
 
 #: tokodonapplication.cpp:116
-#, fuzzy, kde-format
-#| msgid "No Public Servers"
+#, kde-format
 msgctxt ""
 "@action:button Feed of public posts from the account's own server or others"
 msgid "Open Public Feeds"
-msgstr "Nav publisko serveru"
+msgstr "Atvērt publiskās plūsmas"
 
 #: tokodonapplication.cpp:122
 #, kde-format
@@ -6063,12 +6023,10 @@ msgid "Open Conversations"
 msgstr "Atvērt sarunas"
 
 #: tokodonapplication.cpp:128
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Open Post"
+#, kde-format
 msgctxt "@action:button This account's saved/bookmarked posts"
 msgid "Open Saved Posts"
-msgstr "Atvērt ierakstu"
+msgstr "Atvērt saglabātos ierakstus"
 
 #: tokodonapplication.cpp:134
 #, kde-format
@@ -6297,6 +6255,12 @@ msgstr[2] "Pirms %1 gadiem"
 #~ msgid "Boost"
 #~ msgstr "Pastiprināt"
 
+#~ msgid "Liked"
+#~ msgstr "Jums patīk"
+
+#~ msgid "Like"
+#~ msgstr "Patīk"
+
 #~ msgctxt "Bookmark a post"
 #~ msgid "Bookmark"
 #~ msgstr "Pievienot grāmatzīmēm"
@@ -6319,10 +6283,10 @@ msgstr[2] "Pirms %1 gadiem"
 #~ "and log back in."
 #~ msgstr ""
 #~ "Pašpiegādes paziņojumi ir pieejami, bet tos nevar ieslēgt. Izrakstieties "
-#~ "un ierakstieties no jauna."
+#~ "un pierakstieties no jauna."
 
 #~ msgid "Notifications will only appear when Tokodon is running."
-#~ msgstr "Paziņojumi parādīsies tikai tad, kad „Tokodon“ būs ieslēgts."
+#~ msgstr "Paziņojumi parādīsies tikai tad, kad „Tokodon“ būs palaists."
 
 #~ msgctxt "@title"
 #~ msgid "Bookmarks"
@@ -6333,7 +6297,6 @@ msgstr[2] "Pirms %1 gadiem"
 #~ msgstr "Atvērt grāmatzīmes"
 
 #, fuzzy
-#~| msgid "Favorites"
 #~ msgctxt "@action:inmenu View this account's favorited posts"
 #~ msgid "Favorites"
 #~ msgstr "Zvaigznītes"
@@ -6491,8 +6454,6 @@ msgstr[2] "Pirms %1 gadiem"
 #~ msgstr "Rediģēt sarakstu"
 
 #, fuzzy
-#~| msgctxt "@action:inmenu"
-#~| msgid "Show Boosts"
 #~ msgctxt "@action:inmenu"
 #~ msgid "Show Quotes"
 #~ msgstr "Rādīt pastiprinājumus"
