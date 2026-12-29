@@ -515,7 +515,7 @@ endif()
 
 install(TARGETS tokodon ${KDE_INSTALL_TARGETS_DEFAULT_ARGS})
 
-if(BUILD_TESTING AND NOT ANDRIOID)
+if(BUILD_TESTING AND NOT ANDROID)
     add_definitions(-DDATA_DIR="${CMAKE_CURRENT_SOURCE_DIR}/autotests/data" )
 
     add_executable(tokodon-offline
