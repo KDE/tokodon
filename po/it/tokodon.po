@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: tokodon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-24 00:59+0000\n"
-"PO-Revision-Date: 2026-12-19 14:23+0100\n"
+"PO-Revision-Date: 2026-12-29 10:58+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -2110,11 +2110,10 @@ msgid "Boost As…"
 msgstr "Boost come..."
 
 #: qml/Main.qml:164
-#, fuzzy, kde-format
-#| msgid "Save Video As…"
+#, kde-format
 msgctxt "@title"
 msgid "Save Post As…"
-msgstr "Salva video come…"
+msgstr "Salva commento come…"
 
 #: qml/Main.qml:166
 #, kde-format
@@ -2129,23 +2128,18 @@ msgstr ""
 "Sembra piuttosto tranquillo in questo momento, prova a pubblicare qualcosa!"
 
 #: qml/Main.qml:339
-#, fuzzy, kde-format
-#| msgctxt "@info:placeholder"
-#| msgid "No Scheduled Posts"
+#, kde-format
 msgid "No Saved Posts"
-msgstr "Nessun commento pianificato"
+msgstr "Nessun commento salvato"
 
 #: qml/Main.qml:340
-#, fuzzy, kde-format
-#| msgid ""
-#| "Bookmark posts and they will show up here. Bookmarks are always kept "
-#| "private, even to the post's author."
+#, kde-format
 msgid ""
 "Save posts and they will show up here. Saved posts are always kept private, "
 "even to the post's author."
 msgstr ""
-"Aggiungi ai preferiti i commenti e saranno mostrati qui. I preferiti sono "
-"sempre tenuti privati, anche per l'autore del commento."
+"Salva i commenti e li troverai qui. I commenti salvati rimangono sempre "
+"privati, anche rispetto all'autore del commento."
 
 #: qml/Main.qml:464
 #, kde-format
@@ -2194,12 +2188,10 @@ msgid "Conversations"
 msgstr "Conversazioni"
 
 #: qml/Main.qml:657
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Scheduled Posts"
+#, kde-format
 msgctxt "@action:button This account's saved/bookmarked posts"
 msgid "Saved Posts"
-msgstr "Commenti pianificati"
+msgstr "Commenti salvati"
 
 #: qml/Main.qml:661
 #, kde-format
@@ -4119,12 +4111,10 @@ msgid "Cannot boost private posts"
 msgstr "Impossibile evidenziare i commenti privati"
 
 #: qml/PostDelegate/PostDelegate.qml:449
-#, fuzzy, kde-format
-#| msgid "%1 boost"
-#| msgid_plural "%1 boosts"
+#, kde-format
 msgctxt "Remove existing boost of a post"
 msgid "Unboost"
-msgstr "%1 boost"
+msgstr "Rimuovi boost"
 
 #: qml/PostDelegate/PostDelegate.qml:451
 #, kde-format
@@ -4133,11 +4123,10 @@ msgid "Boost"
 msgstr "Boost"
 
 #: qml/PostDelegate/PostDelegate.qml:513
-#, fuzzy, kde-format
-#| msgid "Unlisted"
+#, kde-format
 msgctxt "Remove like from a post"
 msgid "Unlike"
-msgstr "Non elencato"
+msgstr "Rimuovi Mi piace"
 
 #: qml/PostDelegate/PostDelegate.qml:513
 #, kde-format
@@ -4146,19 +4135,16 @@ msgid "Like"
 msgstr "Mi piace"
 
 #: qml/PostDelegate/PostDelegate.qml:535
-#, fuzzy, kde-format
-#| msgid "Remove bookmark"
+#, kde-format
 msgctxt "Remove post from bookmarks/unsave"
 msgid "Remove from Saved"
-msgstr "Rimuovi il segnalibro"
+msgstr "Rimuovi dai salvati"
 
 #: qml/PostDelegate/PostDelegate.qml:535
-#, fuzzy, kde-format
-#| msgctxt "@action:button Send the same post again"
-#| msgid "Repost"
+#, kde-format
 msgctxt "Save post to bookmarks"
 msgid "Save post"
-msgstr "Invia di nuovo"
+msgstr "Salva il commento"
 
 #: qml/PostDelegate/PostDelegate.qml:572
 #, kde-format
@@ -4246,11 +4232,10 @@ msgid "Boost as…"
 msgstr "Boost come..."
 
 #: qml/PostDelegate/PostMenu.qml:123
-#, fuzzy, kde-format
-#| msgid "Save Video As…"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Save Post as…"
-msgstr "Salva video come…"
+msgstr "Salva commento come…"
 
 #: qml/PostDelegate/PostMenu.qml:136
 #, kde-format
@@ -5004,32 +4989,28 @@ msgid "Apply"
 msgstr "Applica"
 
 #: qml/Settings/NotificationsPage.qml:33
-#, fuzzy, kde-format
-#| msgid "Enable notifications for this account"
+#, kde-format
 msgid "Send notifications to this device"
-msgstr "Abilita le notifiche per questo account"
+msgstr "Invia le notifiche a questo dispositivo"
 
 #: qml/Settings/NotificationsPage.qml:43
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar Configure Notifications"
-#| msgid "Configure…"
+#, kde-format
 msgctxt "@action:button Configure notification events"
 msgid "Configure Events…"
-msgstr "Configura…"
+msgstr "Configura eventi…"
 
 #: qml/Settings/NotificationsPage.qml:61
 #, kde-format
 msgctxt "@option:check"
 msgid "Send notifications while closed using Push Services"
 msgstr ""
+"Invia notifiche mentre l'applicazione è chiusa utilizzando i servizi push"
 
 #: qml/Settings/NotificationsPage.qml:73
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Configure Filters…"
+#, kde-format
 msgctxt "@action:button"
 msgid "Configure Push Services…"
-msgstr "Configura filtri…"
+msgstr "Configura servizi push…"
 
 #: qml/Settings/NotificationsPage.qml:81
 #, kde-format
@@ -5954,12 +5935,10 @@ msgid "Global"
 msgstr "Globale"
 
 #: timeline/maintimelinemodel.cpp:38
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Scheduled Posts"
+#, kde-format
 msgctxt "@title"
 msgid "Saved Posts"
-msgstr "Commenti pianificati"
+msgstr "Commenti salvati"
 
 #: timeline/maintimelinemodel.cpp:41
 #, kde-format
@@ -6058,12 +6037,10 @@ msgid "Open Conversations"
 msgstr "Apri conversazioni"
 
 #: tokodonapplication.cpp:128
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Open Post"
+#, kde-format
 msgctxt "@action:button This account's saved/bookmarked posts"
 msgid "Open Saved Posts"
-msgstr "Apri commento"
+msgstr "Apri commenti salvati"
 
 #: tokodonapplication.cpp:134
 #, kde-format
