@@ -65,7 +65,6 @@ void SuggestionsModel::fill()
         [this](QNetworkReply *reply) {
             const auto doc = QJsonDocument::fromJson(reply->readAll());
             auto suggestions = doc.array().toVariantList();
-            std::ranges::reverse(suggestions);
 
             if (!suggestions.isEmpty()) {
                 QList<Suggestion> fetchedSuggestions;
