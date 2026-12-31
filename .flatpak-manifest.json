@@ -10,8 +10,6 @@
     "desktop-file-name-suffix": " (Nightly)",
     "finish-args": [
         "--device=dri",
-        "--env=QML_IMPORT_PATH=/app/qml",
-        "--env=QT_PLUGIN_PATH=/app/plugins:/app/lib64/plugins:/app/lib/plugins:/usr/share/runtime/lib/plugins",
         "--share=ipc",
         "--share=network",
         "--socket=fallback-x11",
@@ -41,6 +39,10 @@
             "name": "qtkeychain",
             "buildsystem": "cmake-ninja",
             "builddir": true,
+            "config-opts": [
+                "-DBUILD_TRANSLATIONS=NO",
+                "-DBUILD_TESTING=OFF"
+            ],
             "sources": [
                 {
                     "type": "archive",
@@ -53,11 +55,6 @@
                         "url-template": "https://github.com/frankosterfeld/qtkeychain/archive/$version.tar.gz"
                     }
                 }
-            ],
-            "config-opts": [
-                "-DBUILD_TRANSLATIONS=NO",
-                "-DBUILD_WITH_QT6=ON",
-                "-DBUILD_TESTING=OFF"
             ]
         },
         {
@@ -79,15 +76,15 @@
             "name": "tokodon",
             "buildsystem": "cmake-ninja",
             "builddir": true,
+            "config-opts": [
+                "-DBUILD_TESTING=OFF",
+                "-DTOKODON_FLATPAK=ON"
+            ],
             "sources": [
                 {
                     "type": "dir",
                     "path": "."
                 }
-            ],
-            "config-opts": [
-                "-DBUILD_TESTING=OFF",
-                "-DTOKODON_FLATPAK=ON"
             ]
         }
     ]
