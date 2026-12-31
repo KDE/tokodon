@@ -8,6 +8,7 @@
 #include <KLocalizedString>
 #include <QJsonDocument>
 #include <QNetworkReply>
+#include <QUrlQuery>
 
 using namespace Qt::StringLiterals;
 
@@ -62,14 +63,19 @@ void TrendingNewsModel::fill()
     }
     setLoading(true);
 
+    QUrlQuery query;
+    query.addQueryItem(QStringLiteral("limit"), QStringLiteral("20"));
+
+    QUrl url = account()->apiUrl(QStringLiteral("/api/v1/trends/links"));
+    url.setQuery(query);
+
     account()->get(
-        account()->apiUrl(QStringLiteral("/api/v1/trends/links")),
+        url,
         true,
         this,
         [this](QNetworkReply *reply) {
             const auto doc = QJsonDocument::fromJson(reply->readAll());
             auto links = doc.array().toVariantList();
-            std::ranges::reverse(links);
 
             if (!links.isEmpty()) {
                 QList<Link> fetchedLinks;
